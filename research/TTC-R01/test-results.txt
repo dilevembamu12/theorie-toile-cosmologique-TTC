@@ -1,0 +1,13 @@
+test_gradients (test_dimensional_consistency.TestTTC.test_gradients) ... ok
+test_hessian (test_dimensional_consistency.TestTTC.test_hessian) ... ok
+test_original_dimensions_fail (test_dimensional_consistency.TestTTC.test_original_dimensions_fail) ... ok
+test_phase_metric (test_dimensional_consistency.TestTTC.test_phase_metric) ... ok
+test_potentials (test_dimensional_consistency.TestTTC.test_potentials) ... ok
+test_square_completion (test_dimensional_consistency.TestTTC.test_square_completion) ... ok
+test_vacuum (test_dimensional_consistency.TestTTC.test_vacuum) ... ok
+test_velocity (test_dimensional_consistency.TestTTC.test_velocity) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.035s
+
+OK
