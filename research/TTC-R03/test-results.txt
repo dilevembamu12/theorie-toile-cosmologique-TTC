@@ -1,0 +1,23 @@
+3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]
+SymPy 1.14.0 NumPy 2.3.5 SciPy 1.17.0
+test_axis_hessian (test_potential.PotentialTests.test_axis_hessian) ... ok
+test_b_negative_branches (test_potential.PotentialTests.test_b_negative_branches) ... ok
+test_b_positive_branches (test_potential.PotentialTests.test_b_positive_branches) ... ok
+test_barrier (test_potential.PotentialTests.test_barrier) ... ok
+test_circle_hessian (test_potential.PotentialTests.test_circle_hessian) ... ok
+test_completion (test_potential.PotentialTests.test_completion) ... ok
+test_continuous_transition (test_potential.PotentialTests.test_continuous_transition) ... ok
+test_critical_trough (test_potential.PotentialTests.test_critical_trough) ... ok
+test_gradient_trough (test_potential.PotentialTests.test_gradient_trough) ... ok
+test_negative_beta_critical_trough (test_potential.PotentialTests.test_negative_beta_critical_trough) ... ok
+test_numeric_minimization (test_potential.PotentialTests.test_numeric_minimization) ... ok
+test_original_mapping (test_potential.PotentialTests.test_original_mapping) ... ok
+test_revised_mapping (test_potential.PotentialTests.test_revised_mapping) ... ok
+test_runaway_numeric (test_potential.PotentialTests.test_runaway_numeric) ... ok
+test_zero_beta_coupled (test_potential.PotentialTests.test_zero_beta_coupled) ... ok
+test_zero_beta_uncoupled (test_potential.PotentialTests.test_zero_beta_uncoupled) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.409s
+
+OK
