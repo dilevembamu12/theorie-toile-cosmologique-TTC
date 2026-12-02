@@ -1,0 +1,21 @@
+3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]
+NumPy 2.3.5 SymPy 1.14.0
+test_critical_and_tachyon (test_spectrum.SpectrumTests.test_critical_and_tachyon) ... ok
+test_decoupling_and_degeneracy (test_spectrum.SpectrumTests.test_decoupling_and_degeneracy) ... ok
+test_effective_kernel (test_spectrum.SpectrumTests.test_effective_kernel) ... ok
+test_exact_example (test_spectrum.SpectrumTests.test_exact_example) ... ok
+test_extension_and_rotation (test_spectrum.SpectrumTests.test_extension_and_rotation) ... ok
+test_hessian_and_stationarity (test_spectrum.SpectrumTests.test_hessian_and_stationarity) ... ok
+test_input_validation (test_spectrum.SpectrumTests.test_input_validation) ... ok
+test_inverse_identification (test_spectrum.SpectrumTests.test_inverse_identification) ... ok
+test_light_limit (test_spectrum.SpectrumTests.test_light_limit) ... ok
+test_near_critical_root (test_spectrum.SpectrumTests.test_near_critical_root) ... ok
+test_random_diagonalizations (test_spectrum.SpectrumTests.test_random_diagonalizations) ... ok
+test_stable_random (test_spectrum.SpectrumTests.test_stable_random) ... ok
+test_symmetric_dispersion (test_spectrum.SpectrumTests.test_symmetric_dispersion) ... ok
+test_trace_and_determinant_symbolic (test_spectrum.SpectrumTests.test_trace_and_determinant_symbolic) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.356s
+
+OK
