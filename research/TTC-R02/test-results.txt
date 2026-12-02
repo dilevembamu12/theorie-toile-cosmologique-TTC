@@ -1,0 +1,18 @@
+3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]
+SymPy 1.14.0
+test_cartesian_axis (test_geometry.GeometryTests.test_cartesian_axis) ... ok
+test_cartesian_determinant (test_geometry.GeometryTests.test_cartesian_determinant) ... ok
+test_circumference (test_geometry.GeometryTests.test_circumference) ... ok
+test_derrick (test_geometry.GeometryTests.test_derrick) ... ok
+test_exponential_singular (test_geometry.GeometryTests.test_exponential_singular) ... ok
+test_flat_reference (test_geometry.GeometryTests.test_flat_reference) ... ok
+test_no_half_winding (test_geometry.GeometryTests.test_no_half_winding) ... ok
+test_polar_pullback (test_geometry.GeometryTests.test_polar_pullback) ... ok
+test_positivity (test_geometry.GeometryTests.test_positivity) ... ok
+test_regular_curvature (test_geometry.GeometryTests.test_regular_curvature) ... ok
+test_windings (test_geometry.GeometryTests.test_windings) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 1.098s
+
+OK
