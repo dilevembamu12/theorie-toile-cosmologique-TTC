@@ -1,0 +1,19 @@
+test_coupling_gradient (test_matter.MatterTests.test_coupling_gradient) ... ok
+test_dust_balance (test_matter.MatterTests.test_dust_balance) ... ok
+test_force_decay (test_matter.MatterTests.test_force_decay) ... ok
+test_force_gradient (test_matter.MatterTests.test_force_gradient) ... ok
+test_lensing_cancellation (test_matter.MatterTests.test_lensing_cancellation) ... ok
+test_mass_source_sign (test_matter.MatterTests.test_mass_source_sign) ... ok
+test_massless_limit (test_matter.MatterTests.test_massless_limit) ... ok
+test_negative_source_response (test_matter.MatterTests.test_negative_source_response) ... ok
+test_short_distance (test_matter.MatterTests.test_short_distance) ... ok
+test_spectrum (test_matter.MatterTests.test_spectrum) ... ok
+test_stress_exchange (test_matter.MatterTests.test_stress_exchange) ... ok
+test_u1 (test_matter.MatterTests.test_u1) ... ok
+test_universal_force_positive (test_matter.MatterTests.test_universal_force_positive) ... ok
+test_zero_coupling (test_matter.MatterTests.test_zero_coupling) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.182s
+
+OK
