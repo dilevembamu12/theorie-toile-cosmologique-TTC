@@ -1,0 +1,8 @@
+TTC-R19/TTC-R19-PERTURBATIONS.md e9205ddf1847cf5cc5915c3d36f2e85ab67b9dcb
+TTC-R19/TTC-R19-REGISTER-OF-FLAWS.md 0b4288395b744b71dacea7f9b6a27519e47a15d3
+TTC-R19/ttc_growth.py c63f01f39721e315e2d4a46b5ebfb5d32de9c21e
+TTC-R19/test_growth.py 07abef6d4ed82ee8b7783e54a84a3165baa8312f
+TTC-R19/run_benchmark.py 6ac5afe2c2c67016088ffcc7e3c8f7c61ea01c67
+TTC-R19/requirements.txt c1b555e6d02e377be2511238372b46386aa9f75e
+TTC-R19/test-results.txt 20995c6fde9cf09c7bedae6f987e2b158629356a
+TTC-R19/benchmark-results.json 3fee8dc81abbeb93d1178370a9feef93df0afefc
