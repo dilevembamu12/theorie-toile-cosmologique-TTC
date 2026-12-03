@@ -1,0 +1,20 @@
+test_adm_hamiltonian_constraint (test_gravity.GravityTests.test_adm_hamiltonian_constraint) ... ok
+test_constraint_identity (test_gravity.GravityTests.test_constraint_identity) ... ok
+test_de_sitter_vacuum (test_gravity.GravityTests.test_de_sitter_vacuum) ... ok
+test_dynamic_constraint_and_charge (test_gravity.GravityTests.test_dynamic_constraint_and_charge) ... ok
+test_flrw_curvature (test_gravity.GravityTests.test_flrw_curvature) ... ok
+test_frame_masses_and_coupling (test_gravity.GravityTests.test_frame_masses_and_coupling) ... ok
+test_frame_metric_positive (test_gravity.GravityTests.test_frame_metric_positive) ... ok
+test_frame_minisuperspace (test_gravity.GravityTests.test_frame_minisuperspace) ... ok
+test_invalid_parameters_and_constraint (test_gravity.GravityTests.test_invalid_parameters_and_constraint) ... ok
+test_matter_metric_variation (test_gravity.GravityTests.test_matter_metric_variation) ... ok
+test_minisuperspace_variations (test_gravity.GravityTests.test_minisuperspace_variations) ... ok
+test_minkowski_vacuum (test_gravity.GravityTests.test_minkowski_vacuum) ... ok
+test_numerical_refinement (test_gravity.GravityTests.test_numerical_refinement) ... ok
+test_saddle_de_sitter_and_instability (test_gravity.GravityTests.test_saddle_de_sitter_and_instability) ... ok
+test_trace_not_einstein (test_gravity.GravityTests.test_trace_not_einstein) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 1.102s
+
+OK
