@@ -1,0 +1,39 @@
+name: TTC scientific validation
+on:
+  push:
+    branches:
+      - research/ttc-v2
+    paths:
+      - 'research/**'
+      - '.github/workflows/ttc-scientific-validation.yml'
+permissions:
+  contents: read
+jobs:
+  foundations:
+    name: Foundations R01-R06
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.5'
+      - name: Install locked direct dependencies
+        run: python -m pip install -r research/TTC-R07/requirements.txt
+      - name: Run regression
+        shell: bash
+        run: |
+          set -o pipefail
+          mkdir -p ci-evidence
+          python research/TTC-R07/run_foundations.py --report ci-evidence/regression-summary.json | tee ci-evidence/regression-log.txt
+          git rev-parse HEAD > ci-evidence/commit.txt
+      - name: Preserve validation evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ttc-foundations-${{ github.run_id }}
+          path: ci-evidence/
+          if-no-files-found: warn
+          retention-days: 30
