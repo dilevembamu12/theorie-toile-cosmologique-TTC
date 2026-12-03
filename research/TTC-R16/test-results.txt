@@ -1,0 +1,18 @@
+test_conformal_null (test_lensing.LensingTests.test_conformal_null) ... ok
+test_deflection_scalar_tail (test_lensing.LensingTests.test_deflection_scalar_tail) ... ok
+test_deflection_zero_scalar (test_lensing.LensingTests.test_deflection_zero_scalar) ... ok
+test_einstein_ring (test_lensing.LensingTests.test_einstein_ring) ... ok
+test_exterior_mass_integral (test_lensing.LensingTests.test_exterior_mass_integral) ... ok
+test_invalid_geometry (test_lensing.LensingTests.test_invalid_geometry) ... ok
+test_mass_discrepancy (test_lensing.LensingTests.test_mass_discrepancy) ... ok
+test_mass_order_and_limit (test_lensing.LensingTests.test_mass_order_and_limit) ... ok
+test_massless_scalar_tail (test_lensing.LensingTests.test_massless_scalar_tail) ... ok
+test_point_bending_integral (test_lensing.LensingTests.test_point_bending_integral) ... ok
+test_pressure_metric_source (test_lensing.LensingTests.test_pressure_metric_source) ... ok
+test_shapiro_integral (test_lensing.LensingTests.test_shapiro_integral) ... ok
+test_stress_conservation_symbolic (test_lensing.LensingTests.test_stress_conservation_symbolic) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.218s
+
+OK
