@@ -1,0 +1,311 @@
+{
+  "G0_minimal": {
+    "masses": [
+      0.7653668647301797,
+      1.8477590650225735
+    ],
+    "strengths": [
+      0.0,
+      0.0
+    ],
+    "q": [
+      0.0,
+      0.0
+    ],
+    "kinetic_eigenvalues": [
+      1.0,
+      1.0
+    ],
+    "samples": [
+      {
+        "r": 0.1,
+        "Gpot_ratio": 1.0,
+        "Gdyn_ratio": 1.0,
+        "gamma": 1.0,
+        "v_over_newton": 1.0,
+        "log_v_slope": -0.5
+      },
+      {
+        "r": 0.5,
+        "Gpot_ratio": 1.0,
+        "Gdyn_ratio": 1.0,
+        "gamma": 1.0,
+        "v_over_newton": 1.0,
+        "log_v_slope": -0.5
+      },
+      {
+        "r": 1.0,
+        "Gpot_ratio": 1.0,
+        "Gdyn_ratio": 1.0,
+        "gamma": 1.0,
+        "v_over_newton": 1.0,
+        "log_v_slope": -0.5
+      },
+      {
+        "r": 2.0,
+        "Gpot_ratio": 1.0,
+        "Gdyn_ratio": 1.0,
+        "gamma": 1.0,
+        "v_over_newton": 1.0,
+        "log_v_slope": -0.5
+      },
+      {
+        "r": 5.0,
+        "Gpot_ratio": 1.0,
+        "Gdyn_ratio": 1.0,
+        "gamma": 1.0,
+        "v_over_newton": 1.0,
+        "log_v_slope": -0.5
+      },
+      {
+        "r": 10.0,
+        "Gpot_ratio": 1.0,
+        "Gdyn_ratio": 1.0,
+        "gamma": 1.0,
+        "v_over_newton": 1.0,
+        "log_v_slope": -0.5
+      },
+      {
+        "r": 20.0,
+        "Gpot_ratio": 1.0,
+        "Gdyn_ratio": 1.0,
+        "gamma": 1.0,
+        "v_over_newton": 1.0,
+        "log_v_slope": -0.5
+      }
+    ]
+  },
+  "G0_C04": {
+    "masses": [
+      0.7653668647301797,
+      1.8477590650225735
+    ],
+    "strengths": [
+      0.08050252531694166,
+      0.17949747468305832
+    ],
+    "q": [
+      -0.20062717328036805,
+      -0.2995809362117843
+    ],
+    "kinetic_eigenvalues": [
+      1.0,
+      1.0
+    ],
+    "samples": [
+      {
+        "r": 0.1,
+        "Gpot_ratio": 1.2237855675521148,
+        "Gdyn_ratio": 1.2570642403599057,
+        "gamma": 0.6342732362831451,
+        "v_over_newton": 1.1211887621448522,
+        "log_v_slope": -0.5022000985540884
+      },
+      {
+        "r": 0.5,
+        "Gpot_ratio": 1.1261612224748998,
+        "Gdyn_ratio": 1.2130046009508657,
+        "gamma": 0.7759446516944659,
+        "v_over_newton": 1.1013648809322303,
+        "log_v_slope": -0.5283847291428515
+      },
+      {
+        "r": 1.0,
+        "Gpot_ratio": 1.065733808740855,
+        "Gdyn_ratio": 1.1466619080232232,
+        "gamma": 0.8766412246628108,
+        "v_over_newton": 1.0708230049934597,
+        "log_v_slope": -0.5516776872168516
+      },
+      {
+        "r": 2.0,
+        "Gpot_ratio": 1.021876627497537,
+        "Gdyn_ratio": 1.0650139757046773,
+        "gamma": 0.9571834272183902,
+        "v_over_newton": 1.0319951432563417,
+        "log_v_slope": -0.5477429195191601
+      },
+      {
+        "r": 5.0,
+        "Gpot_ratio": 1.0017706664206232,
+        "Gdyn_ratio": 1.0086411315364228,
+        "gamma": 0.9964649265945271,
+        "v_over_newton": 1.0043112722340732,
+        "log_v_slope": -0.5134658602581046
+      },
+      {
+        "r": 10.0,
+        "Gpot_ratio": 1.0000381841151311,
+        "Gdyn_ratio": 1.0003304510337923,
+        "gamma": 0.9999236346856797,
+        "v_over_newton": 1.0001652118694153,
+        "log_v_slope": -0.501118257114307
+      },
+      {
+        "r": 20.0,
+        "Gpot_ratio": 1.0000000181099555,
+        "Gdyn_ratio": 1.0000002953251543,
+        "gamma": 0.9999999637800896,
+        "v_over_newton": 1.0000001476625662,
+        "log_v_slope": -0.5000021217126543
+      }
+    ]
+  },
+  "G1": {
+    "masses": [
+      0.6808107431364014,
+      1.5569640912584537
+    ],
+    "strengths": [
+      0.07435371821778161,
+      0.07171369751255548
+    ],
+    "q": [
+      0.1928130159218791,
+      0.1893590471994347
+    ],
+    "kinetic_eigenvalues": [
+      0.9999999999999999,
+      1.78
+    ],
+    "samples": [
+      {
+        "r": 0.1,
+        "Gpot_ratio": 1.1308340510586974,
+        "Gdyn_ratio": 1.1451186723520195,
+        "gamma": 0.7686060993012913,
+        "v_over_newton": 1.0701021784633558,
+        "log_v_slope": -0.5007901968944581
+      },
+      {
+        "r": 0.5,
+        "Gpot_ratio": 1.085825250118496,
+        "Gdyn_ratio": 1.1294638316508234,
+        "gamma": 0.8419170117675384,
+        "v_over_newton": 1.0627623589734554,
+        "log_v_slope": -0.5115466353396138
+      },
+      {
+        "r": 1.0,
+        "Gpot_ratio": 1.0527537839028753,
+        "Gdyn_ratio": 1.1019125825298195,
+        "gamma": 0.8997794456605016,
+        "v_over_newton": 1.049720240125825,
+        "log_v_slope": -0.5245425200758314
+      },
+      {
+        "r": 2.0,
+        "Gpot_ratio": 1.0222387240066977,
+        "Gdyn_ratio": 1.0581022270903822,
+        "gamma": 0.9564901554119721,
+        "v_over_newton": 1.0286409612155167,
+        "log_v_slope": -0.5312904020272804
+      },
+      {
+        "r": 5.0,
+        "Gpot_ratio": 1.0025012211155027,
+        "Gdyn_ratio": 1.01114620374826,
+        "gamma": 0.9950100387654002,
+        "v_over_newton": 1.005557658092394,
+        "log_v_slope": -0.5150548930448773
+      },
+      {
+        "r": 10.0,
+        "Gpot_ratio": 1.0000821570451082,
+        "Gdyn_ratio": 1.0006415997703861,
+        "gamma": 0.9998356994082348,
+        "v_over_newton": 1.0003207484454104,
+        "log_v_slope": -0.5019039979727887
+      },
+      {
+        "r": 20.0,
+        "Gpot_ratio": 1.000000090751899,
+        "Gdyn_ratio": 1.0000013264492948,
+        "gamma": 0.9999998184962182,
+        "v_over_newton": 1.0000006632244276,
+        "log_v_slope": -0.5000084127500494
+      }
+    ]
+  },
+  "G1_cancel": {
+    "masses": [
+      0.6808107431364014,
+      1.5569640912584537
+    ],
+    "strengths": [
+      0.0,
+      0.0
+    ],
+    "q": [
+      0.0,
+      0.0
+    ],
+    "kinetic_eigenvalues": [
+      0.9999999999999999,
+      1.78
+    ],
+    "samples": [
+      {
+        "r": 0.1,
+        "Gpot_ratio": 1.0,
+        "Gdyn_ratio": 1.0,
+        "gamma": 1.0,
+        "v_over_newton": 1.0,
+        "log_v_slope": -0.5
+      },
+      {
+        "r": 0.5,
+        "Gpot_ratio": 1.0,
+        "Gdyn_ratio": 1.0,
+        "gamma": 1.0,
+        "v_over_newton": 1.0,
+        "log_v_slope": -0.5
+      },
+      {
+        "r": 1.0,
+        "Gpot_ratio": 1.0,
+        "Gdyn_ratio": 1.0,
+        "gamma": 1.0,
+        "v_over_newton": 1.0,
+        "log_v_slope": -0.5
+      },
+      {
+        "r": 2.0,
+        "Gpot_ratio": 1.0,
+        "Gdyn_ratio": 1.0,
+        "gamma": 1.0,
+        "v_over_newton": 1.0,
+        "log_v_slope": -0.5
+      },
+      {
+        "r": 5.0,
+        "Gpot_ratio": 1.0,
+        "Gdyn_ratio": 1.0,
+        "gamma": 1.0,
+        "v_over_newton": 1.0,
+        "log_v_slope": -0.5
+      },
+      {
+        "r": 10.0,
+        "Gpot_ratio": 1.0,
+        "Gdyn_ratio": 1.0,
+        "gamma": 1.0,
+        "v_over_newton": 1.0,
+        "log_v_slope": -0.5
+      },
+      {
+        "r": 20.0,
+        "Gpot_ratio": 1.0,
+        "Gdyn_ratio": 1.0,
+        "gamma": 1.0,
+        "v_over_newton": 1.0,
+        "log_v_slope": -0.5
+      }
+    ]
+  },
+  "illustrative_long_range_bound": {
+    "epsilon": 2.5e-05,
+    "S_max": 1.250015625195315e-05,
+    "Mpl_q_norm_max": 0.0025000156251464858
+  }
+}
