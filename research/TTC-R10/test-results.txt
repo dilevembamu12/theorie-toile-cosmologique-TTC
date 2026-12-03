@@ -1,0 +1,21 @@
+3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]
+2.3.5 1.14.0 1.17.0
+test_active_source_cancellation (test_energy.EnergyTests.test_active_source_cancellation) ... ok
+test_balance_and_charge (test_energy.EnergyTests.test_balance_and_charge) ... ok
+test_homogeneous_eos (test_energy.EnergyTests.test_homogeneous_eos) ... ok
+test_nec_random (test_energy.EnergyTests.test_nec_random) ... ok
+test_negative_potential (test_energy.EnergyTests.test_negative_potential) ... ok
+test_null_flux_saturation (test_energy.EnergyTests.test_null_flux_saturation) ... ok
+test_positive_stationary_saddle (test_energy.EnergyTests.test_positive_stationary_saddle) ... ok
+test_rho_pressure_flux (test_energy.EnergyTests.test_rho_pressure_flux) ... ok
+test_rotating_state_not_dark_energy (test_energy.EnergyTests.test_rotating_state_not_dark_energy) ... ok
+test_saddle_solution_and_instability (test_energy.EnergyTests.test_saddle_solution_and_instability) ... ok
+test_static_radial_pressures (test_energy.EnergyTests.test_static_radial_pressures) ... ok
+test_trace_reverse_symbolic (test_energy.EnergyTests.test_trace_reverse_symbolic) ... ok
+test_vacuum (test_energy.EnergyTests.test_vacuum) ... ok
+test_wec_dec_random_observers (test_energy.EnergyTests.test_wec_dec_random_observers) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.239s
+
+OK
