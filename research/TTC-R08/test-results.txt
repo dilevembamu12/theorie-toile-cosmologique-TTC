@@ -1,0 +1,21 @@
+3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]
+NumPy 2.3.5 SymPy 1.14.0 SciPy 1.17.0
+test_boundary_green_identity (test_variation.VariationTests.test_boundary_green_identity) ... ok
+test_covariant_stress_identity (test_variation.VariationTests.test_covariant_stress_identity) ... ok
+test_densitized_variation (test_variation.VariationTests.test_densitized_variation) ... ok
+test_extended_phase_variation (test_variation.VariationTests.test_extended_phase_variation) ... ok
+test_flat_operator (test_variation.VariationTests.test_flat_operator) ... ok
+test_flrw_energy_and_charge_symbolic (test_variation.VariationTests.test_flrw_energy_and_charge_symbolic) ... ok
+test_flrw_numerical_balance (test_variation.VariationTests.test_flrw_numerical_balance) ... ok
+test_flrw_operator (test_variation.VariationTests.test_flrw_operator) ... ok
+test_polar_cartesian_residual (test_variation.VariationTests.test_polar_cartesian_residual) ... ok
+test_rindler_operator (test_variation.VariationTests.test_rindler_operator) ... ok
+test_robin_boundary_variation (test_variation.VariationTests.test_robin_boundary_variation) ... ok
+test_second_variation (test_variation.VariationTests.test_second_variation) ... ok
+test_shift_operator (test_variation.VariationTests.test_shift_operator) ... ok
+test_spherical_flat (test_variation.VariationTests.test_spherical_flat) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 3.538s
+
+OK
