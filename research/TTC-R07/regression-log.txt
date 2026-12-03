@@ -1,0 +1,182 @@
+
+=== TTC-R01 (minimum 8) ===
+test_gradients (test_dimensional_consistency.TestTTC.test_gradients) ... ok
+test_hessian (test_dimensional_consistency.TestTTC.test_hessian) ... ok
+test_original_dimensions_fail (test_dimensional_consistency.TestTTC.test_original_dimensions_fail) ... ok
+test_phase_metric (test_dimensional_consistency.TestTTC.test_phase_metric) ... ok
+test_potentials (test_dimensional_consistency.TestTTC.test_potentials) ... ok
+test_square_completion (test_dimensional_consistency.TestTTC.test_square_completion) ... ok
+test_vacuum (test_dimensional_consistency.TestTTC.test_vacuum) ... ok
+test_velocity (test_dimensional_consistency.TestTTC.test_velocity) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.041s
+
+OK
+
+=== TTC-R02 (minimum 11) ===
+test_cartesian_axis (test_geometry.GeometryTests.test_cartesian_axis) ... ok
+test_cartesian_determinant (test_geometry.GeometryTests.test_cartesian_determinant) ... ok
+test_circumference (test_geometry.GeometryTests.test_circumference) ... ok
+test_derrick (test_geometry.GeometryTests.test_derrick) ... ok
+test_exponential_singular (test_geometry.GeometryTests.test_exponential_singular) ... ok
+test_flat_reference (test_geometry.GeometryTests.test_flat_reference) ... ok
+test_no_half_winding (test_geometry.GeometryTests.test_no_half_winding) ... ok
+test_polar_pullback (test_geometry.GeometryTests.test_polar_pullback) ... ok
+test_positivity (test_geometry.GeometryTests.test_positivity) ... ok
+test_regular_curvature (test_geometry.GeometryTests.test_regular_curvature) ... ok
+test_windings (test_geometry.GeometryTests.test_windings) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 1.045s
+
+OK
+
+=== TTC-R03 (minimum 16) ===
+test_axis_hessian (test_potential.PotentialTests.test_axis_hessian) ... ok
+test_b_negative_branches (test_potential.PotentialTests.test_b_negative_branches) ... ok
+test_b_positive_branches (test_potential.PotentialTests.test_b_positive_branches) ... ok
+test_barrier (test_potential.PotentialTests.test_barrier) ... ok
+test_circle_hessian (test_potential.PotentialTests.test_circle_hessian) ... ok
+test_completion (test_potential.PotentialTests.test_completion) ... ok
+test_continuous_transition (test_potential.PotentialTests.test_continuous_transition) ... ok
+test_critical_trough (test_potential.PotentialTests.test_critical_trough) ... ok
+test_gradient_trough (test_potential.PotentialTests.test_gradient_trough) ... ok
+test_negative_beta_critical_trough (test_potential.PotentialTests.test_negative_beta_critical_trough) ... ok
+test_numeric_minimization (test_potential.PotentialTests.test_numeric_minimization) ... ok
+test_original_mapping (test_potential.PotentialTests.test_original_mapping) ... ok
+test_revised_mapping (test_potential.PotentialTests.test_revised_mapping) ... ok
+test_runaway_numeric (test_potential.PotentialTests.test_runaway_numeric) ... ok
+test_zero_beta_coupled (test_potential.PotentialTests.test_zero_beta_coupled) ... ok
+test_zero_beta_uncoupled (test_potential.PotentialTests.test_zero_beta_uncoupled) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.357s
+
+OK
+
+=== TTC-R04 (minimum 14) ===
+test_critical_and_tachyon (test_spectrum.SpectrumTests.test_critical_and_tachyon) ... ok
+test_decoupling_and_degeneracy (test_spectrum.SpectrumTests.test_decoupling_and_degeneracy) ... ok
+test_effective_kernel (test_spectrum.SpectrumTests.test_effective_kernel) ... ok
+test_exact_example (test_spectrum.SpectrumTests.test_exact_example) ... ok
+test_extension_and_rotation (test_spectrum.SpectrumTests.test_extension_and_rotation) ... ok
+test_hessian_and_stationarity (test_spectrum.SpectrumTests.test_hessian_and_stationarity) ... ok
+test_input_validation (test_spectrum.SpectrumTests.test_input_validation) ... ok
+test_inverse_identification (test_spectrum.SpectrumTests.test_inverse_identification) ... ok
+test_light_limit (test_spectrum.SpectrumTests.test_light_limit) ... ok
+test_near_critical_root (test_spectrum.SpectrumTests.test_near_critical_root) ... ok
+test_random_diagonalizations (test_spectrum.SpectrumTests.test_random_diagonalizations) ... ok
+test_stable_random (test_spectrum.SpectrumTests.test_stable_random) ... ok
+test_symmetric_dispersion (test_spectrum.SpectrumTests.test_symmetric_dispersion) ... ok
+test_trace_and_determinant_symbolic (test_spectrum.SpectrumTests.test_trace_and_determinant_symbolic) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.272s
+
+OK
+
+=== TTC-R05 (minimum 16) ===
+test_energy_and_charge (test_dynamics.DynamicsTests.test_energy_and_charge) ... ok
+test_free_tension_wave (test_dynamics.DynamicsTests.test_free_tension_wave) ... ok
+test_gradient_finite_difference (test_dynamics.DynamicsTests.test_gradient_finite_difference) ... ok
+test_graph_gradient (test_dynamics.DynamicsTests.test_graph_gradient) ... ok
+test_lattice_energy_gradient (test_dynamics.DynamicsTests.test_lattice_energy_gradient) ... ok
+test_linear_cfl (test_dynamics.DynamicsTests.test_linear_cfl) ... ok
+test_positive_energy (test_dynamics.DynamicsTests.test_positive_energy) ... ok
+test_relaxation (test_dynamics.DynamicsTests.test_relaxation) ... ok
+test_rotating_relative_equilibrium (test_dynamics.DynamicsTests.test_rotating_relative_equilibrium) ... ok
+test_spatial_second_order (test_dynamics.DynamicsTests.test_spatial_second_order) ... ok
+test_stationary_saddle_not_global_minimum (test_dynamics.DynamicsTests.test_stationary_saddle_not_global_minimum) ... ok
+test_stationary_vacuum (test_dynamics.DynamicsTests.test_stationary_vacuum) ... ok
+test_symbolic_gradient (test_dynamics.DynamicsTests.test_symbolic_gradient) ... ok
+test_tachyon_growth_at_symmetric_saddle (test_dynamics.DynamicsTests.test_tachyon_growth_at_symmetric_saddle) ... ok
+test_time_second_order (test_dynamics.DynamicsTests.test_time_second_order) ... ok
+test_verlet_reversible (test_dynamics.DynamicsTests.test_verlet_reversible) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.829s
+
+OK
+
+=== TTC-R06 (minimum 15) ===
+test_bianchi_4d (test_symmetries.SymmetryTests.test_bianchi_4d) ... ok
+test_gauge_covariance (test_symmetries.SymmetryTests.test_gauge_covariance) ... ok
+test_gauge_euler_sign (test_symmetries.SymmetryTests.test_gauge_euler_sign) ... ok
+test_global_noether_off_shell (test_symmetries.SymmetryTests.test_global_noether_off_shell) ... ok
+test_global_phase_potential (test_symmetries.SymmetryTests.test_global_phase_potential) ... ok
+test_graph_local_gauge_and_holonomy (test_symmetries.SymmetryTests.test_graph_local_gauge_and_holonomy) ... ok
+test_graph_symmetry_and_permutation (test_symmetries.SymmetryTests.test_graph_symmetry_and_permutation) ... ok
+test_lattice_local_charge (test_symmetries.SymmetryTests.test_lattice_local_charge) ... ok
+test_lorentz_kinetic (test_symmetries.SymmetryTests.test_lorentz_kinetic) ... ok
+test_poincare_angular_current (test_symmetries.SymmetryTests.test_poincare_angular_current) ... ok
+test_r05_rotation_equivariance (test_symmetries.SymmetryTests.test_r05_rotation_equivariance) ... ok
+test_scalar_euler_derivatives (test_symmetries.SymmetryTests.test_scalar_euler_derivatives) ... ok
+test_second_noether_identity (test_symmetries.SymmetryTests.test_second_noether_identity) ... ok
+test_stress_divergence (test_symmetries.SymmetryTests.test_stress_divergence) ... ok
+test_vector_mass (test_symmetries.SymmetryTests.test_vector_mass) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 1.101s
+
+OK
+{
+  "python": "3.13.5",
+  "dependencies": {
+    "numpy": "2.3.5",
+    "sympy": "1.14.0",
+    "scipy": "1.17.0"
+  },
+  "suites": [
+    {
+      "stage": "TTC-R01",
+      "minimum": 8,
+      "tests": 8,
+      "seconds": 0.041,
+      "passed": true,
+      "returncode": 0
+    },
+    {
+      "stage": "TTC-R02",
+      "minimum": 11,
+      "tests": 11,
+      "seconds": 1.045,
+      "passed": true,
+      "returncode": 0
+    },
+    {
+      "stage": "TTC-R03",
+      "minimum": 16,
+      "tests": 16,
+      "seconds": 0.357,
+      "passed": true,
+      "returncode": 0
+    },
+    {
+      "stage": "TTC-R04",
+      "minimum": 14,
+      "tests": 14,
+      "seconds": 0.272,
+      "passed": true,
+      "returncode": 0
+    },
+    {
+      "stage": "TTC-R05",
+      "minimum": 16,
+      "tests": 16,
+      "seconds": 0.829,
+      "passed": true,
+      "returncode": 0
+    },
+    {
+      "stage": "TTC-R06",
+      "minimum": 15,
+      "tests": 15,
+      "seconds": 1.101,
+      "passed": true,
+      "returncode": 0
+    }
+  ],
+  "total": 80,
+  "passed": true
+}
