@@ -10,7 +10,7 @@ permissions:
   contents: read
 jobs:
   foundations:
-    name: Scientific regression R01-R12
+    name: Scientific regression R01-R17
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:
@@ -27,8 +27,8 @@ jobs:
         run: |
           set -o pipefail
           mkdir -p ci-evidence
-          python research/TTC-R07/run_foundations.py --report ci-evidence/regression-summary.json | tee ci-evidence/regression-log.txt
           git rev-parse HEAD > ci-evidence/commit.txt
+          python research/TTC-R07/run_foundations.py --report ci-evidence/regression-summary.json | tee ci-evidence/regression-log.txt
       - name: Preserve validation evidence
         if: always()
         uses: actions/upload-artifact@v4
