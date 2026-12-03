@@ -1,6 +1,6 @@
 # TTC-R — Traçabilité v0.2.0-research
 
-P01–P06 et EQ01–EQ09 : [R07](../TTC-R07/TTC-R-CANONICAL-SPEC.md). EQ10–EQ14, TH06–TH07, C01–C05 : [R13](TTC-R-DYNAMIC-SPEC.md). La couverture d'un test ne prouve pas à elle seule un théorème. Les 208 méthodes historiques R01–R12 et R14–R17 et les 14 contrôles R13 doivent tous apparaître au moins une fois, sans double comptage dans la CI. TR15 et TR16 restent ouverts.
+P01–P06 et EQ01–EQ09 : [R07](../TTC-R07/TTC-R-CANONICAL-SPEC.md). EQ10–EQ14, TH06–TH07, C01–C05 : [R13](TTC-R-DYNAMIC-SPEC.md). La couverture d'un test ne prouve pas à elle seule un théorème. Les 224 méthodes scientifiques R01–R12 et R14–R18 et les 14 contrôles R13 doivent tous apparaître au moins une fois, sans double comptage dans la CI. TR15 et TR16 restent ouverts.
 
 | Exigence | Hypothèses | Formule / résultat | Vérifications (dossier : méthodes unittest) | Anomalies | Limites |
 |---|---|---|---|---|---|
@@ -20,7 +20,7 @@ P01–P06 et EQ01–EQ09 : [R07](../TTC-R07/TTC-R-CANONICAL-SPEC.md). EQ10–EQ1
 | TR14 — Holonomie | P06 ; liens complexes unitaires | Section 5, W_C | R06 : test_graph_local_gauge_and_holonomy | F59 | Frustration géométrique seulement |
 | TR15 — Gravitation et cosmologie | P01,P06 ; métrique dynamique non adoptée | Aucune équation gravitationnelle validée en phase 1 | R08–R17 : fonds prescrits puis G0/G1 candidats ; aucune gravité émergente ou validation empirique | F05–F11,F33,F34,F56 | Ouvert |
 | TR16 — Quantification et phénoménologie | P06 | Aucune dérivation validée de Schrödinger/Born, spin, générations ou matrices de mélange | Aucun benchmark empirique ; contre-exemples TR05/TR12 | F13–F20,F26,F36,F37,F42 | Ouvert |
-| TR17 — Reproductibilité | P06 | 208 tests scientifiques et 14 contrôles R13, manifestes | run_foundations.py ; CI 47014089124 ; contrôles R13 | F51 | Pas de validation empirique |
+| TR17 — Reproductibilité | P06 | 224 tests scientifiques et 14 contrôles R13, manifestes | run_foundations.py ; CI 47014089124 ; contrôles R13 | F51 | Pas de validation empirique |
 | TR18 — Variation covariante | P01–P05; EQ10 | Voir spécification v0.2.0 | R08 : test_flat_operator, test_flrw_operator, test_spherical_flat, test_rindler_operator, test_shift_operator, test_densitized_variation, test_polar_cartesian_residual | F60,F61 | Métrique prescrite |
 | TR19 — Frontières et variation seconde | P01–P05; EQ10,C01 | Voir spécification v0.2.0 | R08 : test_extended_phase_variation, test_boundary_green_identity, test_robin_boundary_variation, test_second_variation | F62,F63,F64 | Pas de problème initial-frontière général démontré |
 | TR20 — Bilan FLRW et tenseur covariant | P01–P05; EQ12,EQ13 | Voir spécification v0.2.0 | R08 : test_covariant_stress_identity, test_flrw_energy_and_charge_symbolic, test_flrw_numerical_balance | F65,F66,F67 | Fond imposé |
@@ -44,5 +44,8 @@ P01–P06 et EQ01–EQ09 : [R07](../TTC-R07/TTC-R-CANONICAL-SPEC.md). EQ10–EQ1
 | TR38 — Echelles et projection SP | P01–P05; G0/G1 selon étude | Documentation R17 | R17 : test_scaling_symmetry_symbolic, test_scaled_observables, test_lensing_projection, test_weak_field_scaling | F127,F128 | Pas de BTFR ni de lentillage relativiste instantané |
 | TR39 — Lentillage conforme R15 | P01–P05; G0/G1 selon étude | Documentation R15 | R15 : test_lensing_cancellation | F114,F115 | Somme des potentiels linéaire |
 | TR40 — Consolidation et provenance | P06 | Contrôles de livraison | R13 : test_register_sequence, test_traceability_sequence, test_exact_historical_coverage, test_flaw_references, test_gravity_gates, test_historical_blobs, test_delivery_blobs, test_delivery_completeness, test_historical_logs, test_dependencies, test_benchmark_reproduction, test_cross_module_spectrum, test_cross_module_stress, test_cross_module_lensing | F51,F98,F106,F120,F124 | Vérification logicielle, pas preuve physique |
+| TR41 — Friedmann et limites exactes | G0; fluides idéaux | R18 | R18 : test_constraint_identity, test_r14_limit, test_lcdm_recovery, test_dust_exact, test_radiation_exact, test_milne_exact, test_closed_curvature_constraint, test_invalid_inputs | F129,F135 | Fond homogène |
+| TR42 — Echanges et cadre physique | C04 optionnelle | R18 | R18 : test_exchange_sign, test_coupling_u1, test_coupled_conservation, test_physical_frame | F130,F131 | Pas de distances couplées |
+| TR43 — Oscillations et accélération | G0; cas découplé | R18 | R18 : test_vacuum_no_acceleration, test_refinement, test_oscillating_dust_limit, test_distances | F132–F136 | Pas de calibration ni perturbations |
 
 Les contrôles R13 portent sur la cohérence de ces références et sur des invariants entre modules. Les futures portes gravitationnelles sont définies séparément dans GRAVITY-GATES.md.
