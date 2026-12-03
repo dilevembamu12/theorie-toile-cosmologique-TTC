@@ -1,0 +1,21 @@
+test_fixed_mass_dilation (test_selfgrav.SelfGravityTests.test_fixed_mass_dilation) ... ok
+test_lensing_projection (test_selfgrav.SelfGravityTests.test_lensing_projection) ... ok
+test_mass_conservation_poisson (test_selfgrav.SelfGravityTests.test_mass_conservation_poisson) ... ok
+test_nodeless_and_binding (test_selfgrav.SelfGravityTests.test_nodeless_and_binding) ... ok
+test_outer_matching (test_selfgrav.SelfGravityTests.test_outer_matching) ... ok
+test_refinement_and_kepler_tail (test_selfgrav.SelfGravityTests.test_refinement_and_kepler_tail) ... ok
+test_regular_centre (test_selfgrav.SelfGravityTests.test_regular_centre) ... ok
+test_residual (test_selfgrav.SelfGravityTests.test_residual) ... ok
+test_rotating_asymptotic_obstruction (test_selfgrav.SelfGravityTests.test_rotating_asymptotic_obstruction) ... ok
+test_scaled_observables (test_selfgrav.SelfGravityTests.test_scaled_observables) ... ok
+test_scaling_symmetry_symbolic (test_selfgrav.SelfGravityTests.test_scaling_symmetry_symbolic) ... ok
+test_schwarzschild_exterior (test_selfgrav.SelfGravityTests.test_schwarzschild_exterior) ... ok
+test_static_active_source (test_selfgrav.SelfGravityTests.test_static_active_source) ... ok
+test_vacuum_spherical_rhs (test_selfgrav.SelfGravityTests.test_vacuum_spherical_rhs) ... ok
+test_virial_eigenvalue_balance (test_selfgrav.SelfGravityTests.test_virial_eigenvalue_balance) ... ok
+test_weak_field_scaling (test_selfgrav.SelfGravityTests.test_weak_field_scaling) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.391s
+
+OK
