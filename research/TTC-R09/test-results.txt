@@ -1,0 +1,17 @@
+test_adm_inverse (test_cauchy.CauchyTests.test_adm_inverse) ... ok
+test_canonical_inverse_and_derivative (test_cauchy.CauchyTests.test_canonical_inverse_and_derivative) ... ok
+test_characteristics (test_cauchy.CauchyTests.test_characteristics) ... ok
+test_discrete_exact_cfl_one (test_cauchy.CauchyTests.test_discrete_exact_cfl_one) ... ok
+test_exact_causal_support (test_cauchy.CauchyTests.test_exact_causal_support) ... ok
+test_hamilton_equations_symbolic (test_cauchy.CauchyTests.test_hamilton_equations_symbolic) ... ok
+test_invalid_metric (test_cauchy.CauchyTests.test_invalid_metric) ... ok
+test_legendre_symbolic (test_cauchy.CauchyTests.test_legendre_symbolic) ... ok
+test_shift_energy (test_cauchy.CauchyTests.test_shift_energy) ... ok
+test_shifted_massive_dispersion (test_cauchy.CauchyTests.test_shifted_massive_dispersion) ... ok
+test_symmetric_hyperbolic (test_cauchy.CauchyTests.test_symmetric_hyperbolic) ... ok
+test_wave_convergence (test_cauchy.CauchyTests.test_wave_convergence) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.252s
+
+OK
