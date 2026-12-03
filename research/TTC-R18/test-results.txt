@@ -1,0 +1,21 @@
+test_closed_curvature_constraint (test_cosmology.CosmologyTests.test_closed_curvature_constraint) ... ok
+test_constraint_identity (test_cosmology.CosmologyTests.test_constraint_identity) ... ok
+test_coupled_conservation (test_cosmology.CosmologyTests.test_coupled_conservation) ... ok
+test_coupling_u1 (test_cosmology.CosmologyTests.test_coupling_u1) ... ok
+test_distances (test_cosmology.CosmologyTests.test_distances) ... ok
+test_dust_exact (test_cosmology.CosmologyTests.test_dust_exact) ... ok
+test_exchange_sign (test_cosmology.CosmologyTests.test_exchange_sign) ... ok
+test_invalid_inputs (test_cosmology.CosmologyTests.test_invalid_inputs) ... ok
+test_lcdm_recovery (test_cosmology.CosmologyTests.test_lcdm_recovery) ... ok
+test_milne_exact (test_cosmology.CosmologyTests.test_milne_exact) ... ok
+test_oscillating_dust_limit (test_cosmology.CosmologyTests.test_oscillating_dust_limit) ... ok
+test_physical_frame (test_cosmology.CosmologyTests.test_physical_frame) ... ok
+test_r14_limit (test_cosmology.CosmologyTests.test_r14_limit) ... ok
+test_radiation_exact (test_cosmology.CosmologyTests.test_radiation_exact) ... ok
+test_refinement (test_cosmology.CosmologyTests.test_refinement) ... ok
+test_vacuum_no_acceleration (test_cosmology.CosmologyTests.test_vacuum_no_acceleration) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.461s
+
+OK
