@@ -1,0 +1,23 @@
+3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]
+NumPy 2.3.5 SymPy 1.14.0
+test_energy_and_charge (test_dynamics.DynamicsTests.test_energy_and_charge) ... ok
+test_free_tension_wave (test_dynamics.DynamicsTests.test_free_tension_wave) ... ok
+test_gradient_finite_difference (test_dynamics.DynamicsTests.test_gradient_finite_difference) ... ok
+test_graph_gradient (test_dynamics.DynamicsTests.test_graph_gradient) ... ok
+test_lattice_energy_gradient (test_dynamics.DynamicsTests.test_lattice_energy_gradient) ... ok
+test_linear_cfl (test_dynamics.DynamicsTests.test_linear_cfl) ... ok
+test_positive_energy (test_dynamics.DynamicsTests.test_positive_energy) ... ok
+test_relaxation (test_dynamics.DynamicsTests.test_relaxation) ... ok
+test_rotating_relative_equilibrium (test_dynamics.DynamicsTests.test_rotating_relative_equilibrium) ... ok
+test_spatial_second_order (test_dynamics.DynamicsTests.test_spatial_second_order) ... ok
+test_stationary_saddle_not_global_minimum (test_dynamics.DynamicsTests.test_stationary_saddle_not_global_minimum) ... ok
+test_stationary_vacuum (test_dynamics.DynamicsTests.test_stationary_vacuum) ... ok
+test_symbolic_gradient (test_dynamics.DynamicsTests.test_symbolic_gradient) ... ok
+test_tachyon_growth_at_symmetric_saddle (test_dynamics.DynamicsTests.test_tachyon_growth_at_symmetric_saddle) ... ok
+test_time_second_order (test_dynamics.DynamicsTests.test_time_second_order) ... ok
+test_verlet_reversible (test_dynamics.DynamicsTests.test_verlet_reversible) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 1.610s
+
+OK
