@@ -1,6 +1,6 @@
-# TTC-R — Registre consolidé v0.2.0-research (F01–F128)
+# TTC-R — Registre consolidé v0.2.0-research (F01–F136)
 
-Registre historique fusionné à partir de R07 et des cinq registres R08–R12. Les statuts ci-dessous décrivent des résultats conditionnels ou des réserves : 128 références ne sont ni 98 anomalies indépendantes ni 98 problèmes résolus. Les anciens documents restent intacts. F43 : la colonne source mal alignée de R07 a été corrigée. Les références anciennes F05–F11, F33–F34, F43 et F56 ont été rapprochées des résultats ultérieurs, sans supprimer les questions ouvertes. Les extensions ne sont pas adoptées.
+Registre historique fusionné à partir de R07 et des cinq registres R08–R12. Les statuts ci-dessous décrivent des résultats conditionnels ou des réserves : 136 références ne sont ni 98 anomalies indépendantes ni 98 problèmes résolus. Les anciens documents restent intacts. F43 : la colonne source mal alignée de R07 a été corrigée. Les références anciennes F05–F11, F33–F34, F43 et F56 ont été rapprochées des résultats ultérieurs, sans supprimer les questions ouvertes. Les extensions ne sont pas adoptées.
 
 | ID | Anomalie / réserve | État consolidé | Suite | Source | Chantier |
 |---|---|---|---|---|---|
@@ -133,6 +133,15 @@ Registre historique fusionné à partir de R07 et des cinq registres R08–R12. 
 | F126 | Coeur scalaire isolé assimilé à halo de courbe plate | Masse finie et asymptote keplérienne | Validation physique et limites du modèle | TTC-R17 | GRAV/COSMO |
 | F127 | Masse scalaire assimilée à masse baryonique | Relation BTFR non dérivée | Validation physique et limites du modèle | TTC-R17 | GRAV/COSMO |
 | F128 | Lentillage instantané assimilé au profil moyenné | Projection faible, corrections temporelles ouvertes | Validation physique et limites du modèle | TTC-R17 | GRAV/COSMO |
+
+| F129 | Courbure spatiale négligée | Friedmann généralisé | Perturbations et calibration commune | TTC-R18 | GRAV/COSMO |
+| F130 | Échanges matière-Toile sans conservation totale | Bilans réconciliés | Perturbations et calibration commune | TTC-R18 | GRAV/COSMO |
+| F131 | Taux d'expansion des cadres confondus | Transformation dérivée | Perturbations et calibration commune | TTC-R18 | GRAV/COSMO |
+| F132 | Mode massif assimilé à matière froide dans tous les régimes | Limite oscillatoire conditionnelle | Perturbations et calibration commune | TTC-R18 | GRAV/COSMO |
+| F133 | Double comptabilisation de matière noire | Benchmark de substitution | Perturbations et calibration commune | TTC-R18 | GRAV/COSMO |
+| F134 | Vide TTC assimilé à énergie noire | Obstruction confirmée | Perturbations et calibration commune | TTC-R18 | GRAV/COSMO |
+| F135 | Accord sur H(z) assimilé à validation cosmologique | Perturbations et données nécessaires | Perturbations et calibration commune | TTC-R18 | GRAV/COSMO |
+| F136 | Paramètres galactiques et cosmologiques indépendants | Calibration commune nécessaire | Perturbations et calibration commune | TTC-R18 | GRAV/COSMO |
 
 ## Recoupements et réserves bloquantes
 - F05/F96 : invariance conforme de la lumière ; rétroaction métrique ouverte.
