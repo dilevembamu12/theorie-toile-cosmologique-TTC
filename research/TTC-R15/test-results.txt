@@ -1,0 +1,23 @@
+test_ball_form_factor_quadrature (test_newton.NewtonTests.test_ball_form_factor_quadrature) ... ok
+test_canonical_hessian (test_newton.NewtonTests.test_canonical_hessian) ... ok
+test_cassini_tolerance (test_newton.NewtonTests.test_cassini_tolerance) ... ok
+test_charge_sum_rule (test_newton.NewtonTests.test_charge_sum_rule) ... ok
+test_decoupling (test_newton.NewtonTests.test_decoupling) ... ok
+test_exact_frame_cancellation (test_newton.NewtonTests.test_exact_frame_cancellation) ... ok
+test_extended_exterior_slope (test_newton.NewtonTests.test_extended_exterior_slope) ... ok
+test_force_is_potential_gradient (test_newton.NewtonTests.test_force_is_potential_gradient) ... ok
+test_g0_r12 (test_newton.NewtonTests.test_g0_r12) ... ok
+test_gamma_formula (test_newton.NewtonTests.test_gamma_formula) ... ok
+test_generalized_modes (test_newton.NewtonTests.test_generalized_modes) ... ok
+test_invalid_inputs (test_newton.NewtonTests.test_invalid_inputs) ... ok
+test_large_radius (test_newton.NewtonTests.test_large_radius) ... ok
+test_lensing_cancellation (test_newton.NewtonTests.test_lensing_cancellation) ... ok
+test_massless_limit (test_newton.NewtonTests.test_massless_limit) ... ok
+test_orbit_slope (test_newton.NewtonTests.test_orbit_slope) ... ok
+test_two_constants (test_newton.NewtonTests.test_two_constants) ... ok
+test_yukawa_green (test_newton.NewtonTests.test_yukawa_green) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.249s
+
+OK
