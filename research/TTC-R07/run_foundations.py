@@ -1,4 +1,4 @@
-"""Isolated regression runner for TTC-R01 through TTC-R09 (Python 3.13)."""
+"""Isolated regression runner for TTC-R01 through TTC-R12 (Python 3.13)."""
 import argparse
 import importlib.metadata
 import json
@@ -8,7 +8,7 @@ import subprocess
 import sys
 
 BASE = pathlib.Path(__file__).resolve().parent.parent
-EXPECTED = {"01": 8, "02": 11, "03": 16, "04": 14, "05": 16, "06": 15, "08": 14, "09": 12}
+EXPECTED = {"01": 8, "02": 11, "03": 16, "04": 14, "05": 16, "06": 15, "08": 14, "09": 12, "10": 14, "11": 12, "12": 14}
 
 
 def main():
@@ -17,6 +17,12 @@ def main():
     args = parser.parse_args()
     report = {"python": sys.version.split()[0], "dependencies": {
         k: importlib.metadata.version(k) for k in ("numpy", "sympy", "scipy")}, "suites": []}
+    # Reject a test-bearing research stage omitted from the regression registry.
+    discovered = {p.name.removeprefix("TTC-R") for p in BASE.glob("TTC-R[0-9][0-9]") if p.is_dir() and any(p.glob("test_*.py"))}
+    unregistered = sorted(discovered - set(EXPECTED))
+    if unregistered:
+        print("ERROR: unregistered research test suites: " + ", ".join(unregistered), file=sys.stderr)
+        return 1
     for stage, minimum in EXPECTED.items():
         folder = BASE / ("TTC-R" + stage)
         print(f"\n=== TTC-R{stage} (minimum {minimum}) ===", flush=True)
