@@ -1,0 +1,17 @@
+test_asymptotic_energy_lower_bound (test_radial.RadialTests.test_asymptotic_energy_lower_bound) ... ok
+test_current_flux_and_phase_energy (test_radial.RadialTests.test_current_flux_and_phase_energy) ... ok
+test_domain_refinement (test_radial.RadialTests.test_domain_refinement) ... ok
+test_exact_inverse_radius_obstruction (test_radial.RadialTests.test_exact_inverse_radius_obstruction) ... ok
+test_manufactured_decoupled_source (test_radial.RadialTests.test_manufactured_decoupled_source) ... ok
+test_model_domain (test_radial.RadialTests.test_model_domain) ... ok
+test_nonlinear_response (test_radial.RadialTests.test_nonlinear_response) ... ok
+test_regular_centre_and_robin (test_radial.RadialTests.test_regular_centre_and_robin) ... ok
+test_sourced_virial (test_radial.RadialTests.test_sourced_virial) ... ok
+test_vacuum_bvp (test_radial.RadialTests.test_vacuum_bvp) ... ok
+test_weak_source_linearization (test_radial.RadialTests.test_weak_source_linearization) ... ok
+test_yukawa (test_radial.RadialTests.test_yukawa) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.462s
+
+OK
