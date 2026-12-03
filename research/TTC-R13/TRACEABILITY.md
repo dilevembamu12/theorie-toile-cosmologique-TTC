@@ -47,5 +47,8 @@ P01–P06 et EQ01–EQ09 : [R07](../TTC-R07/TTC-R-CANONICAL-SPEC.md). EQ10–EQ1
 | TR41 — Friedmann et limites exactes | G0; fluides idéaux | R18 | R18 : test_constraint_identity, test_r14_limit, test_lcdm_recovery, test_dust_exact, test_radiation_exact, test_milne_exact, test_closed_curvature_constraint, test_invalid_inputs | F129,F135 | Fond homogène |
 | TR42 — Echanges et cadre physique | C04 optionnelle | R18 | R18 : test_exchange_sign, test_coupling_u1, test_coupled_conservation, test_physical_frame | F130,F131 | Pas de distances couplées |
 | TR43 — Oscillations et accélération | G0; cas découplé | R18 | R18 : test_vacuum_no_acceleration, test_refinement, test_oscillating_dust_limit, test_distances | F132–F136 | Pas de calibration ni perturbations |
+| TR44 — Perturbations relativistes canoniques | G0 minimal | R19 | R19 : test_hessian_symbolic, test_vacuum_spectrum, test_density_vacuum, test_density_linearization | F137,F138 | Equations analytiques ; pas de solveur relativiste complet |
+| TR45 — Croissance moyenne et domaine SP | G0 dilué | R19 | R19 : test_jeans_balance, test_jeans_scaling, test_eds_growth, test_pressureless_limit, test_zero_scalar_fraction, test_large_scale_limit, test_small_scale_suppression, test_exact_eds_scalar, test_refinement, test_domain, test_invalid | F139–F142,F144 | Sous-horizon, conditions initiales communes, pas de transfert primordial |
+| TR46 — Cohérence des échelles galactiques et cosmologiques | G0, mode libre | R19 | R19 : test_mass_units_and_core | F143 | Relation conditionnelle, pas de calibration commune |
 
 Les contrôles R13 portent sur la cohérence de ces références et sur des invariants entre modules. Les futures portes gravitationnelles sont définies séparément dans GRAVITY-GATES.md.
