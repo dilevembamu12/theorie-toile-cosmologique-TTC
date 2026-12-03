@@ -1,6 +1,6 @@
-# TTC-R — Registre consolidé v0.2.0-research (F01–F98)
+# TTC-R — Registre consolidé v0.2.0-research (F01–F128)
 
-Registre historique fusionné à partir de R07 et des cinq registres R08–R12. Les statuts ci-dessous décrivent des résultats conditionnels ou des réserves : 98 références ne sont ni 98 anomalies indépendantes ni 98 problèmes résolus. Les anciens documents restent intacts. F43 : la colonne source mal alignée de R07 a été corrigée. Les références anciennes F05–F11, F33–F34, F43 et F56 ont été rapprochées des résultats ultérieurs, sans supprimer les questions ouvertes. Les extensions ne sont pas adoptées.
+Registre historique fusionné à partir de R07 et des cinq registres R08–R12. Les statuts ci-dessous décrivent des résultats conditionnels ou des réserves : 128 références ne sont ni 98 anomalies indépendantes ni 98 problèmes résolus. Les anciens documents restent intacts. F43 : la colonne source mal alignée de R07 a été corrigée. Les références anciennes F05–F11, F33–F34, F43 et F56 ont été rapprochées des résultats ultérieurs, sans supprimer les questions ouvertes. Les extensions ne sont pas adoptées.
 
 | ID | Anomalie / réserve | État consolidé | Suite | Source | Chantier |
 |---|---|---|---|---|---|
@@ -103,6 +103,37 @@ Registre historique fusionné à partir de R07 et des cinq registres R08–R12. 
 | F97 | Force Yukawa assimilée à plateau asymptotique | Décroissance pour masses positives | Tester la candidate et ses contraintes physiques | TTC-R12 | GRAV/COSMO |
 | F98 | Couplage candidat assimilé à prédiction | Calibration et métrique dynamique ouvertes | Tester la candidate et ses contraintes physiques | TTC-R12 | GRAV/COSMO |
 
+| F99 | Gravitation Einstein présentée comme émergente | Postulat explicite G0 | Validation physique et limites du modèle | TTC-R14 | GRAV/COSMO |
+| F100 | Métrique purement conforme supposée suffisante | Restriction des degrés de liberté | Validation physique et limites du modèle | TTC-R14 | GRAV/COSMO |
+| F101 | Trace assimilée aux équations d'Einstein | Contre-exemple R=0 et G non nul | Validation physique et limites du modèle | TTC-R14 | GRAV/COSMO |
+| F102 | Constante gravitationnelle variable sans action | G1 candidate covariante | Validation physique et limites du modèle | TTC-R14 | GRAV/COSMO |
+| F103 | Potentiel positif assimilé à stabilité cinétique gravitationnelle | Positivité cinétique conditionnelle à F>0 | Validation physique et limites du modèle | TTC-R14 | GRAV/COSMO |
+| F104 | Spectre indépendant de la courbure couplée | Valeurs propres généralisées au vide | Validation physique et limites du modèle | TTC-R14 | GRAV/COSMO |
+| F105 | FLRW sans contrôle des contraintes | Contrainte de Friedmann testée | Validation physique et limites du modèle | TTC-R14 | GRAV/COSMO |
+| F106 | Expansion numérique assimilée à validation observationnelle | Calibration et comparaison ouvertes | Validation physique et limites du modèle | TTC-R14 | GRAV/COSMO |
+| F107 | Constante de gravitation assimilée à inverse de F | Couplages tensoriel, potentiel et force distincts | Validation physique et limites du modèle | TTC-R15 | GRAV/COSMO |
+| F108 | Couplages indépendants | bE combiné | Validation physique et limites du modèle | TTC-R15 | GRAV/COSMO |
+| F109 | Normalisation sans métrique cinétique | Modes généralisés | Validation physique et limites du modèle | TTC-R15 | GRAV/COSMO |
+| F110 | Potentiel assimilé à force | Facteur 1+mr | Validation physique et limites du modèle | TTC-R15 | GRAV/COSMO |
+| F111 | Yukawa assimilé à courbes plates | Pente extérieure ≤−1/2 | Validation physique et limites du modèle | TTC-R15 | GRAV/COSMO |
+| F112 | Contraintes locales ignorées | Borne illustrative longue portée | Validation physique et limites du modèle | TTC-R15 | GRAV/COSMO |
+| F113 | Source étendue assimilée à ponctuelle | Facteur de forme | Validation physique et limites du modèle | TTC-R15 | GRAV/COSMO |
+| F114 | Renforcement orbital assimilé à lentillage | Annulation conforme linéaire | Validation physique et limites du modèle | TTC-R15 | GRAV/COSMO |
+| F115 | Force scalaire assimilée à déviation lumineuse | Annulation conforme directe | Validation physique et limites du modèle | TTC-R16 | GRAV/COSMO |
+| F116 | Délai de coordonnées assimilé à mesure Cassini | Chronométrie physique complète ouverte | Validation physique et limites du modèle | TTC-R16 | GRAV/COSMO |
+| F117 | Masse dynamique assimilée à masse de lentillage | Rapport distinct R15 | Validation physique et limites du modèle | TTC-R16 | GRAV/COSMO |
+| F118 | Pressions anisotropes ignorées | Source radiale et gradient de lentillage dérivés | Validation physique et limites du modèle | TTC-R16 | GRAV/COSMO |
+| F119 | Masse locale assimilée à masse de lentillage intégrée | Intégrale de Born distincte | Validation physique et limites du modèle | TTC-R16 | GRAV/COSMO |
+| F120 | Profil extérieur assimilé à solution auto-cohérente | Raccordement intérieur et ordres supérieurs ouverts | Validation physique et limites du modèle | TTC-R16 | GRAV/COSMO |
+| F121 | Phase harmonique supposée former une étoile de bosons au vide TTC | Masse et charge divergentes pour omega non nul | Validation physique et limites du modèle | TTC-R17 | GRAV/COSMO |
+| F122 | Gravité supposée lever l'obstruction statique | No-go sphérique régulier sans source sous G0 | Validation physique et limites du modèle | TTC-R17 | GRAV/COSMO |
+| F123 | Mode réel assimilé à phase complexe fondamentale | Enveloppe SP et charge U(1) distinctes | Validation physique et limites du modèle | TTC-R17 | GRAV/COSMO |
+| F124 | Solution SP assimilée à oscillaton relativiste complet | Approximation diluée à un mode seulement | Validation physique et limites du modèle | TTC-R17 | GRAV/COSMO |
+| F125 | Viriel assimilé à stabilité générale | Minimum testé uniquement sous dilatation à masse fixée | Validation physique et limites du modèle | TTC-R17 | GRAV/COSMO |
+| F126 | Coeur scalaire isolé assimilé à halo de courbe plate | Masse finie et asymptote keplérienne | Validation physique et limites du modèle | TTC-R17 | GRAV/COSMO |
+| F127 | Masse scalaire assimilée à masse baryonique | Relation BTFR non dérivée | Validation physique et limites du modèle | TTC-R17 | GRAV/COSMO |
+| F128 | Lentillage instantané assimilé au profil moyenné | Projection faible, corrections temporelles ouvertes | Validation physique et limites du modèle | TTC-R17 | GRAV/COSMO |
+
 ## Recoupements et réserves bloquantes
 - F05/F96 : invariance conforme de la lumière ; rétroaction métrique ouverte.
 - F07/F82–F87/F90/F97 : profil galactique et portée ; aucune courbe prédite.
@@ -113,3 +144,5 @@ Registre historique fusionné à partir de R07 et des cinq registres R08–R12. 
 - F28/F50/F59 : vérité sémantique distincte de l'énergie et de l'holonomie.
 - F43–F49/F51/F63/F68–F73/F92 : conditions de stabilité, causalité, contraintes, résidus et convergence.
 La clôture R13 est une clôture de livraison, pas une fermeture des réserves physiques. Voir GRAVITY-GATES.md.
+
+R14–R17 : G0/G1 postulés, Yukawa linéaire insuffisant, lentillage perturbatif, SP dilué seulement. Les réserves expérimentales restent ouvertes.
