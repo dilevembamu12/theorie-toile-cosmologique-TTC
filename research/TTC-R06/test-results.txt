@@ -1,0 +1,22 @@
+3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]
+NumPy 2.3.5 SymPy 1.14.0
+test_bianchi_4d (test_symmetries.SymmetryTests.test_bianchi_4d) ... ok
+test_gauge_covariance (test_symmetries.SymmetryTests.test_gauge_covariance) ... ok
+test_gauge_euler_sign (test_symmetries.SymmetryTests.test_gauge_euler_sign) ... ok
+test_global_noether_off_shell (test_symmetries.SymmetryTests.test_global_noether_off_shell) ... ok
+test_global_phase_potential (test_symmetries.SymmetryTests.test_global_phase_potential) ... ok
+test_graph_local_gauge_and_holonomy (test_symmetries.SymmetryTests.test_graph_local_gauge_and_holonomy) ... ok
+test_graph_symmetry_and_permutation (test_symmetries.SymmetryTests.test_graph_symmetry_and_permutation) ... ok
+test_lattice_local_charge (test_symmetries.SymmetryTests.test_lattice_local_charge) ... ok
+test_lorentz_kinetic (test_symmetries.SymmetryTests.test_lorentz_kinetic) ... ok
+test_poincare_angular_current (test_symmetries.SymmetryTests.test_poincare_angular_current) ... ok
+test_r05_rotation_equivariance (test_symmetries.SymmetryTests.test_r05_rotation_equivariance) ... ok
+test_scalar_euler_derivatives (test_symmetries.SymmetryTests.test_scalar_euler_derivatives) ... ok
+test_second_noether_identity (test_symmetries.SymmetryTests.test_second_noether_identity) ... ok
+test_stress_divergence (test_symmetries.SymmetryTests.test_stress_divergence) ... ok
+test_vector_mass (test_symmetries.SymmetryTests.test_vector_mass) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 1.069s
+
+OK
