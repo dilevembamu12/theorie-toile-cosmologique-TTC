@@ -1,6 +1,6 @@
-# TTC-R — Registre consolidé v0.2.0-research (F01–F136)
+# TTC-R — Registre consolidé v0.2.0-research (F01–F144)
 
-Registre historique fusionné à partir de R07 et des cinq registres R08–R12. Les statuts ci-dessous décrivent des résultats conditionnels ou des réserves : 136 références ne sont ni 98 anomalies indépendantes ni 98 problèmes résolus. Les anciens documents restent intacts. F43 : la colonne source mal alignée de R07 a été corrigée. Les références anciennes F05–F11, F33–F34, F43 et F56 ont été rapprochées des résultats ultérieurs, sans supprimer les questions ouvertes. Les extensions ne sont pas adoptées.
+Registre historique fusionné à partir de R07 et des cinq registres R08–R12. Les statuts ci-dessous décrivent des résultats conditionnels ou des réserves : 144 références ne sont ni 98 anomalies indépendantes ni 98 problèmes résolus. Les anciens documents restent intacts. F43 : la colonne source mal alignée de R07 a été corrigée. Les références anciennes F05–F11, F33–F34, F43 et F56 ont été rapprochées des résultats ultérieurs, sans supprimer les questions ouvertes. Les extensions ne sont pas adoptées.
 
 | ID | Anomalie / réserve | État consolidé | Suite | Source | Chantier |
 |---|---|---|---|---|---|
@@ -142,6 +142,15 @@ Registre historique fusionné à partir de R07 et des cinq registres R08–R12. 
 | F134 | Vide TTC assimilé à énergie noire | Obstruction confirmée | Perturbations et calibration commune | TTC-R18 | GRAV/COSMO |
 | F135 | Accord sur H(z) assimilé à validation cosmologique | Perturbations et données nécessaires | Perturbations et calibration commune | TTC-R18 | GRAV/COSMO |
 | F136 | Paramètres galactiques et cosmologiques indépendants | Calibration commune nécessaire | Perturbations et calibration commune | TTC-R18 | GRAV/COSMO |
+
+| F137 | Accord du fond assimilé à croissance | Perturbations calculées séparément | Transfert primordial, données et calibration commune | TTC-R19 | GRAV/COSMO |
+| F138 | Vide scalaire assimilé à source linéaire | Stress du vide nul au premier ordre | Transfert primordial, données et calibration commune | TTC-R19 | GRAV/COSMO |
+| F139 | Pression des gradients négligée | Terme k⁴/(4m²a⁴) | Transfert primordial, données et calibration commune | TTC-R19 | GRAV/COSMO |
+| F140 | Jeans assimilé à seuil absolu en mélange | Echelle de référence conditionnelle | Transfert primordial, données et calibration commune | TTC-R19 | GRAV/COSMO |
+| F141 | Approximation non relativiste hors domaine | Diagnostics de validité | Transfert primordial, données et calibration commune | TTC-R19 | GRAV/COSMO |
+| F142 | Rapport de croissance assimilé au spectre primordial | Transfert complet ouvert | Transfert primordial, données et calibration commune | TTC-R19 | GRAV/COSMO |
+| F143 | Paramètres galactiques et cosmologiques indépendants | Relation commune conditionnelle | Transfert primordial, données et calibration commune | TTC-R19 | GRAV/COSMO |
+| F144 | Simulation assimilée à validation observationnelle | Calibration et données ouvertes | Transfert primordial, données et calibration commune | TTC-R19 | GRAV/COSMO |
 
 ## Recoupements et réserves bloquantes
 - F05/F96 : invariance conforme de la lumière ; rétroaction métrique ouverte.
