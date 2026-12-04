@@ -1,6 +1,6 @@
-# TTC-R — Registre consolidé v0.2.0-research (F01–F144)
+# TTC-R — Registre consolidé v0.2.0-research (F01–F152)
 
-Registre historique fusionné à partir de R07 et des cinq registres R08–R12. Les statuts ci-dessous décrivent des résultats conditionnels ou des réserves : 144 références ne sont ni 98 anomalies indépendantes ni 98 problèmes résolus. Les anciens documents restent intacts. F43 : la colonne source mal alignée de R07 a été corrigée. Les références anciennes F05–F11, F33–F34, F43 et F56 ont été rapprochées des résultats ultérieurs, sans supprimer les questions ouvertes. Les extensions ne sont pas adoptées.
+Registre historique fusionné à partir de R07 et des cinq registres R08–R12. Les statuts ci-dessous décrivent des résultats conditionnels ou des réserves : 152 références ne sont ni 98 anomalies indépendantes ni 98 problèmes résolus. Les anciens documents restent intacts. F43 : la colonne source mal alignée de R07 a été corrigée. Les références anciennes F05–F11, F33–F34, F43 et F56 ont été rapprochées des résultats ultérieurs, sans supprimer les questions ouvertes. Les extensions ne sont pas adoptées.
 
 | ID | Anomalie / réserve | État consolidé | Suite | Source | Chantier |
 |---|---|---|---|---|---|
@@ -151,6 +151,15 @@ Registre historique fusionné à partir de R07 et des cinq registres R08–R12. 
 | F142 | Rapport de croissance assimilé au spectre primordial | Transfert complet ouvert | Transfert primordial, données et calibration commune | TTC-R19 | GRAV/COSMO |
 | F143 | Paramètres galactiques et cosmologiques indépendants | Relation commune conditionnelle | Transfert primordial, données et calibration commune | TTC-R19 | GRAV/COSMO |
 | F144 | Simulation assimilée à validation observationnelle | Calibration et données ouvertes | Transfert primordial, données et calibration commune | TTC-R19 | GRAV/COSMO |
+
+| F145 | Validation numérique assimilée à adéquation observationnelle | Rejet du coeur isolé selon le seuil pilote | Validation physique conjointe et données indépendantes | TTC-R20 | GRAV/COSMO |
+| F146 | Calibration et évaluation confondues | Séparation radiale et en redshift ; pas de test intergalaxies | Validation physique conjointe et données indépendantes | TTC-R20 | GRAV/COSMO |
+| F147 | Provenance et incertitudes supposées exactes | Entrées transcrites verrouillées ; covariance complète et contrôle indépendant ouverts | Validation physique conjointe et données indépendantes | TTC-R20 | GRAV/COSMO |
+| F148 | Superposition coeur-baryons assimilée à solution auto-cohérente | Approximation explicitée ; SP avec baryons et halo étendu ouverts | Validation physique conjointe et données indépendantes | TTC-R20 | GRAV/COSMO |
+| F149 | Masse scalaire déduite du seul fond H(z) | Non-identifiabilité dans la limite poussière | Validation physique conjointe et données indépendantes | TTC-R20 | GRAV/COSMO |
+| F150 | Limite Lyman-alpha assimilée à exclusion universelle | Comparaison conditionnelle ; transfert et vraisemblance propres ouverts | Validation physique conjointe et données indépendantes | TTC-R20 | GRAV/COSMO |
+| F151 | Comparaison NFW assimilée à simulation LCDM complète | Baseline phénoménologique ; seuil pilote non satisfait | Validation physique conjointe et données indépendantes | TTC-R20 | GRAV/COSMO |
+| F152 | Cassini ou profil projeté assimilés à validation du lentillage galactique | G0 local compatible ; observations de lentillage et likelihood conjointe ouvertes | Validation physique conjointe et données indépendantes | TTC-R20 | GRAV/COSMO |
 
 ## Recoupements et réserves bloquantes
 - F05/F96 : invariance conforme de la lumière ; rétroaction métrique ouverte.
