@@ -1,4 +1,4 @@
-"""R13 consolidation gates for the R01-R19 closure snapshot.
+"""R13 consolidation gates for the R01-R20 closure snapshot.
 
 Checks prove repository consistency and reproducibility, not physical validity.
 Run in the research checkout with the locked R07 dependencies.
@@ -17,8 +17,8 @@ import numpy as np
 
 BASE = Path(__file__).resolve().parent.parent
 HERE = BASE / "TTC-R13"
-STAGES = ("01","02","03","04","05","06","08","09","10","11","12","13","14","15","16","17","18","19")
-COUNTS = dict(zip(STAGES, (8,11,16,14,16,15,14,12,14,12,14,14,15,18,13,16,16,16)))
+STAGES = ("01","02","03","04","05","06","08","09","10","11","12","13","14","15","16","17","18","19","20")
+COUNTS = dict(zip(STAGES, (8,11,16,14,16,15,14,12,14,12,14,14,15,18,13,16,16,16,18)))
 DELIVERIES = {
     "14": ("ttc_gravity.py","test_gravity.py","TTC-R14-GRAVITATION.md"),
     "15": ("ttc_newton.py","test_newton.py","TTC-R15-LIMITE-NEWTONIENNE.md"),
@@ -26,6 +26,7 @@ DELIVERIES = {
     "17": ("ttc_selfgrav.py","test_selfgrav.py","TTC-R17-AUTOGRAVITATION.md"),
     "18": ("ttc_cosmology.py","test_cosmology.py","TTC-R18-COSMOLOGIE.md"),
     "19": ("ttc_growth.py","test_growth.py","TTC-R19-PERTURBATIONS.md"),
+    "20": ("ttc_calibration.py","test_calibration.py","TTC-R20-OBSERVATIONS.md","PROTOCOL.md","cc-pilot.csv","sparc-pilot.csv"),
 }
 
 def rows(name, prefix):
@@ -58,12 +59,12 @@ def load(stage,name):
 class ConsolidationTests(unittest.TestCase):
     def test_register_sequence(self):
         r=rows("REGISTER.md","F")
-        self.assertEqual([c[0].strip() for c in r],["F%02d"%i for i in range(1,145)])
+        self.assertEqual([c[0].strip() for c in r],["F%02d"%i for i in range(1,153)])
         self.assertTrue(all(len(c)==6 and all(x.strip() for x in c) for c in r))
 
     def test_traceability_sequence(self):
         r=rows("TRACEABILITY.md","TR")
-        self.assertEqual([c[0].strip().split()[0] for c in r],["TR%02d"%i for i in range(1,47)])
+        self.assertEqual([c[0].strip().split()[0] for c in r],["TR%02d"%i for i in range(1,50)])
         self.assertTrue(all(len(c)==6 and all(x.strip() for x in c) for c in r))
 
     def test_exact_historical_coverage(self):
@@ -77,7 +78,7 @@ class ConsolidationTests(unittest.TestCase):
         for row in rows("TRACEABILITY.md","TR"):
             for stage,segment in re.findall(r"R(\d{2})\s*:\s*([^;]+)",row[3]):
                 refs.update((stage,n) for n in re.findall(r"\btest_\w+\b",segment))
-        self.assertEqual(len(actual),254)
+        self.assertEqual(len(actual),272)
         self.assertEqual(refs,actual)
 
     def test_flaw_references(self):
@@ -85,7 +86,7 @@ class ConsolidationTests(unittest.TestCase):
         for row in rows("TRACEABILITY.md","TR"):
             for a,b in re.findall(r"F(\d+)(?:[–-]F(\d+))?",row[4]):
                 refs.update(range(int(a),int(b or a)+1))
-        self.assertEqual(refs,set(range(1,145)))
+        self.assertEqual(refs,set(range(1,153)))
 
     def test_gravity_gates(self):
         r=rows("GRAVITY-GATES.md","G")
@@ -109,6 +110,7 @@ class ConsolidationTests(unittest.TestCase):
         self.check_blobs("delivery-blobs-R14-R17.txt",32)
         self.check_blobs("../TTC-R18/delivery-blobs.txt",8)
         self.check_blobs("../TTC-R19/delivery-blobs.txt",8)
+        self.check_blobs("../TTC-R20/delivery-blobs.txt",11)
 
     def test_delivery_completeness(self):
         expected=set()
@@ -118,7 +120,7 @@ class ConsolidationTests(unittest.TestCase):
                 path="TTC-R"+stage+"/"+name
                 expected.add(path)
                 self.assertTrue((BASE/path).is_file() and (BASE/path).stat().st_size>0,path)
-        self.assertEqual(expected,{p for p,h in manifest("delivery-blobs-R14-R17.txt")+manifest("../TTC-R18/delivery-blobs.txt")+manifest("../TTC-R19/delivery-blobs.txt")})
+        self.assertEqual(expected,{p for p,h in manifest("delivery-blobs-R14-R17.txt")+manifest("../TTC-R18/delivery-blobs.txt")+manifest("../TTC-R19/delivery-blobs.txt")+manifest("../TTC-R20/delivery-blobs.txt")})
 
     def test_historical_logs(self):
         for stage in DELIVERIES:
@@ -165,6 +167,14 @@ class ConsolidationTests(unittest.TestCase):
                 if stage=="14":
                     self.assertLess(actual["max_constraint_error"],2e-10)
                     self.assertLess(actual["max_charge_error"],2e-9)
+                if stage=="20":
+                    self.assertFalse(actual["full_joint_likelihood"])
+                    self.assertFalse(actual["galactic_lensing_validated"])
+                    for floor, result in actual["rotation"].items():
+                        self.assertTrue(result["free"]["core_rejected"])
+                        self.assertTrue(result["restricted"]["core_rejected"])
+                        self.assertLess(result["free"]["m_eV"], actual["conditional_FDM_limit_eV"])
+                        self.assertGreaterEqual(result["restricted"]["m_eV"], actual["conditional_FDM_limit_eV"])
                 if stage=="19":
                     self.assertGreater(actual["rows"][0]["power_ratio"],.999)
                     self.assertLess(actual["rows"][-1]["power_ratio"],.5)
