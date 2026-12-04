@@ -1,0 +1,74 @@
+{
+  "5.0": {
+    "R_kpc": 11.653413177686295,
+    "g_eV_minus2": 1.1346223573944755e-43,
+    "m_eV": 2e-21,
+    "galaxies": {
+      "DDO154": {
+        "M_sun": 18739704477.085186,
+        "train_chi2": 4.376498900911337,
+        "test_chi2": 42.883282910735545,
+        "rmse": 16.70275741474397,
+        "n_test": 4,
+        "central_density_Msun_kpc3": 9300219.198209275,
+        "quantum_to_contact_central": 4.891547748361965e-07
+      },
+      "NGC3198": {
+        "M_sun": 40983364900.986176,
+        "train_chi2": 29.154036521334827,
+        "test_chi2": 986.4817021172821,
+        "rmse": 44.41998018076638,
+        "n_test": 15,
+        "central_density_Msun_kpc3": 20339396.3616364,
+        "quantum_to_contact_central": 2.2366674737741927e-07
+      },
+      "NGC6503": {
+        "M_sun": 30602274729.438286,
+        "train_chi2": 46.577804483943794,
+        "test_chi2": 143.63671730655105,
+        "rmse": 21.64312169565973,
+        "n_test": 11,
+        "central_density_Msun_kpc3": 15187425.356446443,
+        "quantum_to_contact_central": 2.99540344795595e-07
+      }
+    },
+    "heldout_score": 39.10005674448563,
+    "rejected": true
+  },
+  "0.0": {
+    "R_kpc": 12.73887174350066,
+    "g_eV_minus2": 1.3558354267714945e-43,
+    "m_eV": 2e-21,
+    "galaxies": {
+      "DDO154": {
+        "M_sun": 21723822103.05264,
+        "train_chi2": 821.9295647336255,
+        "test_chi2": 1540.1396846416446,
+        "rmse": 14.448292242747266,
+        "n_test": 4,
+        "central_density_Msun_kpc3": 8253406.273072341,
+        "quantum_to_contact_central": 3.860068193028047e-07
+      },
+      "NGC3198": {
+        "M_sun": 46549914632.952995,
+        "train_chi2": 111.5986168619315,
+        "test_chi2": 5424.62626814528,
+        "rmse": 40.873897014559965,
+        "n_test": 15,
+        "central_density_Msun_kpc3": 17685440.23331,
+        "quantum_to_contact_central": 1.8014089905898846e-07
+      },
+      "NGC6503": {
+        "M_sun": 31989589459.938034,
+        "train_chi2": 486.1485701108204,
+        "test_chi2": 772.3924684714908,
+        "rmse": 20.135531295578154,
+        "n_test": 11,
+        "central_density_Msun_kpc3": 12153619.978528585,
+        "quantum_to_contact_central": 2.621335132668989e-07
+      }
+    },
+    "heldout_score": 257.9052807086139,
+    "rejected": true
+  }
+}
