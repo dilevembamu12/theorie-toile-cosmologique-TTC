@@ -1,0 +1,23 @@
+test_benchmark_results (test_calibration.CalibrationTests.test_benchmark_results) ... ok
+test_cc_holdout_isolation (test_calibration.CalibrationTests.test_cc_holdout_isolation) ... ok
+test_cc_normalization (test_calibration.CalibrationTests.test_cc_normalization) ... ok
+test_cc_split_and_recovery (test_calibration.CalibrationTests.test_cc_split_and_recovery) ... ok
+test_conditional_mass_grid (test_calibration.CalibrationTests.test_conditional_mass_grid) ... ok
+test_core_kepler_tail (test_calibration.CalibrationTests.test_core_kepler_tail) ... ok
+test_core_mass_scaling (test_calibration.CalibrationTests.test_core_mass_scaling) ... ok
+test_core_synthetic_recovery (test_calibration.CalibrationTests.test_core_synthetic_recovery) ... ok
+test_counts (test_calibration.CalibrationTests.test_counts) ... ok
+test_half_mass_velocity (test_calibration.CalibrationTests.test_half_mass_velocity) ... ok
+test_holdout_isolation (test_calibration.CalibrationTests.test_holdout_isolation) ... ok
+test_input_hashes (test_calibration.CalibrationTests.test_input_hashes) ... ok
+test_nfw_normalization (test_calibration.CalibrationTests.test_nfw_normalization) ... ok
+test_nfw_synthetic_recovery (test_calibration.CalibrationTests.test_nfw_synthetic_recovery) ... ok
+test_same_profile_lensing (test_calibration.CalibrationTests.test_same_profile_lensing) ... ok
+test_signed_baryons (test_calibration.CalibrationTests.test_signed_baryons) ... ok
+test_split (test_calibration.CalibrationTests.test_split) ... ok
+test_velocity_sum (test_calibration.CalibrationTests.test_velocity_sum) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.148s
+
+OK
