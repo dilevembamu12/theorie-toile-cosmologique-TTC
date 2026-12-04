@@ -1,0 +1,23 @@
+test_decoupled (test_interactions.Tests.test_decoupled) ... ok
+test_invalid (test_interactions.Tests.test_invalid) ... ok
+test_scan (test_interactions.Tests.test_scan) ... ok
+test_spectrum (test_interactions.Tests.test_spectrum) ... ok
+test_symmetry (test_interactions.Tests.test_symmetry) ... ok
+test_tensor (test_interactions.Tests.test_tensor) ... ok
+test_width (test_interactions.Tests.test_width) ... ok
+test_baryons (test_gpp.GPPTests.test_baryons) ... ok
+test_dilation (test_gpp.GPPTests.test_dilation) ... ok
+test_eigen_balance (test_gpp.GPPTests.test_eigen_balance) ... ok
+test_free_limit (test_gpp.GPPTests.test_free_limit) ... ok
+test_gaussian (test_gpp.GPPTests.test_gaussian) ... ok
+test_invalid (test_gpp.GPPTests.test_invalid) ... ok
+test_jeans (test_gpp.GPPTests.test_jeans) ... ok
+test_lifetime (test_gpp.GPPTests.test_lifetime) ... ok
+test_radius_sequence (test_gpp.GPPTests.test_radius_sequence) ... ok
+test_refine (test_gpp.GPPTests.test_refine) ... ok
+test_virial (test_gpp.GPPTests.test_virial) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.607s
+
+OK
