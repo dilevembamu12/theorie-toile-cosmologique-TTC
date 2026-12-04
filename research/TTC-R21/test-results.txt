@@ -1,0 +1,12 @@
+test_decoupled (test_interactions.Tests.test_decoupled) ... ok
+test_invalid (test_interactions.Tests.test_invalid) ... ok
+test_scan (test_interactions.Tests.test_scan) ... ok
+test_spectrum (test_interactions.Tests.test_spectrum) ... ok
+test_symmetry (test_interactions.Tests.test_symmetry) ... ok
+test_tensor (test_interactions.Tests.test_tensor) ... ok
+test_width (test_interactions.Tests.test_width) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.541s
+
+OK
