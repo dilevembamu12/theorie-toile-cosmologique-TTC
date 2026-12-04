@@ -1,0 +1,14 @@
+test_central_limit (test_tf.TFTests.test_central_limit) ... ok
+test_counts (test_tf.TFTests.test_counts) ... ok
+test_coupling_scaling (test_tf.TFTests.test_coupling_scaling) ... ok
+test_holdout (test_tf.TFTests.test_holdout) ... ok
+test_kepler (test_tf.TFTests.test_kepler) ... ok
+test_mass_fraction (test_tf.TFTests.test_mass_fraction) ... ok
+test_monotone (test_tf.TFTests.test_monotone) ... ok
+test_rejection (test_tf.TFTests.test_rejection) ... ok
+test_synthetic (test_tf.TFTests.test_synthetic) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 13.169s
+
+OK
