@@ -1,4 +1,4 @@
-"""Isolated regression runner for TTC-R01 through TTC-R21 (Python 3.13)."""
+"""Isolated regression runner for TTC-R01 through TTC-R22 (Python 3.13)."""
 import argparse
 import importlib.metadata
 import json
@@ -8,7 +8,7 @@ import subprocess
 import sys
 
 BASE = pathlib.Path(__file__).resolve().parent.parent
-EXPECTED = {"01": 8, "02": 11, "03": 16, "04": 14, "05": 16, "06": 15, "08": 14, "09": 12, "10": 14, "11": 12, "12": 14, "13": 14, "14": 15, "15": 18, "16": 13, "17": 16, "18": 16, "19": 16, "20": 18, "21": 45}
+EXPECTED = {"01": 8, "02": 11, "03": 16, "04": 14, "05": 16, "06": 15, "08": 14, "09": 12, "10": 14, "11": 12, "12": 14, "13": 14, "14": 15, "15": 18, "16": 13, "17": 16, "18": 16, "19": 16, "20": 18, "21": 45, "22": 81}
 
 
 def main():
