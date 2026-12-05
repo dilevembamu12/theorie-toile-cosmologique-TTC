@@ -1,0 +1,1162 @@
+{
+  "source_run": 47526030267,
+  "source_commit": "ed9a95606d54f9a364f361032d89be98577999e0",
+  "warning": "Pre-fix diagnostic only; curvature multiplicity and dense implementation defects known. Not validation of corrected solver.",
+  "cases": [
+    {
+      "job_id": 145692663344,
+      "case": 1,
+      "eta": 0,
+      "M": 2.0622374647,
+      "n": 16,
+      "L": 20,
+      "refinement": {
+        "initial_residual": 0.0016574996204289255,
+        "residual": 9.246521789901779e-9,
+        "iterations": 92,
+        "converged": true
+      },
+      "mu": -0.4020068940225587,
+      "mass_error": 6.661338147750939e-16,
+      "initial_energy": -0.18015573894265652,
+      "final_energy": -0.18017856418816103,
+      "diagnostics": {
+        "stationary_residual": 9.24652178540918e-9,
+        "phase_residual": 9.246521785409174e-9,
+        "dimension": 8192
+      },
+      "translation_residuals": [
+        0.04251668833776461,
+        0.04251668833776486,
+        0.042516688337764286
+      ],
+      "spectral_stability_validated": false,
+      "curvature": {
+        "plus": [
+          {
+            "value": 0.0039373272582003465,
+            "residual": 2.3949992645086435e-12,
+            "mass_overlap": 4.339915657222312e-17
+          },
+          {
+            "value": 0.003937327258200596,
+            "residual": 1.9275852730379177e-13,
+            "mass_overlap": 2.788711125047397e-17
+          },
+          {
+            "value": 0.003937327258201591,
+            "residual": 3.5241680040001423e-15,
+            "mass_overlap": 2.5087581456542883e-17
+          },
+          {
+            "value": 0.18169552154357926,
+            "residual": 3.813879238190273e-15,
+            "mass_overlap": 7.61975468751913e-18
+          },
+          {
+            "value": 0.4109462988845109,
+            "residual": 3.4776806461011157e-15,
+            "mass_overlap": 8.381730156271043e-17
+          },
+          {
+            "value": 0.4179455158237441,
+            "residual": 4.878701397159222e-15,
+            "mass_overlap": 4.378425582483276e-17
+          }
+        ],
+        "minus": [
+          {
+            "value": 0.2811744380567962,
+            "residual": 3.6421261301763725e-15,
+            "mass_overlap": 5.2313219969874474e-17
+          },
+          {
+            "value": 0.2811744380567962,
+            "residual": 4.118219984422552e-13,
+            "mass_overlap": 4.6323019168343525e-17
+          },
+          {
+            "value": 0.37357108761458563,
+            "residual": 4.29282499114639e-15,
+            "mass_overlap": 1.1620125898466673e-16
+          },
+          {
+            "value": 0.4364231080238627,
+            "residual": 3.504358892599079e-14,
+            "mass_overlap": 3.1907722753986354e-17
+          },
+          {
+            "value": 0.45001837196585787,
+            "residual": 2.2220654718403396e-12,
+            "mass_overlap": 5.224034704745021e-18
+          },
+          {
+            "value": 0.46574067234617444,
+            "residual": 2.563458517269972e-9,
+            "mass_overlap": 0
+          }
+        ]
+      },
+      "curvature_status": "converged_partial"
+    },
+    {
+      "job_id": 145692663496,
+      "case": 1,
+      "eta": 0,
+      "M": 2.0622374647,
+      "n": 32,
+      "L": 20,
+      "refinement": {
+        "initial_residual": 0.001533646326799749,
+        "residual": 9.188754378107198e-9,
+        "iterations": 87,
+        "converged": true
+      },
+      "mu": -0.39955166842356543,
+      "mass_error": 0,
+      "initial_energy": -0.17986336281717114,
+      "final_energy": -0.17988280317022487,
+      "diagnostics": {
+        "stationary_residual": 9.188754384327846e-9,
+        "phase_residual": 9.188754384327844e-9,
+        "dimension": 65536
+      },
+      "translation_residuals": [
+        0.00006495017177101962,
+        0.00006495017176932539,
+        0.00006495017176859107
+      ],
+      "spectral_stability_validated": false,
+      "curvature": {
+        "plus": [
+          {
+            "value": -1.5303043913138574e-10,
+            "residual": 1.3427175188591834e-14,
+            "mass_overlap": 1.0278735439833034e-17
+          },
+          {
+            "value": -1.530296286605379e-10,
+            "residual": 1.3744133693361859e-14,
+            "mass_overlap": 3.6399755508330464e-16
+          },
+          {
+            "value": -1.5301722065917966e-10,
+            "residual": 2.2464346888210123e-14,
+            "mass_overlap": 1.2066158713016118e-16
+          },
+          {
+            "value": 0.1875188311377398,
+            "residual": 1.514839963279501e-14,
+            "mass_overlap": 1.671220971158436e-16
+          },
+          {
+            "value": 0.4090713708407156,
+            "residual": 3.3150490424408126e-9,
+            "mass_overlap": 5.2909676273865146e-17
+          },
+          {
+            "value": 0.4090713708407185,
+            "residual": 9.700837609293598e-11,
+            "mass_overlap": 1.2075074008914725e-16
+          }
+        ],
+        "minus": [
+          {
+            "value": 0.2791728684480759,
+            "residual": 4.989031172595838e-14,
+            "mass_overlap": 1.006459902515614e-16
+          },
+          {
+            "value": 0.27917286844807876,
+            "residual": 2.7225528748075036e-12,
+            "mass_overlap": 1.4308556312651842e-16
+          },
+          {
+            "value": 0.37176322218968716,
+            "residual": 1.7799710073144198e-14,
+            "mass_overlap": 2.5287201263429024e-16
+          },
+          {
+            "value": 0.4340348855316395,
+            "residual": 4.833282013464437e-13,
+            "mass_overlap": 1.0685064563490067e-16
+          },
+          {
+            "value": 0.4476042694381128,
+            "residual": 1.707260993167241e-11,
+            "mass_overlap": 5.5469261450783856e-17
+          },
+          {
+            "value": 0.4635965600253901,
+            "residual": 2.134153261843113e-9,
+            "mass_overlap": 3.014256594972311e-16
+          }
+        ]
+      },
+      "curvature_status": "converged_partial"
+    },
+    {
+      "job_id": 145692663509,
+      "case": 0,
+      "eta": -0.2,
+      "M": 1.7553105945,
+      "n": 32,
+      "L": 20,
+      "refinement": {
+        "initial_residual": 0.0023021155454375484,
+        "residual": 9.427244415378772e-9,
+        "iterations": 130,
+        "converged": true
+      },
+      "mu": -0.3736197880121312,
+      "mass_error": 3.1086244689504383e-15,
+      "initial_energy": -0.11646450883562125,
+      "final_energy": -0.11651207063779612,
+      "diagnostics": {
+        "stationary_residual": 9.427244405534913e-9,
+        "phase_residual": 9.427244405534903e-9,
+        "dimension": 65536
+      },
+      "translation_residuals": [
+        0.0006972012545733322,
+        0.0006972012545729484,
+        0.0006972012545736794
+      ],
+      "spectral_stability_validated": false,
+      "curvature": {
+        "plus": [
+          {
+            "value": 5.840231147024224e-7,
+            "residual": 1.736461535439111e-14,
+            "mass_overlap": 1.5240366597119205e-16
+          },
+          {
+            "value": 5.840231170467285e-7,
+            "residual": 1.494419002063018e-14,
+            "mass_overlap": 3.5834051866293394e-16
+          },
+          {
+            "value": 5.840231226755502e-7,
+            "residual": 1.3748898362641435e-14,
+            "mass_overlap": 4.4088145070605557e-16
+          },
+          {
+            "value": 0.1380898763275198,
+            "residual": 1.5144763621484573e-14,
+            "mass_overlap": 1.1280467701201353e-15
+          },
+          {
+            "value": 0.40284355533914823,
+            "residual": 1.59050568081335e-14,
+            "mass_overlap": 5.511455659019052e-16
+          },
+          {
+            "value": 0.408198911406173,
+            "residual": 2.191326166068135e-14,
+            "mass_overlap": 4.143030535542747e-16
+          }
+        ],
+        "minus": [
+          {
+            "value": 0.2887102671843746,
+            "residual": 7.741467753784543e-12,
+            "mass_overlap": 2.0007458399558527e-16
+          },
+          {
+            "value": 0.2887102671843778,
+            "residual": 1.1098414317637734e-13,
+            "mass_overlap": 1.5133506127535008e-17
+          },
+          {
+            "value": 0.3574026179644803,
+            "residual": 1.4244222017397303e-14,
+            "mass_overlap": 2.530793734027716e-16
+          },
+          {
+            "value": 0.4184571147680937,
+            "residual": 3.3720028804871633e-13,
+            "mass_overlap": 2.1872901698575993e-16
+          },
+          {
+            "value": 0.43690854535204465,
+            "residual": 8.282082704480614e-10,
+            "mass_overlap": 2.3038635195444194e-16
+          },
+          {
+            "value": 0.43877960865856747,
+            "residual": 1.3409868539703027e-9,
+            "mass_overlap": 2.512466885119758e-16
+          }
+        ]
+      },
+      "curvature_status": "converged_partial"
+    },
+    {
+      "job_id": 145692663518,
+      "case": 1,
+      "eta": 0,
+      "M": 2.0622374647,
+      "n": 24,
+      "L": 20,
+      "refinement": {
+        "initial_residual": 0.0015341900927537603,
+        "residual": 9.205790958704993e-9,
+        "iterations": 87,
+        "converged": true
+      },
+      "mu": -0.39955500019449375,
+      "mass_error": 2.220446049250313e-16,
+      "initial_energy": -0.1798636243177621,
+      "final_energy": -0.17988307328427505,
+      "diagnostics": {
+        "stationary_residual": 9.2057909590628e-9,
+        "phase_residual": 9.205790959062783e-9,
+        "dimension": 27648
+      },
+      "translation_residuals": [
+        0.0018786574454698916,
+        0.0018786574454699016,
+        0.0018786574454711462
+      ],
+      "spectral_stability_validated": false,
+      "curvature": {
+        "plus": [
+          {
+            "value": 0.000008141615645716837,
+            "residual": 1.0223307996044737e-14,
+            "mass_overlap": 1.7501848382492801e-16
+          },
+          {
+            "value": 0.000008141615648902072,
+            "residual": 7.742855514708146e-15,
+            "mass_overlap": 1.9219652191584838e-16
+          },
+          {
+            "value": 0.000008141615649378212,
+            "residual": 8.912323078000556e-15,
+            "mass_overlap": 3.2097923138849813e-17
+          },
+          {
+            "value": 0.18750414467855725,
+            "residual": 1.0056906442522987e-14,
+            "mass_overlap": 1.0421018613527867e-16
+          },
+          {
+            "value": 0.4090733817255067,
+            "residual": 3.362577908193586e-9,
+            "mass_overlap": 1.0058097567285603e-16
+          },
+          {
+            "value": 0.40907338172550795,
+            "residual": 1.1836046171797566e-11,
+            "mass_overlap": 1.2190258713958905e-16
+          }
+        ],
+        "minus": [
+          {
+            "value": 0.2791755895790722,
+            "residual": 1.9124557986526053e-12,
+            "mass_overlap": 1.2999062176729695e-16
+          },
+          {
+            "value": 0.2791755895790738,
+            "residual": 1.0474861269279015e-14,
+            "mass_overlap": 2.712802677728561e-17
+          },
+          {
+            "value": 0.3717656757947862,
+            "residual": 8.256475804006719e-15,
+            "mass_overlap": 7.634303437024769e-17
+          },
+          {
+            "value": 0.43403813305712974,
+            "residual": 1.735927256239185e-13,
+            "mass_overlap": 7.665086918625675e-17
+          },
+          {
+            "value": 0.4476075376420357,
+            "residual": 1.079134928259278e-11,
+            "mass_overlap": 4.059206949030035e-17
+          },
+          {
+            "value": 0.4635994673056989,
+            "residual": 3.899611896054205e-9,
+            "mass_overlap": 3.9791700427276806e-17
+          }
+        ]
+      },
+      "curvature_status": "converged_partial"
+    },
+    {
+      "job_id": 145692663523,
+      "case": 0,
+      "eta": -0.2,
+      "M": 1.7553105945,
+      "n": 24,
+      "L": 20,
+      "refinement": {
+        "initial_residual": 0.0023109309517971447,
+        "residual": 9.743548939142213e-9,
+        "iterations": 130,
+        "converged": true
+      },
+      "mu": -0.37368861487042276,
+      "mass_error": 1.1102230246251565e-16,
+      "initial_energy": -0.11646758083923167,
+      "final_energy": -0.11651542006686744,
+      "diagnostics": {
+        "stationary_residual": 9.743548939730442e-9,
+        "phase_residual": 9.74354893973043e-9,
+        "dimension": 27648
+      },
+      "translation_residuals": [
+        0.008881579370903172,
+        0.008881579370902223,
+        0.008881579370902589
+      ],
+      "spectral_stability_validated": false,
+      "curvature": {
+        "plus": [
+          {
+            "value": 0.00011081061408757398,
+            "residual": 9.38366169548634e-15,
+            "mass_overlap": 7.070779386274074e-17
+          },
+          {
+            "value": 0.00011081061408782445,
+            "residual": 8.469234735925486e-15,
+            "mass_overlap": 4.444027585123355e-17
+          },
+          {
+            "value": 0.00011081061409054517,
+            "residual": 2.8494193521379017e-13,
+            "mass_overlap": 7.288146678543667e-17
+          },
+          {
+            "value": 0.13785440625664286,
+            "residual": 8.310417235242675e-15,
+            "mass_overlap": 3.461682045275149e-16
+          },
+          {
+            "value": 0.40290697271330833,
+            "residual": 3.13199225913728e-14,
+            "mass_overlap": 3.038103661894282e-18
+          },
+          {
+            "value": 0.40824356586877614,
+            "residual": 7.108400007047712e-13,
+            "mass_overlap": 2.5850223065366374e-17
+          }
+        ],
+        "minus": [
+          {
+            "value": 0.2887685380343545,
+            "residual": 6.59250922597544e-13,
+            "mass_overlap": 2.2205403123915217e-16
+          },
+          {
+            "value": 0.2887685380343551,
+            "residual": 7.48204924284689e-12,
+            "mass_overlap": 4.2604590751206268e-19
+          },
+          {
+            "value": 0.3574587189383161,
+            "residual": 9.443481043273506e-15,
+            "mass_overlap": 6.82783065748264e-17
+          },
+          {
+            "value": 0.41852572793714504,
+            "residual": 3.757965161017064e-13,
+            "mass_overlap": 4.636181310636361e-17
+          },
+          {
+            "value": 0.43697009737030584,
+            "residual": 3.5375766927191417e-9,
+            "mass_overlap": 9.721931718061702e-17
+          },
+          {
+            "value": 0.4388479228052549,
+            "residual": 2.357509432413415e-9,
+            "mass_overlap": 6.790026890371028e-17
+          }
+        ]
+      },
+      "curvature_status": "converged_partial"
+    },
+    {
+      "job_id": 145692663559,
+      "case": 2,
+      "eta": 1,
+      "M": 4.8376647319,
+      "n": 32,
+      "L": 20,
+      "refinement": {
+        "initial_residual": 0.00024539010078456923,
+        "residual": 7.1276203279065145e-9,
+        "iterations": 24,
+        "converged": true
+      },
+      "mu": -0.5728447958466029,
+      "mass_error": 1.1102230246251565e-15,
+      "initial_energy": -1.004155871371251,
+      "final_energy": -1.0041561035114062,
+      "diagnostics": {
+        "stationary_residual": 7.1276203290309044e-9,
+        "phase_residual": 7.127620329030894e-9,
+        "dimension": 65536
+      },
+      "translation_residuals": [
+        0.000009996115954236398,
+        0.00000999611595513824,
+        0.000009996115956200381
+      ],
+      "spectral_stability_validated": false,
+      "curvature": {
+        "plus": [
+          {
+            "value": -6.0022530343030304e-9,
+            "residual": 1.220127133502628e-14,
+            "mass_overlap": 5.072833665017434e-16
+          },
+          {
+            "value": -6.002250752825087e-9,
+            "residual": 1.3414914223844834e-14,
+            "mass_overlap": 7.234716619884994e-17
+          },
+          {
+            "value": -6.00224830365829e-9,
+            "residual": 1.483073495453489e-14,
+            "mass_overlap": 2.4122926994292157e-17
+          },
+          {
+            "value": 0.3929028362761032,
+            "residual": 1.646522805966175e-14,
+            "mass_overlap": 4.979743154371564e-16
+          },
+          {
+            "value": 0.4151034884359056,
+            "residual": 2.0457781816462765e-9,
+            "mass_overlap": 7.248558460769791e-16
+          },
+          {
+            "value": 0.41510348843590583,
+            "residual": 1.7410037703719982e-14,
+            "mass_overlap": 9.3880931711728e-18
+          }
+        ],
+        "minus": [
+          {
+            "value": 0.20963783048797927,
+            "residual": 1.1077250836266701e-13,
+            "mass_overlap": 1.9962139562065535e-16
+          },
+          {
+            "value": 0.20963783048798035,
+            "residual": 1.9499740299528716e-11,
+            "mass_overlap": 5.226507130015105e-16
+          },
+          {
+            "value": 0.4135825960954426,
+            "residual": 1.4724136695747458e-14,
+            "mass_overlap": 7.179312577772602e-17
+          },
+          {
+            "value": 0.41683482815002904,
+            "residual": 2.4655860348887524e-14,
+            "mass_overlap": 2.404185688153378e-16
+          },
+          {
+            "value": 0.4180952406014092,
+            "residual": 1.5486027685286783e-14,
+            "mass_overlap": 4.700465760972694e-17
+          },
+          {
+            "value": 0.5628120051504711,
+            "residual": 5.350469541310669e-9,
+            "mass_overlap": 1.4204045325699125e-16
+          }
+        ]
+      },
+      "curvature_status": "converged_partial"
+    },
+    {
+      "job_id": 145692663563,
+      "case": 1,
+      "eta": 0,
+      "M": 2.0622374647,
+      "n": 8,
+      "L": 20,
+      "refinement": {
+        "initial_residual": 0.0019532020217957616,
+        "residual": 9.813539631068277e-9,
+        "iterations": 23,
+        "converged": true
+      },
+      "mu": -0.8868813003921288,
+      "mass_error": 4.440892098500626e-16,
+      "initial_energy": -0.40576953509398295,
+      "final_energy": -0.40578128773052025,
+      "diagnostics": {
+        "stationary_residual": 9.813539583993736e-9,
+        "phase_residual": 9.813539583993734e-9,
+        "dimension": 1024
+      },
+      "translation_residuals": [
+        1.0156987820420094,
+        1.0156987820420094,
+        1.0156987820420096
+      ],
+      "spectral_stability_validated": false,
+      "curvature": {
+        "plus": [
+          {
+            "value": 0.5858153473939355,
+            "residual": 9.11064266826795e-16,
+            "mass_overlap": 3.663826543155476e-16
+          },
+          {
+            "value": 0.7112642694872074,
+            "residual": 1.7925628861822426e-11,
+            "mass_overlap": 3.618782336764246e-17
+          },
+          {
+            "value": 0.7112642694872108,
+            "residual": 1.3388480563050673e-13,
+            "mass_overlap": 1.1661897263186115e-16
+          },
+          {
+            "value": 0.8729163057283085,
+            "residual": 2.1824509047613664e-15,
+            "mass_overlap": 2.209071886314331e-16
+          },
+          {
+            "value": 0.9124074652975247,
+            "residual": 2.8086447667826472e-12,
+            "mass_overlap": 2.8556295115770624e-16
+          },
+          {
+            "value": 0.9382201326150299,
+            "residual": 3.0212202356123824e-10,
+            "mass_overlap": 5.948293649377369e-16
+          }
+        ],
+        "minus": [
+          {
+            "value": 0.7527257556689548,
+            "residual": 1.7908775581203133e-15,
+            "mass_overlap": 3.0172689178927453e-16
+          },
+          {
+            "value": 0.754608344867689,
+            "residual": 6.958571305577772e-11,
+            "mass_overlap": 4.468118622361982e-17
+          },
+          {
+            "value": 0.7546083448676894,
+            "residual": 1.1474173031047982e-12,
+            "mass_overlap": 4.8183724729193754e-17
+          },
+          {
+            "value": 0.8950647209873556,
+            "residual": 1.4057681304311428e-15,
+            "mass_overlap": 1.4008748547359174e-16
+          },
+          {
+            "value": 0.9249453695104679,
+            "residual": 8.96869049306385e-13,
+            "mass_overlap": 4.310384168418207e-17
+          },
+          {
+            "value": 0.9393074459850141,
+            "residual": 1.1499760979657475e-11,
+            "mass_overlap": 2.646176878164307e-16
+          }
+        ]
+      },
+      "curvature_status": "converged_partial",
+      "dense_gate": "cannot reshape array of size 262144 into shape (512,1)"
+    },
+    {
+      "job_id": 145692663587,
+      "case": 2,
+      "eta": 1,
+      "M": 4.8376647319,
+      "n": 24,
+      "L": 20,
+      "refinement": {
+        "initial_residual": 0.0002453817929852296,
+        "residual": 7.127119467329909e-9,
+        "iterations": 24,
+        "converged": true
+      },
+      "mu": -0.5728447786245786,
+      "mass_error": 8.881784197001252e-16,
+      "initial_energy": -1.0041558640746846,
+      "final_energy": -1.0041560962315972,
+      "diagnostics": {
+        "stationary_residual": 7.12711946438358e-9,
+        "phase_residual": 7.127119464383566e-9,
+        "dimension": 27648
+      },
+      "translation_residuals": [
+        0.0002891118405938989,
+        0.0002891118405938853,
+        0.0002891118405939621
+      ],
+      "spectral_stability_validated": false,
+      "curvature": {
+        "plus": [
+          {
+            "value": -1.4356511685149572e-7,
+            "residual": 6.72637228083726e-15,
+            "mass_overlap": 4.235766807107541e-17
+          },
+          {
+            "value": -1.4356511657292332e-7,
+            "residual": 8.487233230889955e-15,
+            "mass_overlap": 2.78721263894614e-16
+          },
+          {
+            "value": -1.4356511517158973e-7,
+            "residual": 8.103612999099584e-15,
+            "mass_overlap": 1.6416480927493126e-17
+          },
+          {
+            "value": 0.39290303939494203,
+            "residual": 8.618238038345431e-15,
+            "mass_overlap": 1.361426298513147e-16
+          },
+          {
+            "value": 0.41510354518271747,
+            "residual": 7.529052961529245e-15,
+            "mass_overlap": 2.9047992352114233e-17
+          },
+          {
+            "value": 0.41510354518272025,
+            "residual": 2.8839469972697953e-9,
+            "mass_overlap": 8.46369216348383e-17
+          }
+        ],
+        "minus": [
+          {
+            "value": 0.20963781863608164,
+            "residual": 1.0184792045249389e-14,
+            "mass_overlap": 9.910056285526889e-17
+          },
+          {
+            "value": 0.20963781863608708,
+            "residual": 7.424514468011065e-13,
+            "mass_overlap": 1.4887824148004497e-16
+          },
+          {
+            "value": 0.41358258336996395,
+            "residual": 7.272708922423458e-15,
+            "mass_overlap": 1.0094864931399349e-16
+          },
+          {
+            "value": 0.41683479026098214,
+            "residual": 1.3124231650720276e-14,
+            "mass_overlap": 1.6252489238815844e-16
+          },
+          {
+            "value": 0.41809523128393783,
+            "residual": 1.5309784773535525e-14,
+            "mass_overlap": 1.1287307227471615e-16
+          },
+          {
+            "value": 0.5628120127611678,
+            "residual": 4.711315864690427e-9,
+            "mass_overlap": 3.523597886113133e-17
+          }
+        ]
+      },
+      "curvature_status": "converged_partial"
+    },
+    {
+      "job_id": 145692663592,
+      "case": 2,
+      "eta": 1,
+      "M": 4.8376647319,
+      "n": 16,
+      "L": 20,
+      "refinement": {
+        "initial_residual": 0.00025246193490935506,
+        "residual": 6.935793161660875e-9,
+        "iterations": 24,
+        "converged": true
+      },
+      "mu": -0.5728291498088277,
+      "mass_error": 2.220446049250313e-16,
+      "initial_energy": -1.0041463288992802,
+      "final_energy": -1.0041465674087846,
+      "diagnostics": {
+        "stationary_residual": 6.935793162123157e-9,
+        "phase_residual": 6.935793162123151e-9,
+        "dimension": 8192
+      },
+      "translation_residuals": [
+        0.006208294825855366,
+        0.006208294825855258,
+        0.006208294825855781
+      ],
+      "spectral_stability_validated": false,
+      "curvature": {
+        "plus": [
+          {
+            "value": -0.00008219003669456116,
+            "residual": 3.1049387019826273e-15,
+            "mass_overlap": 4.3008421775140875e-18
+          },
+          {
+            "value": -0.00008219003669324074,
+            "residual": 2.7535397242016016e-15,
+            "mass_overlap": 1.1534868185085167e-16
+          },
+          {
+            "value": -0.0000821900366920153,
+            "residual": 4.28333870868011e-15,
+            "mass_overlap": 1.018091088539899e-16
+          },
+          {
+            "value": 0.3930102995094953,
+            "residual": 3.576039667255018e-15,
+            "mass_overlap": 1.6790600158807833e-17
+          },
+          {
+            "value": 0.4150875043272426,
+            "residual": 1.6702611989032042e-9,
+            "mass_overlap": 1.7412474238763676e-17
+          },
+          {
+            "value": 0.4150875043272427,
+            "residual": 3.2221551913047794e-15,
+            "mass_overlap": 1.0727327879238337e-16
+          }
+        ],
+        "minus": [
+          {
+            "value": 0.2096285546918338,
+            "residual": 1.6357807357079885e-12,
+            "mass_overlap": 1.572852272559959e-16
+          },
+          {
+            "value": 0.20962855469183603,
+            "residual": 1.655111974240356e-14,
+            "mass_overlap": 3.621426497338226e-17
+          },
+          {
+            "value": 0.41355941757875675,
+            "residual": 3.619511955233268e-15,
+            "mass_overlap": 1.4283670273985828e-16
+          },
+          {
+            "value": 0.41678660269159895,
+            "residual": 6.197610181467329e-15,
+            "mass_overlap": 8.364206375406123e-17
+          },
+          {
+            "value": 0.418089164458156,
+            "residual": 5.5262197701257185e-15,
+            "mass_overlap": 4.681011507539635e-17
+          },
+          {
+            "value": 0.5628272045739008,
+            "residual": 4.42185998611338e-9,
+            "mass_overlap": 1.7371376367630367e-18
+          }
+        ]
+      },
+      "curvature_status": "converged_partial"
+    },
+    {
+      "job_id": 145692663594,
+      "case": 2,
+      "eta": 1,
+      "M": 4.8376647319,
+      "n": 8,
+      "L": 20,
+      "refinement": {
+        "initial_residual": 0.0003695229536638171,
+        "residual": 8.097596306874765e-9,
+        "iterations": 20,
+        "converged": true
+      },
+      "mu": -0.5699006051093249,
+      "mass_error": 4.440892098500626e-16,
+      "initial_energy": -1.0003932038181693,
+      "final_energy": -1.0003936762648642,
+      "diagnostics": {
+        "stationary_residual": 8.097596312870647e-9,
+        "phase_residual": 8.097596312870645e-9,
+        "dimension": 1024
+      },
+      "translation_residuals": [
+        0.07538869697765771,
+        0.07538869697765765,
+        0.0753886969776577
+      ],
+      "spectral_stability_validated": false,
+      "curvature": {
+        "plus": [
+          {
+            "value": -0.012146670347017425,
+            "residual": 1.214136264138798e-15,
+            "mass_overlap": 1.340001137002037e-16
+          },
+          {
+            "value": -0.012146670347016775,
+            "residual": 4.675316333255371e-16,
+            "mass_overlap": 5.680957665911373e-17
+          },
+          {
+            "value": -0.012146670347016244,
+            "residual": 6.725411096537418e-16,
+            "mass_overlap": 3.434288918695036e-17
+          },
+          {
+            "value": 0.39141324417475754,
+            "residual": 6.082056029493036e-13,
+            "mass_overlap": 1.3147968231529618e-16
+          },
+          {
+            "value": 0.39141324417475903,
+            "residual": 3.645344075611659e-11,
+            "mass_overlap": 1.6885684952867469e-16
+          },
+          {
+            "value": 0.39924421425165496,
+            "residual": 1.03160790514176e-15,
+            "mass_overlap": 1.6885684952867469e-16
+          }
+        ],
+        "minus": [
+          {
+            "value": 0.2069685404408476,
+            "residual": 4.223493040336824e-15,
+            "mass_overlap": 2.7332969408163636e-17
+          },
+          {
+            "value": 0.2069685404408485,
+            "residual": 2.036528162429202e-11,
+            "mass_overlap": 2.9071676295227994e-17
+          },
+          {
+            "value": 0.20696854044084892,
+            "residual": 2.0724595510023345e-12,
+            "mass_overlap": 1.2289389124343293e-16
+          },
+          {
+            "value": 0.38078754384723096,
+            "residual": 1.2565941890640045e-15,
+            "mass_overlap": 1.0553553095542168e-16
+          },
+          {
+            "value": 0.3807875438472314,
+            "residual": 1.4617767930044295e-13,
+            "mass_overlap": 0
+          },
+          {
+            "value": 0.39919187817400936,
+            "residual": 1.1098062756592158e-15,
+            "mass_overlap": 2.251424660382329e-16
+          }
+        ]
+      },
+      "curvature_status": "converged_partial",
+      "dense_gate": "cannot reshape array of size 262144 into shape (512,1)"
+    },
+    {
+      "job_id": 145692663609,
+      "case": 0,
+      "eta": -0.2,
+      "M": 1.7553105945,
+      "n": 8,
+      "L": 20,
+      "refinement": {
+        "initial_residual": 0.0019420999100213257,
+        "residual": 7.276275405817205e-9,
+        "iterations": 19,
+        "converged": true
+      },
+      "mu": -0.9164128516007903,
+      "mass_error": 4.440892098500626e-16,
+      "initial_energy": -0.3461555163599883,
+      "final_energy": -0.346163995551721,
+      "diagnostics": {
+        "stationary_residual": 7.276275418788211e-9,
+        "phase_residual": 7.2762754187882125e-9,
+        "dimension": 1024
+      },
+      "translation_residuals": [
+        1.1441587194872027,
+        1.144158719487203,
+        1.1441587194872027
+      ],
+      "spectral_stability_validated": false,
+      "curvature": {
+        "plus": [
+          {
+            "value": 0.6734504123629208,
+            "residual": 1.04743419489915e-15,
+            "mass_overlap": 3.2704413720357297e-16
+          },
+          {
+            "value": 0.8034449050202639,
+            "residual": 1.2525729782547914e-11,
+            "mass_overlap": 2.4305839931397487e-18
+          },
+          {
+            "value": 0.8034449050202646,
+            "residual": 1.0846730137538626e-13,
+            "mass_overlap": 1.1643158290929857e-16
+          },
+          {
+            "value": 0.9429159485295304,
+            "residual": 8.861432187530652e-13,
+            "mass_overlap": 1.7520221635905695e-16
+          },
+          {
+            "value": 0.9431193451393536,
+            "residual": 3.2005201591874606e-12,
+            "mass_overlap": 2.540432137206326e-16
+          },
+          {
+            "value": 0.9848917293880788,
+            "residual": 3.8135703551719325e-9,
+            "mass_overlap": 9.287623582451528e-16
+          }
+        ],
+        "minus": [
+          {
+            "value": 0.8166385596329367,
+            "residual": 1.6069228109110312e-15,
+            "mass_overlap": 1.0512132981543417e-16
+          },
+          {
+            "value": 0.8335949845107933,
+            "residual": 3.1368259888815153e-9,
+            "mass_overlap": 6.8826728985049214e-18
+          },
+          {
+            "value": 0.833594984510796,
+            "residual": 2.8740988474496827e-11,
+            "mass_overlap": 1.3062549278255393e-17
+          },
+          {
+            "value": 0.9530053961987252,
+            "residual": 4.653727421260938e-13,
+            "mass_overlap": 9.344118205816371e-17
+          },
+          {
+            "value": 0.9552499592817139,
+            "residual": 2.6241822036153378e-12,
+            "mass_overlap": 3.0368384168903204e-16
+          },
+          {
+            "value": 0.9854727315153033,
+            "residual": 8.320404390598831e-10,
+            "mass_overlap": 2.6508282114831883e-16
+          }
+        ]
+      },
+      "curvature_status": "converged_partial",
+      "dense_gate": "cannot reshape array of size 262144 into shape (512,1)"
+    },
+    {
+      "job_id": 145692663632,
+      "case": 0,
+      "eta": -0.2,
+      "M": 1.7553105945,
+      "n": 16,
+      "L": 20,
+      "refinement": {
+        "initial_residual": 0.0030495753089078634,
+        "residual": 9.541993320958361e-9,
+        "iterations": 191,
+        "converged": true
+      },
+      "mu": -0.3906243846431053,
+      "mass_error": 1.2212453270876722e-15,
+      "initial_energy": -0.11748850591542856,
+      "final_energy": -0.11759258827954977,
+      "diagnostics": {
+        "stationary_residual": 9.541993345225648e-9,
+        "phase_residual": 9.541993345225643e-9,
+        "dimension": 8192
+      },
+      "translation_residuals": [
+        0.12151417291762989,
+        0.12151417291762982,
+        0.12151417291762982
+      ],
+      "spectral_stability_validated": false,
+      "curvature": {
+        "plus": [
+          {
+            "value": 0.01767534358064162,
+            "residual": 4.4593888069376207e-11,
+            "mass_overlap": 1.1150370869798843e-17
+          },
+          {
+            "value": 0.017675343580642305,
+            "residual": 7.376115741250608e-14,
+            "mass_overlap": 4.0228236888392614e-17
+          },
+          {
+            "value": 0.017675343580644008,
+            "residual": 8.147433675879814e-13,
+            "mass_overlap": 1.155850367012523e-16
+          },
+          {
+            "value": 0.1045333050498266,
+            "residual": 3.49483195045845e-15,
+            "mass_overlap": 4.9554670106560776e-17
+          },
+          {
+            "value": 0.41937501723331216,
+            "residual": 1.1474656414483129e-12,
+            "mass_overlap": 7.123483827818111e-17
+          },
+          {
+            "value": 0.42148798537087995,
+            "residual": 3.0735076980619827e-12,
+            "mass_overlap": 8.259111684426796e-17
+          }
+        ],
+        "minus": [
+          {
+            "value": 0.30314069181511055,
+            "residual": 3.1496401165166056e-12,
+            "mass_overlap": 4.781731087190044e-17
+          },
+          {
+            "value": 0.30314069181511116,
+            "residual": 1.5952880566331912e-13,
+            "mass_overlap": 2.3415042903499714e-16
+          },
+          {
+            "value": 0.37125492872171423,
+            "residual": 3.2887361509352125e-15,
+            "mass_overlap": 4.129555842213398e-18
+          },
+          {
+            "value": 0.4354058828857557,
+            "residual": 1.2095292609262385e-13,
+            "mass_overlap": 3.58755163792289e-17
+          },
+          {
+            "value": 0.4521684368852382,
+            "residual": 1.565356246403671e-9,
+            "mass_overlap": 8.465589476537466e-17
+          },
+          {
+            "value": 0.4556754117793606,
+            "residual": 3.034281936401466e-10,
+            "mass_overlap": 3.286969293005103e-17
+          }
+        ]
+      },
+      "curvature_status": "converged_partial"
+    }
+  ]
+}
