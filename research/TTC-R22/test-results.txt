@@ -1,0 +1,14 @@
+test_energy (test_dynamics.DynamicsTests.test_energy) ... ok
+test_free_energy (test_dynamics.DynamicsTests.test_free_energy) ... ok
+test_invalid (test_dynamics.DynamicsTests.test_invalid) ... ok
+test_mass (test_dynamics.DynamicsTests.test_mass) ... ok
+test_plane_wave (test_dynamics.DynamicsTests.test_plane_wave) ... ok
+test_poisson_mode (test_dynamics.DynamicsTests.test_poisson_mode) ... ok
+test_reverse (test_dynamics.DynamicsTests.test_reverse) ... ok
+test_temporal_order (test_dynamics.DynamicsTests.test_temporal_order) ... ok
+test_uniform_source (test_dynamics.DynamicsTests.test_uniform_source) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.341s
+
+OK
