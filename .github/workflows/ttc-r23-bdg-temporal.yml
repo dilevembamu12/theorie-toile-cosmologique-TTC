@@ -1,0 +1,44 @@
+name: TTC R23 independent temporal validation
+on:
+  push:
+    branches: [research/ttc-v2]
+    paths:
+      - '.github/workflows/ttc-r23-bdg-temporal.yml'
+permissions:
+  contents: read
+jobs:
+  temporal:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        experiment: [oscillation, jeans, localized]
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: python -m pip install -r research/TTC-R07/requirements.txt
+      - name: Run independent temporal diagnostic
+        shell: bash
+        run: |
+          set -o pipefail
+          mkdir -p temporal-evidence
+          git rev-parse HEAD > temporal-evidence/commit.txt
+          python -m pip freeze > temporal-evidence/dependencies.txt
+          python -u research/TTC-R23/run_bdg_temporal_benchmark.py --experiment ${{ matrix.experiment }} | tee temporal-evidence/result.json
+          if [ -f temporal-initial-vector.npz ]; then mv temporal-initial-vector.npz temporal-evidence/; fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: r23-temporal-${{ matrix.experiment }}-${{ github.run_id }}
+          path: temporal-evidence/
+          retention-days: 30
