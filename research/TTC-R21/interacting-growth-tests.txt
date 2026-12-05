@@ -1,0 +1,14 @@
+test_contact_scaling (test_interacting_growth.Tests.test_contact_scaling) ... ok
+test_domain (test_interacting_growth.Tests.test_domain) ... ok
+test_free_R19 (test_interacting_growth.Tests.test_free_R19) ... ok
+test_jeans_balance (test_interacting_growth.Tests.test_jeans_balance) ... ok
+test_jeans_sign (test_interacting_growth.Tests.test_jeans_sign) ... ok
+test_refinement (test_interacting_growth.Tests.test_refinement) ... ok
+test_sign_growth (test_interacting_growth.Tests.test_sign_growth) ... ok
+test_zero_fraction (test_interacting_growth.Tests.test_zero_fraction) ... ok
+test_zero_k (test_interacting_growth.Tests.test_zero_k) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.032s
+
+OK
