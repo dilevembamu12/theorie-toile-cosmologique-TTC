@@ -1,0 +1,742 @@
+{
+  "source_run": 47563661455,
+  "source_commit": "564982a0e2f0e5f212532412d4241f33baedd724",
+  "partial": false,
+  "dx": 0.625,
+  "cases": [
+    {
+      "job_id": 145810445162,
+      "stationary_tol": 1e-11,
+      "case": 0,
+      "eta": -0.2,
+      "M": 1.7553105945,
+      "n": 48,
+      "L": 30,
+      "mu": -0.45846265128867325,
+      "refinement": {
+        "initial_residual": 0.002374751102526304,
+        "residual": 9.872504402431084e-12,
+        "iterations": 199,
+        "converged": true
+      },
+      "mass_error": 3.3306690738754696e-15,
+      "imaginary_fraction": 8.527969316595234e-15,
+      "profile": {
+        "mass": 1.7553105945000058,
+        "K": 0.43154967362966856,
+        "W": -0.566793956381542,
+        "I": -0.05135305492807756,
+        "E": -0.18659733767995096,
+        "rms_radius": 2.195058176026998,
+        "peak_density": 0.07865392210318217
+      },
+      "spectral_stability_validated": false,
+      "bdg": {
+        "stationary_residual": 9.872506890299695e-12,
+        "dimension": 221184,
+        "spectral_stability_validated": false,
+        "modes": [
+          {
+            "omega_squared": 2.441697141051907e-7,
+            "s_real": 0,
+            "s_imag": 0.0004941353196293407,
+            "generalized_residual": 1.181735122490843e-8,
+            "mass_overlap": 1.1657341758564144e-15,
+            "full_residual": 1.1817337070602518e-8,
+            "accepted": true,
+            "translation_overlap": 0.9999999940544899,
+            "sign_resolved": true
+          },
+          {
+            "omega_squared": 2.4416971410993806e-7,
+            "s_real": 0,
+            "s_imag": 0.0004941353196341444,
+            "generalized_residual": 6.979476240255908e-9,
+            "mass_overlap": 2.7755575615628914e-17,
+            "full_residual": 6.9794678998348876e-9,
+            "accepted": true,
+            "translation_overlap": 0.9999999940544837,
+            "sign_resolved": true
+          },
+          {
+            "omega_squared": 2.441697141226597e-7,
+            "s_real": 0,
+            "s_imag": 0.000494135319647017,
+            "generalized_residual": 8.27058572433823e-9,
+            "mass_overlap": 9.298117831235686e-16,
+            "full_residual": 8.270575854470388e-9,
+            "accepted": true,
+            "translation_overlap": 0.9999999940544826,
+            "sign_resolved": true
+          },
+          {
+            "omega_squared": 0.06157308488184481,
+            "s_real": 0,
+            "s_imag": 0.24813924494493977,
+            "generalized_residual": 6.478319437813837e-9,
+            "mass_overlap": 2.7755575615628914e-16,
+            "full_residual": 2.973342555091133e-9,
+            "accepted": true,
+            "translation_overlap": 8.906317840245649e-21,
+            "sign_resolved": true
+          },
+          {
+            "omega_squared": 0.19202761099354768,
+            "s_real": 0,
+            "s_imag": 0.4382095514631643,
+            "generalized_residual": 6.477147138198754e-9,
+            "mass_overlap": 1.3530843112619095e-16,
+            "full_residual": 4.643145237228403e-9,
+            "accepted": true,
+            "translation_overlap": 3.265243766598985e-20,
+            "sign_resolved": true
+          },
+          {
+            "omega_squared": 0.19202761099354795,
+            "s_real": 0,
+            "s_imag": 0.43820955146316465,
+            "generalized_residual": 9.443588861021717e-9,
+            "mass_overlap": 6.938893903907228e-18,
+            "full_residual": 6.769639303210125e-9,
+            "accepted": true,
+            "translation_overlap": 1.355479715885586e-19,
+            "sign_resolved": true
+          }
+        ],
+        "positivity_screen": {
+          "values": [
+            0.29560458923655863,
+            0.2956045892365587,
+            0.2956045892365592
+          ],
+          "residuals": [
+            2.7216514685788306e-9,
+            6.018845059460322e-9,
+            6.805323985017079e-9
+          ],
+          "passed": true,
+          "certified": false
+        },
+        "translation_rank": 3,
+        "status": "computed_partial",
+        "inverse_diagnostics": {
+          "calls": 429,
+          "max_relative_residual": 9.498635304261846e-12
+        }
+      },
+      "seconds": 203.662620618
+    },
+    {
+      "job_id": 145810445160,
+      "stationary_tol": 1e-11,
+      "case": 0,
+      "eta": -0.2,
+      "M": 1.7553105945,
+      "n": 64,
+      "L": 40,
+      "mu": -0.5003841669535822,
+      "refinement": {
+        "initial_residual": 0.0023920340702002626,
+        "residual": 9.494749293372056e-12,
+        "iterations": 196,
+        "converged": true
+      },
+      "mass_error": 1.9984014443252818e-15,
+      "imaginary_fraction": 2.018695155018389e-15,
+      "profile": {
+        "mass": 1.7553105945000034,
+        "K": 0.43361278671083975,
+        "W": -0.6042568519385124,
+        "I": -0.05171435620374697,
+        "E": -0.22235842143141965,
+        "rms_radius": 2.189554557686341,
+        "peak_density": 0.07919050389319507
+      },
+      "spectral_stability_validated": false,
+      "bdg": {
+        "stationary_residual": 9.49474873094767e-12,
+        "dimension": 524288,
+        "spectral_stability_validated": false,
+        "modes": [
+          {
+            "omega_squared": 2.5863933235352726e-7,
+            "s_real": 0,
+            "s_imag": 0.0005085659567386784,
+            "generalized_residual": 5.722919621901787e-9,
+            "mass_overlap": 2.733924198139448e-15,
+            "full_residual": 5.722912432021501e-9,
+            "accepted": true,
+            "translation_overlap": 0.9999999930004155,
+            "sign_resolved": true
+          },
+          {
+            "omega_squared": 2.5863933238200376e-7,
+            "s_real": 0,
+            "s_imag": 0.0005085659567666752,
+            "generalized_residual": 4.884509703392218e-9,
+            "mass_overlap": 2.0365653607967715e-15,
+            "full_residual": 4.884503575958766e-9,
+            "accepted": true,
+            "translation_overlap": 0.999999993000412,
+            "sign_resolved": true
+          },
+          {
+            "omega_squared": 2.58639332403968e-7,
+            "s_real": 0,
+            "s_imag": 0.0005085659567882695,
+            "generalized_residual": 6.370207728139722e-9,
+            "mass_overlap": 5.603156827405087e-16,
+            "full_residual": 6.370199735574555e-9,
+            "accepted": true,
+            "translation_overlap": 0.9999999930004178,
+            "sign_resolved": true
+          },
+          {
+            "omega_squared": 0.06263229037407299,
+            "s_real": 0,
+            "s_imag": 0.2502644408901772,
+            "generalized_residual": 5.787783180999325e-9,
+            "mass_overlap": 2.1510571102112408e-15,
+            "full_residual": 2.6629354397835333e-9,
+            "accepted": true,
+            "translation_overlap": 1.2633895247009992e-20,
+            "sign_resolved": true
+          },
+          {
+            "omega_squared": 0.19574272826496342,
+            "s_real": 0,
+            "s_imag": 0.44242821820603107,
+            "generalized_residual": 3.1609143657884226e-9,
+            "mass_overlap": 2.96637714392034e-16,
+            "full_residual": 2.267739999613586e-9,
+            "accepted": true,
+            "translation_overlap": 9.03273266413718e-21,
+            "sign_resolved": true
+          },
+          {
+            "omega_squared": 0.1957427282649636,
+            "s_real": 0,
+            "s_imag": 0.4424282182060313,
+            "generalized_residual": 1.0118870731696282e-8,
+            "mass_overlap": 2.5326962749261384e-16,
+            "full_residual": 7.2595968314206175e-9,
+            "accepted": true,
+            "translation_overlap": 9.28574820429813e-20,
+            "sign_resolved": true
+          }
+        ],
+        "positivity_screen": {
+          "values": [
+            0.29725818921767666,
+            0.2972581892176772,
+            0.29725818921767766
+          ],
+          "residuals": [
+            6.010714477272259e-9,
+            4.347701145817757e-9,
+            4.0749779888756265e-9
+          ],
+          "passed": true,
+          "certified": false
+        },
+        "translation_rank": 3,
+        "status": "computed_partial",
+        "inverse_diagnostics": {
+          "calls": 450,
+          "max_relative_residual": 6.996310365430866e-12
+        }
+      },
+      "seconds": 525.5467598529999
+    },
+    {
+      "job_id": 145810445052,
+      "stationary_tol": 1e-11,
+      "case": 1,
+      "eta": 0,
+      "M": 2.0622374647,
+      "n": 48,
+      "L": 30,
+      "mu": -0.4971800588773538,
+      "refinement": {
+        "initial_residual": 0.0015652804568783228,
+        "residual": 9.00518883167559e-12,
+        "iterations": 133,
+        "converged": true
+      },
+      "mass_error": 3.552713678800501e-15,
+      "imaginary_fraction": 8.121435198765685e-15,
+      "profile": {
+        "mass": 2.0622374647000075,
+        "K": 0.47248174517658964,
+        "W": -0.7488925446476112,
+        "I": 0,
+        "E": -0.2764107994710216,
+        "rms_radius": 2.2561806479964,
+        "peak_density": 0.07881419913036887
+      },
+      "spectral_stability_validated": false,
+      "bdg": {
+        "stationary_residual": 9.005175609675131e-12,
+        "dimension": 221184,
+        "spectral_stability_validated": false,
+        "modes": [
+          {
+            "omega_squared": 3.261570314211948e-9,
+            "s_real": 0,
+            "s_imag": 0.00005711015946582489,
+            "generalized_residual": 3.5958605199365907e-9,
+            "mass_overlap": 4.2413988987632933e-16,
+            "full_residual": 3.5958604497999627e-9,
+            "accepted": true,
+            "translation_overlap": 0.9999999999465603,
+            "sign_resolved": false
+          },
+          {
+            "omega_squared": 3.2615703798091636e-9,
+            "s_real": 0,
+            "s_imag": 0.000057110160040129146,
+            "generalized_residual": 7.073442931482067e-9,
+            "mass_overlap": 8.716985466783456e-16,
+            "full_residual": 7.073442814188342e-9,
+            "accepted": true,
+            "translation_overlap": 0.9999999999465592,
+            "sign_resolved": false
+          },
+          {
+            "omega_squared": 3.2615704100239584e-9,
+            "s_real": 0,
+            "s_imag": 0.00005711016030465996,
+            "generalized_residual": 1.3425681456331503e-8,
+            "mass_overlap": 0,
+            "full_residual": 1.3425681199027212e-8,
+            "accepted": true,
+            "translation_overlap": 0.9999999999465587,
+            "sign_resolved": false
+          },
+          {
+            "omega_squared": 0.08191437277651828,
+            "s_real": 0,
+            "s_imag": 0.2862068705962844,
+            "generalized_residual": 3.3149131883080674e-9,
+            "mass_overlap": 9.367506770274758e-17,
+            "full_residual": 1.7695495694441165e-9,
+            "accepted": true,
+            "translation_overlap": 3.970209725737863e-21,
+            "sign_resolved": true
+          },
+          {
+            "omega_squared": 0.19708524045925152,
+            "s_real": 0,
+            "s_imag": 0.44394283467497425,
+            "generalized_residual": 5.832735666125169e-9,
+            "mass_overlap": 1.3877787807814457e-17,
+            "full_residual": 4.201920025680248e-9,
+            "accepted": true,
+            "translation_overlap": 2.1980741033392234e-20,
+            "sign_resolved": true
+          },
+          {
+            "omega_squared": 0.19708524045925174,
+            "s_real": 0,
+            "s_imag": 0.44394283467497453,
+            "generalized_residual": 2.968200645057852e-9,
+            "mass_overlap": 2.8796409701215e-16,
+            "full_residual": 2.1383005944042325e-9,
+            "accepted": true,
+            "translation_overlap": 6.95333401287788e-21,
+            "sign_resolved": true
+          }
+        ],
+        "positivity_screen": {
+          "values": [
+            0.28499514320841535,
+            0.28499514320841546,
+            0.28499514320841557
+          ],
+          "residuals": [
+            2.736353672753891e-9,
+            3.5679504841145196e-9,
+            4.342732339451512e-9
+          ],
+          "passed": true,
+          "certified": false
+        },
+        "translation_rank": 3,
+        "status": "computed_partial",
+        "inverse_diagnostics": {
+          "calls": 363,
+          "max_relative_residual": 5.8577915347946e-12
+        }
+      },
+      "seconds": 158.913518045
+    },
+    {
+      "job_id": 145810445108,
+      "stationary_tol": 1e-11,
+      "case": 1,
+      "eta": 0,
+      "M": 2.0622374647,
+      "n": 64,
+      "L": 40,
+      "mu": -0.5459475379390787,
+      "refinement": {
+        "initial_residual": 0.0015727838474192807,
+        "residual": 8.789325541064085e-12,
+        "iterations": 138,
+        "converged": true
+      },
+      "mass_error": 5.551115123125783e-15,
+      "imaginary_fraction": 2.083583196817161e-15,
+      "profile": {
+        "mass": 2.0622374647000115,
+        "K": 0.47443487143994617,
+        "W": -0.8001541689693228,
+        "I": 0,
+        "E": -0.3257192975293766,
+        "rms_radius": 2.251223718165092,
+        "peak_density": 0.07925699006334
+      },
+      "spectral_stability_validated": false,
+      "bdg": {
+        "stationary_residual": 8.789325372502543e-12,
+        "dimension": 524288,
+        "spectral_stability_validated": false,
+        "modes": [
+          {
+            "omega_squared": 3.4316645560858634e-9,
+            "s_real": 0,
+            "s_imag": 0.000058580411026945374,
+            "generalized_residual": 7.394641794772498e-9,
+            "mass_overlap": 1.3877787807814457e-15,
+            "full_residual": 7.3946416564908715e-9,
+            "accepted": true,
+            "translation_overlap": 0.9999999999346902,
+            "sign_resolved": false
+          },
+          {
+            "omega_squared": 3.4316645675350357e-9,
+            "s_real": 0,
+            "s_imag": 0.000058580411124667227,
+            "generalized_residual": 6.380470505333205e-9,
+            "mass_overlap": 3.1780134079895106e-15,
+            "full_residual": 6.380470408546286e-9,
+            "accepted": true,
+            "translation_overlap": 0.9999999999346885,
+            "sign_resolved": false
+          },
+          {
+            "omega_squared": 3.4316645959261317e-9,
+            "s_real": 0,
+            "s_imag": 0.00005858041136699308,
+            "generalized_residual": 1.1475731835607318e-8,
+            "mass_overlap": 8.673617379884035e-16,
+            "full_residual": 1.1475731616168119e-8,
+            "accepted": true,
+            "translation_overlap": 0.9999999999346862,
+            "sign_resolved": false
+          },
+          {
+            "omega_squared": 0.08326785888646825,
+            "s_real": 0,
+            "s_imag": 0.2885617072420876,
+            "generalized_residual": 9.43677669692135e-9,
+            "mass_overlap": 5.974387651264124e-15,
+            "full_residual": 5.047449622557643e-9,
+            "accepted": true,
+            "translation_overlap": 7.02133314521107e-20,
+            "sign_resolved": true
+          },
+          {
+            "omega_squared": 0.20007114072187618,
+            "s_real": 0,
+            "s_imag": 0.44729312617329164,
+            "generalized_residual": 2.0149232125185585e-9,
+            "mass_overlap": 7.806255641895632e-16,
+            "full_residual": 1.452150901852735e-9,
+            "accepted": true,
+            "translation_overlap": 6.5121984330778875e-21,
+            "sign_resolved": true
+          },
+          {
+            "omega_squared": 0.20007114072187662,
+            "s_real": 0,
+            "s_imag": 0.44729312617329214,
+            "generalized_residual": 2.437074334137172e-9,
+            "mass_overlap": 5.898059818321144e-17,
+            "full_residual": 1.7563942193376098e-9,
+            "accepted": true,
+            "translation_overlap": 6.627284725759726e-21,
+            "sign_resolved": true
+          }
+        ],
+        "positivity_screen": {
+          "values": [
+            0.28637994983091225,
+            0.28637994983091253,
+            0.2863799498309134
+          ],
+          "residuals": [
+            5.899197678680637e-9,
+            2.9161313294213304e-9,
+            4.190514514674291e-9
+          ],
+          "passed": true,
+          "certified": false
+        },
+        "translation_rank": 3,
+        "status": "computed_partial",
+        "inverse_diagnostics": {
+          "calls": 344,
+          "max_relative_residual": 9.998793985456483e-12
+        }
+      },
+      "seconds": 1157.225957699
+    },
+    {
+      "job_id": 145810444790,
+      "stationary_tol": 1e-11,
+      "case": 2,
+      "eta": 1,
+      "M": 4.8376647319,
+      "n": 48,
+      "L": 30,
+      "mu": -0.7921933848575383,
+      "refinement": {
+        "initial_residual": 0.0002538650411031156,
+        "residual": 9.297897454307668e-12,
+        "iterations": 40,
+        "converged": true
+      },
+      "mass_error": 1.3322676295501878e-15,
+      "imaginary_fraction": 3.896751797557459e-15,
+      "profile": {
+        "mass": 4.837664731899994,
+        "K": 0.7784094432652393,
+        "W": -3.213929715725091,
+        "I": 0.9085419947075754,
+        "E": -1.526978277752276,
+        "rms_radius": 2.6474761666274182,
+        "peak_density": 0.07886901928358446
+      },
+      "spectral_stability_validated": false,
+      "bdg": {
+        "stationary_residual": 9.297891051790232e-12,
+        "dimension": 221184,
+        "spectral_stability_validated": false,
+        "modes": [
+          {
+            "omega_squared": -4.021053529200312e-11,
+            "s_real": 0.00000634117775275249,
+            "s_imag": 0,
+            "generalized_residual": 3.9547492712366355e-9,
+            "mass_overlap": 2.7668839441830073e-16,
+            "full_residual": 3.9547492717640715e-9,
+            "accepted": true,
+            "translation_overlap": 0.9999999999989369,
+            "sign_resolved": false
+          },
+          {
+            "omega_squared": -4.0210502410089925e-11,
+            "s_real": 0.000006341175160022779,
+            "s_imag": 0,
+            "generalized_residual": 4.559757810673953e-9,
+            "mass_overlap": 5.551115123125783e-17,
+            "full_residual": 4.559757818960598e-9,
+            "accepted": true,
+            "translation_overlap": 0.9999999999989373,
+            "sign_resolved": false
+          },
+          {
+            "omega_squared": -4.021041262140588e-11,
+            "s_real": 0.000006341168080204615,
+            "s_imag": 0,
+            "generalized_residual": 4.463479022688498e-9,
+            "mass_overlap": 5.898059818321144e-16,
+            "full_residual": 4.463478995998974e-9,
+            "accepted": true,
+            "translation_overlap": 0.9999999999989355,
+            "sign_resolved": false
+          },
+          {
+            "omega_squared": 0.17906136828074823,
+            "s_real": 0,
+            "s_imag": 0.42315643476230896,
+            "generalized_residual": 4.443717723441653e-9,
+            "mass_overlap": 4.49293380277993e-16,
+            "full_residual": 2.91025439117297e-9,
+            "accepted": true,
+            "translation_overlap": 5.703222265669129e-23,
+            "sign_resolved": true
+          },
+          {
+            "omega_squared": 0.1857336078930268,
+            "s_real": 0,
+            "s_imag": 0.43096822144216945,
+            "generalized_residual": 7.864518454947843e-9,
+            "mass_overlap": 6.609296443471635e-16,
+            "full_residual": 5.5521985419714084e-9,
+            "accepted": true,
+            "translation_overlap": 5.888109698090853e-22,
+            "sign_resolved": true
+          },
+          {
+            "omega_squared": 0.18573360789302706,
+            "s_real": 0,
+            "s_imag": 0.43096822144216973,
+            "generalized_residual": 4.419426524846866e-9,
+            "mass_overlap": 2.697495005143935e-16,
+            "full_residual": 3.1200303686055855e-9,
+            "accepted": true,
+            "translation_overlap": 4.49359708838158e-23,
+            "sign_resolved": true
+          }
+        ],
+        "positivity_screen": {
+          "values": [
+            0.21387457564070164,
+            0.2138745756407017,
+            0.21387457564070186
+          ],
+          "residuals": [
+            4.024220517531751e-9,
+            4.795773146529622e-9,
+            2.713861789006794e-9
+          ],
+          "passed": true,
+          "certified": false
+        },
+        "translation_rank": 3,
+        "status": "computed_partial",
+        "inverse_diagnostics": {
+          "calls": 310,
+          "max_relative_residual": 9.703204823137628e-12
+        }
+      },
+      "seconds": 148.926449842
+    },
+    {
+      "job_id": 145810445027,
+      "stationary_tol": 1e-11,
+      "case": 2,
+      "eta": 1,
+      "M": 4.8376647319,
+      "n": 64,
+      "L": 40,
+      "mu": -0.9042937599886361,
+      "refinement": {
+        "initial_residual": 0.00025604023199550475,
+        "residual": 7.400950241595371e-12,
+        "iterations": 45,
+        "converged": true
+      },
+      "mass_error": 3.3306690738754696e-16,
+      "imaginary_fraction": 2.4870184390323045e-15,
+      "profile": {
+        "mass": 4.837664731899999,
+        "K": 0.7820477712975133,
+        "W": -3.4924837256925363,
+        "I": 0.9141248250566409,
+        "E": -1.796311129338382,
+        "rms_radius": 2.6413491978646744,
+        "peak_density": 0.07928027956312991
+      },
+      "spectral_stability_validated": false,
+      "bdg": {
+        "stationary_residual": 7.400954477960104e-12,
+        "dimension": 524288,
+        "spectral_stability_validated": false,
+        "modes": [
+          {
+            "omega_squared": -4.305261713093063e-11,
+            "s_real": 0.000006561449316342436,
+            "s_imag": 0,
+            "generalized_residual": 3.4212031673015433e-9,
+            "mass_overlap": 2.8449465006019636e-16,
+            "full_residual": 3.4212031643331006e-9,
+            "accepted": true,
+            "translation_overlap": 0.9999999999988001,
+            "sign_resolved": false
+          },
+          {
+            "omega_squared": -4.3052518331420655e-11,
+            "s_real": 0.000006561441787551015,
+            "s_imag": 0,
+            "generalized_residual": 7.137147410984476e-9,
+            "mass_overlap": 7.7021722333370235e-16,
+            "full_residual": 7.137147411976524e-9,
+            "accepted": true,
+            "translation_overlap": 0.9999999999988012,
+            "sign_resolved": false
+          },
+          {
+            "omega_squared": -4.305250581326365e-11,
+            "s_real": 0.000006561440833632782,
+            "s_imag": 0,
+            "generalized_residual": 4.4818751257065e-9,
+            "mass_overlap": 6.800116025829084e-16,
+            "full_residual": 4.4818751032412765e-9,
+            "accepted": true,
+            "translation_overlap": 0.9999999999988001,
+            "sign_resolved": false
+          },
+          {
+            "omega_squared": 0.1826103441420169,
+            "s_real": 0,
+            "s_imag": 0.4273293157999073,
+            "generalized_residual": 6.096648252973454e-9,
+            "mass_overlap": 5.429684479807406e-16,
+            "full_residual": 3.9922881297947606e-9,
+            "accepted": true,
+            "translation_overlap": 2.620101558661766e-22,
+            "sign_resolved": true
+          },
+          {
+            "omega_squared": 0.18840024352540738,
+            "s_real": 0,
+            "s_imag": 0.4340509688105849,
+            "generalized_residual": 2.517018803778647e-9,
+            "mass_overlap": 1.4892601041260889e-15,
+            "full_residual": 1.7759631671982727e-9,
+            "accepted": true,
+            "translation_overlap": 4.209396314498727e-23,
+            "sign_resolved": true
+          },
+          {
+            "omega_squared": 0.18840024352540813,
+            "s_real": 0,
+            "s_imag": 0.4340509688105858,
+            "generalized_residual": 8.751163655255982e-9,
+            "mass_overlap": 3.2981430087009045e-16,
+            "full_residual": 6.174656490512375e-9,
+            "accepted": true,
+            "translation_overlap": 4.965744519059379e-22,
+            "sign_resolved": true
+          }
+        ],
+        "positivity_screen": {
+          "values": [
+            0.2148666008326596,
+            0.21486660083265977,
+            0.21486660083266024
+          ],
+          "residuals": [
+            1.4732796669045358e-9,
+            4.3326994921892217e-10,
+            5.155514497996919e-9
+          ],
+          "passed": true,
+          "certified": false
+        },
+        "translation_rank": 3,
+        "status": "computed_partial",
+        "inverse_diagnostics": {
+          "calls": 327,
+          "max_relative_residual": 9.941905973445775e-12
+        }
+      },
+      "seconds": 456.57713147100003
+    }
+  ],
+  "spectral_stability_validated": false,
+  "source": "Job log JSON; ZIP artifacts not independently checked"
+}
