@@ -1,0 +1,46 @@
+name: TTC R23 translation diagnostics
+on:
+  push:
+    branches: [research/ttc-v2]
+    paths:
+      - '.github/workflows/ttc-r23-translation.yml'
+      - 'research/TTC-R23/run_translation_benchmark.py'
+      - 'research/TTC-R23/ttc_translation.py'
+permissions:
+  contents: read
+jobs:
+  translation:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        case: [0, 1, 2]
+        n: [8, 16, 24, 32]
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: python -m pip install -r research/TTC-R07/requirements.txt
+      - name: Run paired translation diagnostics
+        shell: bash
+        run: |
+          set -o pipefail
+          mkdir -p translation-evidence
+          git rev-parse HEAD > translation-evidence/commit.txt
+          python -m pip freeze > translation-evidence/dependencies.txt
+          python -u research/TTC-R23/run_translation_benchmark.py --case ${{ matrix.case }} --n ${{ matrix.n }} | tee translation-evidence/result.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: r23-translation-${{ matrix.case }}-n${{ matrix.n }}-${{ github.run_id }}
+          path: translation-evidence/
+          retention-days: 30
