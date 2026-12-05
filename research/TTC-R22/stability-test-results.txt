@@ -1,0 +1,23 @@
+test_energy (test_dynamics.DynamicsTests.test_energy) ... ok
+test_free_energy (test_dynamics.DynamicsTests.test_free_energy) ... ok
+test_invalid (test_dynamics.DynamicsTests.test_invalid) ... ok
+test_mass (test_dynamics.DynamicsTests.test_mass) ... ok
+test_plane_wave (test_dynamics.DynamicsTests.test_plane_wave) ... ok
+test_poisson_mode (test_dynamics.DynamicsTests.test_poisson_mode) ... ok
+test_reverse (test_dynamics.DynamicsTests.test_reverse) ... ok
+test_temporal_order (test_dynamics.DynamicsTests.test_temporal_order) ... ok
+test_uniform_source (test_dynamics.DynamicsTests.test_uniform_source) ... ok
+test_benchmark_conservation (test_stability.StabilityTests.test_benchmark_conservation) ... ok
+test_benchmark_time_refinement (test_stability.StabilityTests.test_benchmark_time_refinement) ... ok
+test_control (test_stability.StabilityTests.test_control) ... ok
+test_invalid (test_stability.StabilityTests.test_invalid) ... ok
+test_mass_normalization (test_stability.StabilityTests.test_mass_normalization) ... ok
+test_perturbation_mass (test_stability.StabilityTests.test_perturbation_mass) ... ok
+test_quadrupole (test_stability.StabilityTests.test_quadrupole) ... ok
+test_relaxation (test_stability.StabilityTests.test_relaxation) ... ok
+test_scope (test_stability.StabilityTests.test_scope) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.482s
+
+OK
