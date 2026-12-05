@@ -1,0 +1,45 @@
+name: TTC R22 stability reproduction
+on:
+  push:
+    branches:
+      - research/ttc-v2
+    paths:
+      - '.github/workflows/ttc-r22-stability-reproduction.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  reproduce:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: python -m pip install -r research/TTC-R07/requirements.txt
+      - name: Recalculate benchmark in isolated checkout
+        working-directory: research/TTC-R22
+        shell: bash
+        run: |
+          set -euo pipefail
+          test ! -e stability-benchmark.json
+          python -c 'import json; from ttc_stability import run; print(json.dumps(run(),indent=2,allow_nan=False))' > stability-benchmark.json
+          python -m json.tool stability-benchmark.json > /dev/null
+          mkdir -p ../../reproduction-evidence
+          cp stability-benchmark.json ../../reproduction-evidence/
+          git rev-parse HEAD > ../../reproduction-evidence/source-commit.txt
+          python -m pip freeze > ../../reproduction-evidence/dependencies.txt
+          sha256sum stability-benchmark.json > ../../reproduction-evidence/sha256.txt
+          python -c 'import json; d=json.load(open("stability-benchmark.json")); print(json.dumps({"cases":[{"eta":c["eta"],"M":c["M"],"residual":c["residual"],"trials":[{"kind":t["kind"],"max_mass_error":t["max_mass_error"],"max_energy_error":t["max_energy_error"],"max_density_distance":max(r["density_distance"] for r in t["rows"])} for t in c["trials"]]} for c in d["cases"]],"temporal_check":d["temporal_check"],"spectral_stability_validated":d["spectral_stability_validated"],"halo_formation_validated":d["halo_formation_validated"]},indent=2))'
+          python -m unittest test_stability -v 2>&1 | tee ../../reproduction-evidence/stability-tests.txt
+      - name: Preserve reproduced evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ttc-r22-reproduced-stability-${{ github.run_id }}
+          path: reproduction-evidence/
+          if-no-files-found: error
+          retention-days: 30
