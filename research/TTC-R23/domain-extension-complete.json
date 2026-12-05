@@ -1,0 +1,1145 @@
+{
+  "source_run": 47531693452,
+  "source_commit": "e45a69f3671f756f527a3ad69b91dc01da087567",
+  "prediction_commit": "7421bac027f6b8d9bcdc0407bd755364e0a1379d",
+  "source": "JSON extracted from job logs; artifact ZIP not independently checked",
+  "cases": [
+    {
+      "job_id": 145710097108,
+      "case": 0,
+      "eta": -0.2,
+      "M": 1.7553105945,
+      "n": 60,
+      "L": 50,
+      "mu": -0.5255174044325421,
+      "refinement": {
+        "initial_residual": 0.002409165817525185,
+        "residual": 9.876587175827273e-9,
+        "iterations": 124,
+        "converged": true
+      },
+      "mass_error": 1.1102230246251565e-16,
+      "spectral_stability_validated": false,
+      "included": {
+        "rank": 3,
+        "translation_residuals": [
+          0.012884883210891086,
+          0.012884883210890962,
+          0.012884883210891197
+        ],
+        "leakage": 0.022315509869458478,
+        "excluded": false,
+        "modes": [
+          {
+            "value": 0.00013756056319219612,
+            "projected_residual": 3.6736239258215702e-9,
+            "full_residual": 3.6736239296195485e-9,
+            "translation_overlap": 0.9999960893616485,
+            "mass_overlap": 1.8678092926494028e-16,
+            "accepted": true
+          },
+          {
+            "value": 0.00013756056319226467,
+            "projected_residual": 2.2842525618561636e-9,
+            "full_residual": 2.2842525590573484e-9,
+            "translation_overlap": 0.999996089361688,
+            "mass_overlap": 6.765421556309548e-17,
+            "accepted": true
+          },
+          {
+            "value": 0.0001375605631923647,
+            "projected_residual": 4.708951790324514e-9,
+            "full_residual": 4.708951798122935e-9,
+            "translation_overlap": 0.9999960893620267,
+            "mass_overlap": 7.342217112071836e-16,
+            "accepted": true
+          },
+          {
+            "value": 0.14634258217661783,
+            "projected_residual": 3.775911245186341e-9,
+            "full_residual": 3.775911246733689e-9,
+            "translation_overlap": 3.377540731788994e-26,
+            "mass_overlap": 1.0217521273503394e-15,
+            "accepted": true
+          },
+          {
+            "value": 0.4284475534827563,
+            "projected_residual": 0.000021702965124789478,
+            "full_residual": 0.00002170296512478736,
+            "translation_overlap": 5.263037394044186e-15,
+            "mass_overlap": 3.972516759986888e-16,
+            "accepted": false
+          },
+          {
+            "value": 0.4284842898930135,
+            "projected_residual": 0.000045092982493116325,
+            "full_residual": 0.00004509298249311538,
+            "translation_overlap": 1.3188253722694969e-14,
+            "mass_overlap": 1.5178830414797062e-17,
+            "accepted": false
+          }
+        ],
+        "all_modes_accepted": false,
+        "spectral_stability_validated": false,
+        "seconds": 250.36510319600004
+      },
+      "excluded": {
+        "rank": 3,
+        "translation_residuals": [
+          0.012884883210891086,
+          0.012884883210890962,
+          0.012884883210891197
+        ],
+        "leakage": 0.022315509869458478,
+        "excluded": true,
+        "modes": [
+          {
+            "value": 0.1463425821766176,
+            "projected_residual": 1.9973431282014663e-9,
+            "full_residual": 1.997343131713889e-9,
+            "translation_overlap": 2.809472934717894e-32,
+            "mass_overlap": 1.141448047192739e-15,
+            "accepted": true
+          },
+          {
+            "value": 0.42844744753078345,
+            "projected_residual": 8.158611057291881e-9,
+            "full_residual": 8.158613530346239e-9,
+            "translation_overlap": 2.544382753344463e-32,
+            "mass_overlap": 1.981921571303502e-16,
+            "accepted": true
+          },
+          {
+            "value": 0.4284474475307838,
+            "projected_residual": 3.9917559572457475e-9,
+            "full_residual": 3.991757167228372e-9,
+            "translation_overlap": 4.0549360852878544e-33,
+            "mass_overlap": 1.9081958235744878e-17,
+            "accepted": true
+          },
+          {
+            "value": 0.4284854230711862,
+            "projected_residual": 2.7768289407580437e-9,
+            "full_residual": 2.7768298113959632e-9,
+            "translation_overlap": 4.275111583752124e-33,
+            "mass_overlap": 6.78168458889683e-17,
+            "accepted": true
+          },
+          {
+            "value": 0.4284854230711871,
+            "projected_residual": 4.783114555397315e-9,
+            "full_residual": 4.7831159857687185e-9,
+            "translation_overlap": 5.488682965624577e-33,
+            "mass_overlap": 3.5128150388530344e-17,
+            "accepted": true
+          },
+          {
+            "value": 0.42848542307118737,
+            "projected_residual": 2.536809280910056e-8,
+            "full_residual": 2.536810040641195e-8,
+            "translation_overlap": 2.802081694455316e-33,
+            "mass_overlap": 1.962405932198763e-17,
+            "accepted": true
+          }
+        ],
+        "all_modes_accepted": true,
+        "spectral_stability_validated": false,
+        "seconds": 27.398781956999983
+      }
+    },
+    {
+      "job_id": 145710096874,
+      "case": 0,
+      "eta": -0.2,
+      "M": 1.7553105945,
+      "n": 72,
+      "L": 60,
+      "mu": -0.5421835586336725,
+      "refinement": {
+        "initial_residual": 0.0024119360752388173,
+        "residual": 9.728996854420338e-9,
+        "iterations": 124,
+        "converged": true
+      },
+      "mass_error": 5.551115123125783e-16,
+      "spectral_stability_validated": false,
+      "included": {
+        "rank": 3,
+        "translation_residuals": [
+          0.01326904600189202,
+          0.013269046001891976,
+          0.013269046001891951
+        ],
+        "leakage": 0.02298090606145458,
+        "excluded": false,
+        "modes": [
+          {
+            "value": 0.00013839059614691556,
+            "projected_residual": 2.639111118373519e-9,
+            "full_residual": 2.639111118832527e-9,
+            "translation_overlap": 0.9999959280340837,
+            "mass_overlap": 2.2985086056692694e-16,
+            "accepted": true
+          },
+          {
+            "value": 0.00013839059614700888,
+            "projected_residual": 2.2982243214055206e-9,
+            "full_residual": 2.2982243236233515e-9,
+            "translation_overlap": 0.9999959280341862,
+            "mass_overlap": 1.6306400674181987e-16,
+            "accepted": true
+          },
+          {
+            "value": 0.0001383905961470198,
+            "projected_residual": 4.539983970793095e-9,
+            "full_residual": 4.539983968927074e-9,
+            "translation_overlap": 0.9999959280339975,
+            "mass_overlap": 2.0643209364124004e-16,
+            "accepted": true
+          },
+          {
+            "value": 0.14657537669780146,
+            "projected_residual": 4.1283819300732786e-9,
+            "full_residual": 4.1283819283877905e-9,
+            "translation_overlap": 1.711210872151904e-26,
+            "mass_overlap": 2.9837243786801082e-15,
+            "accepted": true
+          },
+          {
+            "value": 0.42895099960694844,
+            "projected_residual": 9.460693868409027e-9,
+            "full_residual": 9.460693869548617e-9,
+            "translation_overlap": 1.3263931595885873e-22,
+            "mass_overlap": 3.9898639947466563e-17,
+            "accepted": true
+          },
+          {
+            "value": 0.42895582105472435,
+            "projected_residual": 0.00004743009616539331,
+            "full_residual": 0.000047430096165392704,
+            "translation_overlap": 5.88845748785241e-15,
+            "mass_overlap": 8.560860353945543e-16,
+            "accepted": false
+          }
+        ],
+        "all_modes_accepted": false,
+        "spectral_stability_validated": false,
+        "seconds": 432.614336368
+      },
+      "excluded": {
+        "rank": 3,
+        "translation_residuals": [
+          0.01326904600189202,
+          0.013269046001891976,
+          0.013269046001891951
+        ],
+        "leakage": 0.02298090606145458,
+        "excluded": true,
+        "modes": [
+          {
+            "value": 0.14657537669780132,
+            "projected_residual": 2.389393066690397e-9,
+            "full_residual": 2.389393079665221e-9,
+            "translation_overlap": 1.8122602127519729e-32,
+            "mass_overlap": 3.0375008064353892e-15,
+            "accepted": true
+          },
+          {
+            "value": 0.42895099960694744,
+            "projected_residual": 3.5392935066031025e-10,
+            "full_residual": 3.5392965032304425e-10,
+            "translation_overlap": 1.0367291250025596e-32,
+            "mass_overlap": 5.074066167232161e-16,
+            "accepted": true
+          },
+          {
+            "value": 0.4289509996069491,
+            "projected_residual": 7.028951985876657e-9,
+            "full_residual": 7.028961100152834e-9,
+            "translation_overlap": 8.582001664792648e-33,
+            "mass_overlap": 4.891920202254596e-16,
+            "accepted": true
+          },
+          {
+            "value": 0.42898014598196144,
+            "projected_residual": 2.497560406587699e-9,
+            "full_residual": 2.497563353826121e-9,
+            "translation_overlap": 5.329021857844263e-33,
+            "mass_overlap": 1.7889335846010823e-17,
+            "accepted": true
+          },
+          {
+            "value": 0.42898014598196205,
+            "projected_residual": 2.142665309596975e-9,
+            "full_residual": 2.1426680961919275e-9,
+            "translation_overlap": 2.118987077397426e-33,
+            "mass_overlap": 3.410154645645813e-17,
+            "accepted": true
+          },
+          {
+            "value": 0.42898014598196366,
+            "projected_residual": 1.3474474023163384e-8,
+            "full_residual": 1.3474490257989993e-8,
+            "translation_overlap": 2.5012494074130894e-32,
+            "mass_overlap": 1.723881454251952e-17,
+            "accepted": true
+          }
+        ],
+        "all_modes_accepted": true,
+        "spectral_stability_validated": false,
+        "seconds": 55.760134521000055
+      }
+    },
+    {
+      "job_id": 145710097072,
+      "case": 1,
+      "eta": 0,
+      "M": 2.0622374647,
+      "n": 60,
+      "L": 50,
+      "mu": -0.5752086269193881,
+      "refinement": {
+        "initial_residual": 0.0015761024364874276,
+        "residual": 9.18050863642652e-9,
+        "iterations": 83,
+        "converged": true
+      },
+      "mass_error": 1.1102230246251565e-15,
+      "spectral_stability_validated": false,
+      "included": {
+        "rank": 3,
+        "translation_residuals": [
+          0.002900209365675446,
+          0.002900209365675341,
+          0.002900209365675338
+        ],
+        "leakage": 0.005023273407203786,
+        "excluded": false,
+        "modes": [
+          {
+            "value": 0.000009858852811180552,
+            "projected_residual": 1.7008973597864334e-9,
+            "full_residual": 1.7008973614061864e-9,
+            "translation_overlap": 0.9999998198955368,
+            "mass_overlap": 3.8077180297690916e-16,
+            "accepted": true
+          },
+          {
+            "value": 0.000009858852811222791,
+            "projected_residual": 5.467482214139197e-9,
+            "full_residual": 5.4674822132850195e-9,
+            "translation_overlap": 0.9999998198955943,
+            "mass_overlap": 2.3765711620882257e-16,
+            "accepted": true
+          },
+          {
+            "value": 0.00000985885281135073,
+            "projected_residual": 2.663127294333169e-9,
+            "full_residual": 2.6631272910136865e-9,
+            "translation_overlap": 0.9999998198955614,
+            "mass_overlap": 4.740131898106625e-16,
+            "accepted": true
+          },
+          {
+            "value": 0.19855437427935788,
+            "projected_residual": 4.309183249279331e-9,
+            "full_residual": 4.309183252174477e-9,
+            "translation_overlap": 2.140459877870617e-29,
+            "mass_overlap": 2.1163626406917047e-16,
+            "accepted": true
+          },
+          {
+            "value": 0.429244695533871,
+            "projected_residual": 1.6567321719917236e-8,
+            "full_residual": 1.6567321719818037e-8,
+            "translation_overlap": 1.0830204553034846e-25,
+            "mass_overlap": 1.5872719805187785e-16,
+            "accepted": true
+          },
+          {
+            "value": 0.42926078130062345,
+            "projected_residual": 0.0000033290827507487593,
+            "full_residual": 0.000003329082750747591,
+            "translation_overlap": 1.8291359750764004e-20,
+            "mass_overlap": 1.0066817171527909e-16,
+            "accepted": false
+          }
+        ],
+        "all_modes_accepted": false,
+        "spectral_stability_validated": false,
+        "seconds": 49.06102828300001
+      },
+      "excluded": {
+        "rank": 3,
+        "translation_residuals": [
+          0.002900209365675446,
+          0.002900209365675341,
+          0.002900209365675338
+        ],
+        "leakage": 0.005023273407203786,
+        "excluded": true,
+        "modes": [
+          {
+            "value": 0.19855437427935807,
+            "projected_residual": 3.8347715670978994e-9,
+            "full_residual": 3.8347715673440866e-9,
+            "translation_overlap": 4.230040530708098e-33,
+            "mass_overlap": 1.1275702593849246e-15,
+            "accepted": true
+          },
+          {
+            "value": 0.42924469553366956,
+            "projected_residual": 6.4620687586314e-9,
+            "full_residual": 6.46206876228756e-9,
+            "translation_overlap": 3.393899877558032e-33,
+            "mass_overlap": 5.681219383824043e-17,
+            "accepted": true
+          },
+          {
+            "value": 0.4292446955336697,
+            "projected_residual": 2.053458800807709e-10,
+            "full_residual": 2.0534587769090838e-10,
+            "translation_overlap": 1.3229431028046904e-33,
+            "mass_overlap": 1.7477339020466331e-16,
+            "accepted": true
+          },
+          {
+            "value": 0.4292608002730007,
+            "projected_residual": 3.040156809179964e-9,
+            "full_residual": 3.040156812230502e-9,
+            "translation_overlap": 1.1251746916740617e-31,
+            "mass_overlap": 4.541451849998657e-17,
+            "accepted": true
+          },
+          {
+            "value": 0.42926080027300073,
+            "projected_residual": 3.1300590349834094e-9,
+            "full_residual": 3.1300590361292304e-9,
+            "translation_overlap": 1.4953336101564075e-32,
+            "mass_overlap": 1.1817803680091998e-17,
+            "accepted": true
+          },
+          {
+            "value": 0.42926080027300106,
+            "projected_residual": 9.885706185549417e-9,
+            "full_residual": 9.885706189040582e-9,
+            "translation_overlap": 7.413708169387924e-32,
+            "mass_overlap": 3.350184712980209e-17,
+            "accepted": true
+          }
+        ],
+        "all_modes_accepted": true,
+        "spectral_stability_validated": false,
+        "seconds": 19.707635049000004
+      }
+    },
+    {
+      "job_id": 145710097133,
+      "case": 1,
+      "eta": 0,
+      "M": 2.0622374647,
+      "n": 72,
+      "L": 60,
+      "mu": -0.5947128681597323,
+      "refinement": {
+        "initial_residual": 0.001577277019884942,
+        "residual": 9.041877619756254e-9,
+        "iterations": 83,
+        "converged": true
+      },
+      "mass_error": 6.661338147750939e-16,
+      "spectral_stability_validated": false,
+      "included": {
+        "rank": 3,
+        "translation_residuals": [
+          0.0030089013462520444,
+          0.0030089013462522686,
+          0.0030089013462527027
+        ],
+        "leakage": 0.005211533901536544,
+        "excluded": false,
+        "modes": [
+          {
+            "value": 0.000009912292429689553,
+            "projected_residual": 5.37200217508678e-9,
+            "full_residual": 5.372002175985313e-9,
+            "translation_overlap": 0.9999998096327778,
+            "mass_overlap": 6.817463260588852e-16,
+            "accepted": true
+          },
+          {
+            "value": 0.000009912292429782198,
+            "projected_residual": 9.008725302707992e-10,
+            "full_residual": 9.008725338167104e-10,
+            "translation_overlap": 0.9999998096327471,
+            "mass_overlap": 1.5499754257852771e-15,
+            "accepted": true
+          },
+          {
+            "value": 0.000009912292429806316,
+            "projected_residual": 3.9118798990112275e-9,
+            "full_residual": 3.911879904550714e-9,
+            "translation_overlap": 0.9999998096327436,
+            "mass_overlap": 7.424616477180734e-16,
+            "accepted": true
+          },
+          {
+            "value": 0.19885882088313345,
+            "projected_residual": 4.605478841009619e-9,
+            "full_residual": 4.605478839601374e-9,
+            "translation_overlap": 7.031492543963071e-29,
+            "mass_overlap": 5.793976409762536e-16,
+            "accepted": true
+          },
+          {
+            "value": 0.42968185161928235,
+            "projected_residual": 1.7944685841942046e-8,
+            "full_residual": 1.7944685839248296e-8,
+            "translation_overlap": 2.9984805015028175e-26,
+            "mass_overlap": 1.6132928326584306e-16,
+            "accepted": true
+          },
+          {
+            "value": 0.4296820120310597,
+            "projected_residual": 0.000006846405069770436,
+            "full_residual": 0.000006846405069769872,
+            "translation_overlap": 7.287322738912982e-20,
+            "mass_overlap": 2.9349352809182605e-15,
+            "accepted": false
+          }
+        ],
+        "all_modes_accepted": false,
+        "spectral_stability_validated": false,
+        "seconds": 426.815252074
+      },
+      "excluded": {
+        "rank": 3,
+        "translation_residuals": [
+          0.0030089013462520444,
+          0.0030089013462522686,
+          0.0030089013462527027
+        ],
+        "leakage": 0.005211533901536544,
+        "excluded": true,
+        "modes": [
+          {
+            "value": 0.19885882088313325,
+            "projected_residual": 4.220399815685448e-9,
+            "full_residual": 4.220399817033998e-9,
+            "translation_overlap": 1.3408048310654845e-33,
+            "mass_overlap": 1.7937040741600185e-15,
+            "accepted": true
+          },
+          {
+            "value": 0.4296818516191799,
+            "projected_residual": 1.0135968500538963e-9,
+            "full_residual": 1.0135968497596705e-9,
+            "translation_overlap": 9.85519721637935e-33,
+            "mass_overlap": 5.0133508455729725e-16,
+            "accepted": true
+          },
+          {
+            "value": 0.4296818516191806,
+            "projected_residual": 1.885620160443918e-9,
+            "full_residual": 1.8856201618208113e-9,
+            "translation_overlap": 9.202305588041719e-33,
+            "mass_overlap": 6.288372600415926e-17,
+            "accepted": true
+          },
+          {
+            "value": 0.4296901018873781,
+            "projected_residual": 1.039877655880639e-8,
+            "full_residual": 1.0398776561348197e-8,
+            "translation_overlap": 3.551586764540424e-32,
+            "mass_overlap": 1.590134951880498e-17,
+            "accepted": true
+          },
+          {
+            "value": 0.42969010188737844,
+            "projected_residual": 4.095839126683452e-9,
+            "full_residual": 4.0958391271406925e-9,
+            "translation_overlap": 4.6728738131926926e-32,
+            "mass_overlap": 2.6651044652409306e-17,
+            "accepted": true
+          },
+          {
+            "value": 0.42969010188737927,
+            "projected_residual": 2.861989097581012e-10,
+            "full_residual": 2.86198908307645e-10,
+            "translation_overlap": 3.8013880467426673e-32,
+            "mass_overlap": 9.849976737030808e-17,
+            "accepted": true
+          }
+        ],
+        "all_modes_accepted": true,
+        "spectral_stability_validated": false,
+        "seconds": 37.51560856499998
+      }
+    },
+    {
+      "job_id": 145710097095,
+      "case": 2,
+      "eta": 1,
+      "M": 4.8376647319,
+      "n": 60,
+      "L": 50,
+      "mu": -0.9721115440262342,
+      "refinement": {
+        "initial_residual": 0.00025681184884953864,
+        "residual": 7.822657202355802e-9,
+        "iterations": 21,
+        "converged": true
+      },
+      "mass_error": 1.9984014443252818e-15,
+      "spectral_stability_validated": false,
+      "included": {
+        "rank": 3,
+        "translation_residuals": [
+          0.0003835477417205932,
+          0.00038354774172103207,
+          0.00038354774172070296
+        ],
+        "leakage": 0.0006643241091255081,
+        "excluded": false,
+        "modes": [
+          {
+            "value": -1.921155040000693e-7,
+            "projected_residual": 1.623100757182465e-9,
+            "full_residual": 1.6231007570324968e-9,
+            "translation_overlap": 0.9999999971029248,
+            "mass_overlap": 2.950791737690861e-16,
+            "accepted": true
+          },
+          {
+            "value": -1.9211550393326323e-7,
+            "projected_residual": 3.554999259805357e-9,
+            "full_residual": 3.554999256852491e-9,
+            "translation_overlap": 0.9999999971029268,
+            "mass_overlap": 1.5308934675495323e-16,
+            "accepted": true
+          },
+          {
+            "value": -1.9211550371249163e-7,
+            "projected_residual": 3.774390212688207e-9,
+            "full_residual": 3.774390220870373e-9,
+            "translation_overlap": 0.9999999971029236,
+            "mass_overlap": 1.4665867261939858e-15,
+            "accepted": true
+          },
+          {
+            "value": 0.42065684801538356,
+            "projected_residual": 2.820818871429252e-9,
+            "full_residual": 2.8208188693322476e-9,
+            "translation_overlap": 2.29882299536426e-32,
+            "mass_overlap": 3.2959746043559335e-16,
+            "accepted": true
+          },
+          {
+            "value": 0.4360609886213729,
+            "projected_residual": 5.345005806665676e-9,
+            "full_residual": 5.3450058078370915e-9,
+            "translation_overlap": 8.673916022356576e-31,
+            "mass_overlap": 9.8207032783737e-16,
+            "accepted": true
+          },
+          {
+            "value": 0.43606098894813694,
+            "projected_residual": 4.4115246276087004e-7,
+            "full_residual": 4.411524627584503e-7,
+            "translation_overlap": 5.738133107170541e-27,
+            "mass_overlap": 8.055622141567298e-17,
+            "accepted": false
+          }
+        ],
+        "all_modes_accepted": false,
+        "spectral_stability_validated": false,
+        "seconds": 248.002705548
+      },
+      "excluded": {
+        "rank": 3,
+        "translation_residuals": [
+          0.0003835477417205932,
+          0.00038354774172103207,
+          0.00038354774172070296
+        ],
+        "leakage": 0.0006643241091255081,
+        "excluded": true,
+        "modes": [
+          {
+            "value": 0.4206568480153839,
+            "projected_residual": 1.2755232043392523e-9,
+            "full_residual": 1.2755232374876228e-9,
+            "translation_overlap": 1.605427185986885e-32,
+            "mass_overlap": 4.185020385794047e-17,
+            "accepted": true
+          },
+          {
+            "value": 0.4360609886212954,
+            "projected_residual": 6.5706566589171595e-9,
+            "full_residual": 6.570656653820294e-9,
+            "translation_overlap": 9.77528517642397e-33,
+            "mass_overlap": 3.2851325826310784e-17,
+            "accepted": true
+          },
+          {
+            "value": 0.43606098862129566,
+            "projected_residual": 2.2721317124370607e-9,
+            "full_residual": 2.2721317152927814e-9,
+            "translation_overlap": 6.519360569228485e-33,
+            "mass_overlap": 7.3075226425523e-17,
+            "accepted": true
+          },
+          {
+            "value": 0.4360878372419545,
+            "projected_residual": 1.3923742885965618e-9,
+            "full_residual": 1.392374288153931e-9,
+            "translation_overlap": 5.957047076389121e-33,
+            "mass_overlap": 3.415236843329339e-18,
+            "accepted": true
+          },
+          {
+            "value": 0.4360878372419546,
+            "projected_residual": 6.4158602320329814e-9,
+            "full_residual": 6.415860232080425e-9,
+            "translation_overlap": 6.477530573543322e-32,
+            "mass_overlap": 1.169007111164605e-16,
+            "accepted": true
+          },
+          {
+            "value": 0.4360878372419549,
+            "projected_residual": 7.3549545020270416e-9,
+            "full_residual": 7.3549544961720024e-9,
+            "translation_overlap": 3.0510600498967835e-33,
+            "mass_overlap": 2.8189256484623115e-18,
+            "accepted": true
+          }
+        ],
+        "all_modes_accepted": true,
+        "spectral_stability_validated": false,
+        "seconds": 11.665595795000002
+      }
+    },
+    {
+      "job_id": 145710097110,
+      "case": 2,
+      "eta": 1,
+      "M": 4.8376647319,
+      "n": 72,
+      "L": 60,
+      "mu": -1.01750592671842,
+      "refinement": {
+        "initial_residual": 0.0002571598754446493,
+        "residual": 9.424395972384603e-9,
+        "iterations": 21,
+        "converged": true
+      },
+      "mass_error": 1.5543122344752192e-15,
+      "spectral_stability_validated": false,
+      "included": {
+        "rank": 3,
+        "translation_residuals": [
+          0.0003905244665726885,
+          0.0003905244665727112,
+          0.00039052446657244924
+        ],
+        "leakage": 0.0006764081505610911,
+        "excluded": false,
+        "modes": [
+          {
+            "value": -1.9490321373562213e-7,
+            "projected_residual": 2.7155022029105014e-9,
+            "full_residual": 2.7155022005921495e-9,
+            "translation_overlap": 0.9999999970314184,
+            "mass_overlap": 4.926614671774132e-16,
+            "accepted": true
+          },
+          {
+            "value": -1.949032136677989e-7,
+            "projected_residual": 2.921452125122995e-9,
+            "full_residual": 2.9214521310377347e-9,
+            "translation_overlap": 0.9999999970314193,
+            "mass_overlap": 2.1163626406917047e-16,
+            "accepted": true
+          },
+          {
+            "value": -1.9490321361421526e-7,
+            "projected_residual": 2.0582075890839615e-9,
+            "full_residual": 2.0582075905795243e-9,
+            "translation_overlap": 0.9999999970314195,
+            "mass_overlap": 4.0072112295064244e-16,
+            "accepted": true
+          },
+          {
+            "value": 0.42141399938379814,
+            "projected_residual": 4.7461264076909695e-9,
+            "full_residual": 4.74612640751714e-9,
+            "translation_overlap": 3.902376669259848e-31,
+            "mass_overlap": 2.0747292772682613e-15,
+            "accepted": true
+          },
+          {
+            "value": 0.43659589971506535,
+            "projected_residual": 1.6664862892026394e-8,
+            "full_residual": 1.6664862878997376e-8,
+            "translation_overlap": 6.835601622210061e-31,
+            "mass_overlap": 2.4318654728849864e-16,
+            "accepted": true
+          },
+          {
+            "value": 0.4365958997150757,
+            "projected_residual": 6.170814459403635e-9,
+            "full_residual": 6.170814458111541e-9,
+            "translation_overlap": 2.6330881700147674e-30,
+            "mass_overlap": 1.1657341758564144e-15,
+            "accepted": true
+          }
+        ],
+        "all_modes_accepted": true,
+        "spectral_stability_validated": false,
+        "seconds": 365.364424091
+      },
+      "excluded": {
+        "rank": 3,
+        "translation_residuals": [
+          0.0003905244665726885,
+          0.0003905244665727112,
+          0.00039052446657244924
+        ],
+        "leakage": 0.0006764081505610911,
+        "excluded": true,
+        "modes": [
+          {
+            "value": 0.42141399938379837,
+            "projected_residual": 2.487142100568338e-9,
+            "full_residual": 2.487142100198069e-9,
+            "translation_overlap": 2.5590105406903915e-32,
+            "mass_overlap": 2.1961599205866378e-15,
+            "accepted": true
+          },
+          {
+            "value": 0.4365958997150659,
+            "projected_residual": 6.999190704942731e-9,
+            "full_residual": 6.999190697448714e-9,
+            "translation_overlap": 6.801848609617475e-32,
+            "mass_overlap": 1.8908485888147197e-16,
+            "accepted": true
+          },
+          {
+            "value": 0.4365958997150663,
+            "projected_residual": 6.14962360136441e-9,
+            "full_residual": 6.149623603966902e-9,
+            "translation_overlap": 8.547385529423359e-34,
+            "mass_overlap": 5.620504062164855e-16,
+            "accepted": true
+          },
+          {
+            "value": 0.43660658868355356,
+            "projected_residual": 9.114284135896203e-9,
+            "full_residual": 9.114284136283064e-9,
+            "translation_overlap": 1.6260421354504856e-31,
+            "mass_overlap": 2.1584345257484845e-17,
+            "accepted": true
+          },
+          {
+            "value": 0.43660658868355373,
+            "projected_residual": 2.3957562185251433e-9,
+            "full_residual": 2.395756218605456e-9,
+            "translation_overlap": 9.172871781484773e-33,
+            "mass_overlap": 1.1099372024457526e-17,
+            "accepted": true
+          },
+          {
+            "value": 0.43660658868355406,
+            "projected_residual": 4.745190433768485e-9,
+            "full_residual": 4.745190434267744e-9,
+            "translation_overlap": 4.562545906398394e-32,
+            "mass_overlap": 3.0974273052945946e-19,
+            "accepted": true
+          }
+        ],
+        "all_modes_accepted": true,
+        "spectral_stability_validated": false,
+        "seconds": 16.742712339000036
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "case": 0,
+      "L": 50,
+      "n": 60,
+      "mu": -0.5255174044325421,
+      "refinement": {
+        "initial_residual": 0.002409165817525185,
+        "residual": 9.876587175827273e-9,
+        "iterations": 124,
+        "converged": true
+      },
+      "mass_error": 1.1102230246251565e-16,
+      "min": {
+        "value": 0.1463425821766176,
+        "projected_residual": 1.9973431282014663e-9,
+        "full_residual": 1.997343131713889e-9,
+        "translation_overlap": 2.809472934717894e-32,
+        "mass_overlap": 1.141448047192739e-15,
+        "accepted": true
+      },
+      "leakage": 0.022315509869458478,
+      "overlap": [
+        0.9999960893616485,
+        0.999996089361688,
+        0.9999960893620267
+      ],
+      "accepted": 10,
+      "full": 10,
+      "predictions": [
+        {
+          "p": 1,
+          "pred": 0.14795099708441953,
+          "errorPercent": 1.099075118041008
+        },
+        {
+          "p": 2,
+          "pred": 0.14704913398403965,
+          "errorPercent": 0.4828067107421433
+        },
+        {
+          "p": 3,
+          "pred": 0.1463996399390162,
+          "errorPercent": 0.03898917290507161
+        }
+      ]
+    },
+    {
+      "case": 0,
+      "L": 60,
+      "n": 72,
+      "mu": -0.5421835586336725,
+      "refinement": {
+        "initial_residual": 0.0024119360752388173,
+        "residual": 9.728996854420338e-9,
+        "iterations": 124,
+        "converged": true
+      },
+      "mass_error": 5.551115123125783e-16,
+      "min": {
+        "value": 0.14657537669780132,
+        "projected_residual": 2.389393066690397e-9,
+        "full_residual": 2.389393079665221e-9,
+        "translation_overlap": 1.8122602127519729e-32,
+        "mass_overlap": 3.0375008064353892e-15,
+        "accepted": true
+      },
+      "leakage": 0.02298090606145458,
+      "overlap": [
+        0.9999959280340837,
+        0.9999959280341862,
+        0.9999959280339975
+      ],
+      "accepted": 11,
+      "full": 11,
+      "predictions": [
+        {
+          "p": 1,
+          "pred": 0.1490453187867061,
+          "errorPercent": 1.6851002839290845
+        },
+        {
+          "p": 2,
+          "pred": 0.14757898880271184,
+          "errorPercent": 0.6847071640004636
+        },
+        {
+          "p": 3,
+          "pred": 0.14664559504382702,
+          "errorPercent": 0.047905963203125373
+        }
+      ]
+    },
+    {
+      "case": 1,
+      "L": 50,
+      "n": 60,
+      "mu": -0.5752086269193881,
+      "refinement": {
+        "initial_residual": 0.0015761024364874276,
+        "residual": 9.18050863642652e-9,
+        "iterations": 83,
+        "converged": true
+      },
+      "mass_error": 1.1102230246251565e-15,
+      "min": {
+        "value": 0.19855437427935807,
+        "projected_residual": 3.8347715670978994e-9,
+        "full_residual": 3.8347715673440866e-9,
+        "translation_overlap": 4.230040530708098e-33,
+        "mass_overlap": 1.1275702593849246e-15,
+        "accepted": true
+      },
+      "leakage": 0.005023273407203786,
+      "overlap": [
+        0.9999998198955368,
+        0.9999998198955943,
+        0.9999998198955614
+      ],
+      "accepted": 11,
+      "full": 11,
+      "predictions": [
+        {
+          "p": 1,
+          "pred": 0.20064169456870368,
+          "errorPercent": 1.051258778317737
+        },
+        {
+          "p": 2,
+          "pred": 0.19946779011784163,
+          "errorPercent": 0.46003309763320627
+        },
+        {
+          "p": 3,
+          "pred": 0.19862243175565905,
+          "errorPercent": 0.03427649305032534
+        }
+      ]
+    },
+    {
+      "case": 1,
+      "L": 60,
+      "n": 72,
+      "mu": -0.5947128681597323,
+      "refinement": {
+        "initial_residual": 0.001577277019884942,
+        "residual": 9.041877619756254e-9,
+        "iterations": 83,
+        "converged": true
+      },
+      "mass_error": 6.661338147750939e-16,
+      "min": {
+        "value": 0.19885882088313325,
+        "projected_residual": 4.220399815685448e-9,
+        "full_residual": 4.220399817033998e-9,
+        "translation_overlap": 1.3408048310654845e-33,
+        "mass_overlap": 1.7937040741600185e-15,
+        "accepted": true
+      },
+      "leakage": 0.005211533901536544,
+      "overlap": [
+        0.9999998096327778,
+        0.9999998096327471,
+        0.9999998096327436
+      ],
+      "accepted": 11,
+      "full": 11,
+      "predictions": [
+        {
+          "p": 1,
+          "pred": 0.2020657546116098,
+          "errorPercent": 1.6126685827837757
+        },
+        {
+          "p": 2,
+          "pred": 0.2001572639694979,
+          "errorPercent": 0.6529471916801347
+        },
+        {
+          "p": 3,
+          "pred": 0.1989424675433493,
+          "errorPercent": 0.042063339129019245
+        }
+      ]
+    },
+    {
+      "case": 2,
+      "L": 50,
+      "n": 60,
+      "mu": -0.9721115440262342,
+      "refinement": {
+        "initial_residual": 0.00025681184884953864,
+        "residual": 7.822657202355802e-9,
+        "iterations": 21,
+        "converged": true
+      },
+      "mass_error": 1.9984014443252818e-15,
+      "min": {
+        "value": 0.4206568480153839,
+        "projected_residual": 1.2755232043392523e-9,
+        "full_residual": 1.2755232374876228e-9,
+        "translation_overlap": 1.605427185986885e-32,
+        "mass_overlap": 4.185020385794047e-17,
+        "accepted": true
+      },
+      "leakage": 0.0006643241091255081,
+      "overlap": [
+        0.9999999971029248,
+        0.9999999971029268,
+        0.9999999971029236
+      ],
+      "accepted": 11,
+      "full": 11,
+      "predictions": [
+        {
+          "p": 1,
+          "pred": 0.4259367631017817,
+          "errorPercent": 1.2551596654869408
+        },
+        {
+          "p": 2,
+          "pred": 0.4229874428267504,
+          "errorPercent": 0.5540370547542497
+        },
+        {
+          "p": 3,
+          "pred": 0.4208632621942277,
+          "errorPercent": 0.049069492109223414
+        }
+      ]
+    },
+    {
+      "case": 2,
+      "L": 60,
+      "n": 72,
+      "mu": -1.01750592671842,
+      "refinement": {
+        "initial_residual": 0.0002571598754446493,
+        "residual": 9.424395972384603e-9,
+        "iterations": 21,
+        "converged": true
+      },
+      "mass_error": 1.5543122344752192e-15,
+      "min": {
+        "value": 0.42141399938379837,
+        "projected_residual": 2.487142100568338e-9,
+        "full_residual": 2.487142100198069e-9,
+        "translation_overlap": 2.5590105406903915e-32,
+        "mass_overlap": 2.1961599205866378e-15,
+        "accepted": true
+      },
+      "leakage": 0.0006764081505610911,
+      "overlap": [
+        0.9999999970314184,
+        0.9999999970314193,
+        0.9999999970314195
+      ],
+      "accepted": 12,
+      "full": 12,
+      "predictions": [
+        {
+          "p": 1,
+          "pred": 0.42951665673058564,
+          "errorPercent": 1.9227309388475888
+        },
+        {
+          "p": 2,
+          "pred": 0.4247208937497813,
+          "errorPercent": 0.7847139323369264
+        },
+        {
+          "p": 3,
+          "pred": 0.4216679632024395,
+          "errorPercent": 0.060264684849690574
+        }
+      ]
+    }
+  ],
+  "spectral_stability_validated": false
+}
