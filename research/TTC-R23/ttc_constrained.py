@@ -1,7 +1,7 @@
 """R23.A05: constrained relaxation and conditional symmetric spectral reduction."""
 import numpy as np
 from scipy.linalg import null_space, eigh
-from scipy.sparse.linalg import LinearOperator, eigsh
+from scipy.sparse.linalg import LinearOperator, eigsh, lobpcg
 from ttc_perturbations import kinetic, operators
 
 def project(p,x):
@@ -46,6 +46,7 @@ def constrained_ops(box,phi,mu):
     # Add a positive artificial eigenvalue on the excluded direction so eigsh
     # does not mistake the projected null direction for a physical mode.
     def lifted(x,plus):
+        x=np.asarray(x).reshape(-1)
         return action(x,plus)+(x-project(p,x))
     return (LinearOperator((n,n),matvec=lambda x:lifted(x,True),dtype=float),
             LinearOperator((n,n),matvec=lambda x:lifted(x,False),dtype=float))
@@ -55,8 +56,12 @@ def curvature(box,phi,mu,count=6,tol=1e-8,maxiter=3000):
     lp,lm=constrained_ops(box,phi,mu)
     p=phi.ravel(); out={}
     for name,op in [('plus',lp),('minus',lm)]:
-        vals,vecs=eigsh(op,k=count,which='SA',tol=tol,maxiter=maxiter,
-                        v0=project(p,np.random.default_rng(23).normal(size=p.size)))
+        X=np.random.default_rng(23).normal(size=(p.size,count))
+        Y=(p/np.linalg.norm(p))[:,None]
+        vals,vecs=lobpcg(op,X,Y=Y,largest=False,tol=tol,maxiter=maxiter)
+        order=np.argsort(vals); vals,vecs=vals[order],vecs[:,order]
+        if max(np.linalg.norm(op@z-v*z) for v,z in zip(vals,vecs.T))>10*tol:
+            raise RuntimeError('constrained block eigensolver residual exceeds tolerance')
         out[name]=[dict(value=float(v),residual=float(np.linalg.norm(op@z-v*z)),
                         mass_overlap=float(abs(np.vdot(p,z))/np.linalg.norm(p)))
                    for v,z in zip(vals,vecs.T)]
