@@ -1,0 +1,46 @@
+name: TTC R23 localized generalized BdG
+on:
+  push:
+    branches: [research/ttc-v2]
+    paths:
+      - '.github/workflows/ttc-r23-bdg.yml'
+      - 'research/TTC-R23/run_bdg_benchmark.py'
+      - 'research/TTC-R23/ttc_bdg_generalized.py'
+permissions:
+  contents: read
+jobs:
+  bdg:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        case: [0, 1, 2]
+        n: [8, 16, 24, 32]
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: python -m pip install -r research/TTC-R07/requirements.txt
+      - name: Run localized BdG diagnostic
+        shell: bash
+        run: |
+          set -o pipefail
+          mkdir -p bdg-evidence
+          git rev-parse HEAD > bdg-evidence/commit.txt
+          python -m pip freeze > bdg-evidence/dependencies.txt
+          python -u research/TTC-R23/run_bdg_benchmark.py --case ${{ matrix.case }} --n ${{ matrix.n }} | tee bdg-evidence/result.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: r23-bdg-${{ matrix.case }}-n${{ matrix.n }}-${{ github.run_id }}
+          path: bdg-evidence/
+          retention-days: 30
