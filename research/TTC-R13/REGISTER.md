@@ -1,4 +1,4 @@
-# TTC-R — Registre consolidé v0.2.0-research (F01–F152)
+# TTC-R — Registre consolidé v0.2.0-research (F01–F162)
 
 Registre historique fusionné à partir de R07 et des cinq registres R08–R12. Les statuts ci-dessous décrivent des résultats conditionnels ou des réserves : 152 références ne sont ni 98 anomalies indépendantes ni 98 problèmes résolus. Les anciens documents restent intacts. F43 : la colonne source mal alignée de R07 a été corrigée. Les références anciennes F05–F11, F33–F34, F43 et F56 ont été rapprochées des résultats ultérieurs, sans supprimer les questions ouvertes. Les extensions ne sont pas adoptées.
 
@@ -160,6 +160,17 @@ Registre historique fusionné à partir de R07 et des cinq registres R08–R12. 
 | F150 | Limite Lyman-alpha assimilée à exclusion universelle | Comparaison conditionnelle ; transfert et vraisemblance propres ouverts | Validation physique conjointe et données indépendantes | TTC-R20 | GRAV/COSMO |
 | F151 | Comparaison NFW assimilée à simulation LCDM complète | Baseline phénoménologique ; seuil pilote non satisfait | Validation physique conjointe et données indépendantes | TTC-R20 | GRAV/COSMO |
 | F152 | Cassini ou profil projeté assimilés à validation du lentillage galactique | G0 local compatible ; observations de lentillage et likelihood conjointe ouvertes | Validation physique conjointe et données indépendantes | TTC-R20 | GRAV/COSMO |
+
+| F153 | Quartique positif assimilé à répulsion | Raccordement arbre incluant échanges cubiques | Stabilité collective et validation observationnelle ouvertes | TTC-R21 | GRAV/COSMO |
+| F154 | Amplification résonante assimilée à contact valide | Filtres 1% et 10%; dynamique résonante ouverte | Stabilité collective et validation observationnelle ouvertes | TTC-R21 | GRAV/COSMO |
+| F155 | Modes massifs supposés éternels | Largeurs Goldstone et embedding physique conditionnels | Stabilité collective et validation observationnelle ouvertes | TTC-R21 | GRAV/COSMO |
+| F156 | Viriel assimilé à stabilité dynamique | Equilibres et courbure variationnelle seulement | Stabilité collective et validation observationnelle ouvertes | TTC-R21 | GRAV/COSMO |
+| F157 | Baryons ajoutés sans rétroaction | Source Plummer dans GPP; disque réel ouvert | Stabilité collective et validation observationnelle ouvertes | TTC-R21 | GRAV/COSMO |
+| F158 | TF supposé exact partout | Diagnostics centraux; couche de surface ouverte | Stabilité collective et validation observationnelle ouvertes | TTC-R21 | GRAV/COSMO |
+| F159 | Répulsion supposée résoudre les rotations | Pilote TF rejeté, score 39.10 > 4 | Stabilité collective et validation observationnelle ouvertes | TTC-R21 | GRAV/COSMO |
+| F160 | Pression cosmologique négligée | Croissance relative supprimée, transfert primordial ouvert | Stabilité collective et validation observationnelle ouvertes | TTC-R21 | GRAV/COSMO |
+| F161 | Condensat stationnaire assimilé à halo formé | Formation et stabilité collective ouvertes | Stabilité collective et validation observationnelle ouvertes | TTC-R21 | GRAV/COSMO |
+| F162 | Candidat microscopique assimilé à validation empirique | Abondance, lentillage et likelihood conjointe ouverts | Stabilité collective et validation observationnelle ouvertes | TTC-R21 | GRAV/COSMO |
 
 ## Recoupements et réserves bloquantes
 - F05/F96 : invariance conforme de la lumière ; rétroaction métrique ouverte.
