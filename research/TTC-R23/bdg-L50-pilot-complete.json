@@ -1,0 +1,150 @@
+{
+  "source_run": 47575200132,
+  "source_commit": "06bf73d50d705cf991ea48fbf63584ff3ef74d3c",
+  "prediction_commit": "edd187133925fba01da0dba40cd20a8b422bd55b",
+  "comparison": {
+    "omega": 0.2510140496825381,
+    "relative_errors": [
+      0.009426201991187266,
+      0.004226038236074592,
+      0.00047963305560316805
+    ],
+    "relative_change_from_L40": 0.0029952668852777364
+  },
+  "case": {
+    "job_id": 145846815405,
+    "case": 0,
+    "eta": -0.2,
+    "M": 1.7553105945,
+    "n": 80,
+    "L": 50,
+    "mu": -0.52543267824064,
+    "refinement": {
+      "initial_residual": 0.0023981564217639404,
+      "residual": 9.869282624846139e-12,
+      "iterations": 193,
+      "converged": true
+    },
+    "mass_error": 3.9968028886505635e-15,
+    "imaginary_fraction": 1.5649114159672988e-15,
+    "profile": {
+      "mass": 1.755310594500007,
+      "K": 0.43434187280752384,
+      "W": -0.6264774683744049,
+      "I": -0.051842241435509785,
+      "E": -0.2439778370023908,
+      "rms_radius": 2.1876200275941775,
+      "peak_density": 0.07938043828100845
+    },
+    "spectral_stability_validated": false,
+    "bdg": {
+      "stationary_residual": 9.869291297788659e-12,
+      "dimension": 1024000,
+      "spectral_stability_validated": false,
+      "modes": [
+        {
+          "omega_squared": 2.63944437874103e-7,
+          "s_real": 0,
+          "s_imag": 0.0005137552314810069,
+          "generalized_residual": 7.115056677444776e-9,
+          "mass_overlap": 2.5500435096859064e-16,
+          "full_residual": 7.1150475931119874e-9,
+          "accepted": true,
+          "translation_overlap": 0.9999999924012093,
+          "sign_resolved": true
+        },
+        {
+          "omega_squared": 2.6394443789880627e-7,
+          "s_real": 0,
+          "s_imag": 0.0005137552315050488,
+          "generalized_residual": 5.914951535548865e-9,
+          "mass_overlap": 1.7121720707891086e-15,
+          "full_residual": 5.914944026456927e-9,
+          "accepted": true,
+          "translation_overlap": 0.9999999924012064,
+          "sign_resolved": true
+        },
+        {
+          "omega_squared": 2.639444379460958e-7,
+          "s_real": 0,
+          "s_imag": 0.0005137552315510722,
+          "generalized_residual": 6.8960861644806126e-9,
+          "mass_overlap": 1.3149203947904198e-15,
+          "full_residual": 6.896077347461882e-9,
+          "accepted": true,
+          "translation_overlap": 0.9999999924012077,
+          "sign_resolved": true
+        },
+        {
+          "omega_squared": 0.06300805313802771,
+          "s_real": 0,
+          "s_imag": 0.2510140496825381,
+          "generalized_residual": 3.1475926215137686e-9,
+          "mass_overlap": 3.066991105526995e-15,
+          "full_residual": 1.4494530285246209e-9,
+          "accepted": true,
+          "translation_overlap": 1.3552420616752928e-21,
+          "sign_resolved": true
+        },
+        {
+          "omega_squared": 0.1969353722395335,
+          "s_real": 0,
+          "s_imag": 0.44377401032454966,
+          "generalized_residual": 5.074740550170116e-9,
+          "mass_overlap": 3.8163916471489756e-17,
+          "full_residual": 3.641430728549679e-9,
+          "accepted": true,
+          "translation_overlap": 2.8212462713635084e-20,
+          "sign_resolved": true
+        },
+        {
+          "omega_squared": 0.19693537223953364,
+          "s_real": 0,
+          "s_imag": 0.44377401032454983,
+          "generalized_residual": 1.2987633822367001e-8,
+          "mass_overlap": 4.2674197509029455e-16,
+          "full_residual": 9.319406027114422e-9,
+          "accepted": true,
+          "translation_overlap": 1.7957280008499254e-19,
+          "sign_resolved": true
+        }
+      ],
+      "positivity_screen": {
+        "values": [
+          0.2978415034495937,
+          0.29784150344959376,
+          0.297841503449594
+        ],
+        "residuals": [
+          1.5994104458320297e-9,
+          1.2804396125039507e-9,
+          2.0099434675936023e-9
+        ],
+        "passed": true,
+        "certified": false
+      },
+      "translation_rank": 3,
+      "status": "computed_partial",
+      "inverse_diagnostics": {
+        "calls": 415,
+        "max_relative_residual": 9.581279266031331e-12
+      }
+    },
+    "seconds": 1015.9367742950001,
+    "stationary_tol": 1e-11,
+    "resources": {
+      "wall_seconds": 1061.999226213,
+      "user_cpu_seconds": 1046.755169,
+      "system_cpu_seconds": 14.899801,
+      "peak_rss_kib": 1149748,
+      "peak_rss_mib": 1122.80078125,
+      "rss_scope": "process lifetime high-water mark, includes imports and background",
+      "platform": "Linux-7.0.0-1018-aws-x86_64-with-glibc2.39",
+      "python": "3.13.18",
+      "numpy": "2.3.5",
+      "scipy": "1.17.0"
+    }
+  },
+  "source": "job log JSON; artifacts not independently inspected",
+  "spectral_stability_validated": false
+}
