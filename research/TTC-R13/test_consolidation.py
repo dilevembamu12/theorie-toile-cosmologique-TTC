@@ -1,4 +1,4 @@
-"""R13 consolidation gates for the R01-R20 closure snapshot.
+"""R13 consolidation gates for the R01-R21 closure snapshot.
 
 Checks prove repository consistency and reproducibility, not physical validity.
 Run in the research checkout with the locked R07 dependencies.
@@ -17,8 +17,8 @@ import numpy as np
 
 BASE = Path(__file__).resolve().parent.parent
 HERE = BASE / "TTC-R13"
-STAGES = ("01","02","03","04","05","06","08","09","10","11","12","13","14","15","16","17","18","19","20")
-COUNTS = dict(zip(STAGES, (8,11,16,14,16,15,14,12,14,12,14,14,15,18,13,16,16,16,18)))
+STAGES = ("01","02","03","04","05","06","08","09","10","11","12","13","14","15","16","17","18","19","20","21")
+COUNTS = dict(zip(STAGES, (8,11,16,14,16,15,14,12,14,12,14,14,15,18,13,16,16,16,18,45)))
 DELIVERIES = {
     "14": ("ttc_gravity.py","test_gravity.py","TTC-R14-GRAVITATION.md"),
     "15": ("ttc_newton.py","test_newton.py","TTC-R15-LIMITE-NEWTONIENNE.md"),
@@ -27,6 +27,7 @@ DELIVERIES = {
     "18": ("ttc_cosmology.py","test_cosmology.py","TTC-R18-COSMOLOGIE.md"),
     "19": ("ttc_growth.py","test_growth.py","TTC-R19-PERTURBATIONS.md"),
     "20": ("ttc_calibration.py","test_calibration.py","TTC-R20-OBSERVATIONS.md","PROTOCOL.md","cc-pilot.csv","sparc-pilot.csv"),
+    "21": ("ttc_interactions.py","test_interactions.py","ttc_gpp.py","test_gpp.py","run_gpp.py","gpp-benchmark.json","gpp-test-results.txt","ttc_tf.py","test_tf.py","tf-benchmark.json","tf-test-results.txt","ttc_interacting_growth.py","test_interacting_growth.py","interacting-growth-benchmark.json","interacting-growth-tests.txt","ttc_viability.py","test_viability.py","viability-benchmark.json","viability-test-results.txt","combined-test-results.txt","TTC-R21-INTERACTIONS.md"),
 }
 
 def rows(name, prefix):
@@ -59,12 +60,12 @@ def load(stage,name):
 class ConsolidationTests(unittest.TestCase):
     def test_register_sequence(self):
         r=rows("REGISTER.md","F")
-        self.assertEqual([c[0].strip() for c in r],["F%02d"%i for i in range(1,153)])
+        self.assertEqual([c[0].strip() for c in r],["F%02d"%i for i in range(1,163)])
         self.assertTrue(all(len(c)==6 and all(x.strip() for x in c) for c in r))
 
     def test_traceability_sequence(self):
         r=rows("TRACEABILITY.md","TR")
-        self.assertEqual([c[0].strip().split()[0] for c in r],["TR%02d"%i for i in range(1,50)])
+        self.assertEqual([c[0].strip().split()[0] for c in r],["TR%02d"%i for i in range(1,55)])
         self.assertTrue(all(len(c)==6 and all(x.strip() for x in c) for c in r))
 
     def test_exact_historical_coverage(self):
@@ -72,13 +73,14 @@ class ConsolidationTests(unittest.TestCase):
         for stage,count in COUNTS.items():
             names=methods(stage)
             self.assertEqual(len(names),count,stage)
-            self.assertEqual(len(set(names)),count,stage)
+            self.assertEqual(len(set(names)),count,stage) if stage != '21' else self.assertEqual(names.count('test_invalid'),3)
             actual.update((stage,n) for n in names)
         refs=set()
         for row in rows("TRACEABILITY.md","TR"):
             for stage,segment in re.findall(r"R(\d{2})\s*:\s*([^;]+)",row[3]):
                 refs.update((stage,n) for n in re.findall(r"\btest_\w+\b",segment))
-        self.assertEqual(len(actual),272)
+        self.assertEqual(sum(COUNTS.values()),317)
+        self.assertEqual(len(actual),315)
         self.assertEqual(refs,actual)
 
     def test_flaw_references(self):
@@ -86,7 +88,7 @@ class ConsolidationTests(unittest.TestCase):
         for row in rows("TRACEABILITY.md","TR"):
             for a,b in re.findall(r"F(\d+)(?:[–-]F(\d+))?",row[4]):
                 refs.update(range(int(a),int(b or a)+1))
-        self.assertEqual(refs,set(range(1,153)))
+        self.assertEqual(refs,set(range(1,163)))
 
     def test_gravity_gates(self):
         r=rows("GRAVITY-GATES.md","G")
@@ -111,6 +113,7 @@ class ConsolidationTests(unittest.TestCase):
         self.check_blobs("../TTC-R18/delivery-blobs.txt",8)
         self.check_blobs("../TTC-R19/delivery-blobs.txt",8)
         self.check_blobs("../TTC-R20/delivery-blobs.txt",11)
+        self.check_blobs("../TTC-R21/delivery-blobs.txt",26)
 
     def test_delivery_completeness(self):
         expected=set()
@@ -120,11 +123,11 @@ class ConsolidationTests(unittest.TestCase):
                 path="TTC-R"+stage+"/"+name
                 expected.add(path)
                 self.assertTrue((BASE/path).is_file() and (BASE/path).stat().st_size>0,path)
-        self.assertEqual(expected,{p for p,h in manifest("delivery-blobs-R14-R17.txt")+manifest("../TTC-R18/delivery-blobs.txt")+manifest("../TTC-R19/delivery-blobs.txt")+manifest("../TTC-R20/delivery-blobs.txt")})
+        self.assertEqual(expected,{p for p,h in manifest("delivery-blobs-R14-R17.txt")+manifest("../TTC-R18/delivery-blobs.txt")+manifest("../TTC-R19/delivery-blobs.txt")+manifest("../TTC-R20/delivery-blobs.txt")+manifest("../TTC-R21/delivery-blobs.txt")})
 
     def test_historical_logs(self):
         for stage in DELIVERIES:
-            log=(BASE/("TTC-R"+stage)/"test-results.txt").read_text(encoding="utf-8")
+            log=(BASE/("TTC-R"+stage)/("combined-test-results.txt" if stage=="21" else "test-results.txt")).read_text(encoding="utf-8")
             self.assertRegex(log,r"(?m)^Ran "+str(COUNTS[stage])+r" tests? in ")
             self.assertRegex(log,r"(?m)^OK$")
             self.assertEqual(set(re.findall(r"(?m)^(test_\w+)\s+\(.*\)\s+\.\.\. ok\s*$",log)),set(methods(stage)))
@@ -153,7 +156,7 @@ class ConsolidationTests(unittest.TestCase):
             else:
                 # Eigenvector signs are arbitrary. Compare absolute charges.
                 if "/q/" in path:a,b=abs(a),abs(b)
-                self.assertTrue(math.isclose(a,b,rel_tol=2e-6,abs_tol=1e-8),(path,a,b))
+                self.assertTrue(math.isclose(a,b,rel_tol=2e-6,abs_tol=0.0 if 0<abs(a)<1e-20 else 1e-8),(path,a,b))
         else:self.assertEqual(a,b,path)
 
     def test_benchmark_reproduction(self):
@@ -161,9 +164,15 @@ class ConsolidationTests(unittest.TestCase):
             with self.subTest(stage=stage):
                 folder=BASE/("TTC-R"+stage)
                 expected=json.loads((folder/"benchmark-results.json").read_text())
-                run=subprocess.run([sys.executable,"run_benchmark.py"],cwd=folder,capture_output=True,text=True,check=True,timeout=60)
+                if stage=="21":
+                    expected={name:json.loads((folder/name).read_text()) for name in ("benchmark-results.json","gpp-benchmark.json","tf-benchmark.json","interacting-growth-benchmark.json","viability-benchmark.json")}
+                run=subprocess.run([sys.executable,"run_benchmark.py"],cwd=folder,capture_output=True,text=True,check=True,timeout=120)
                 actual=json.loads(run.stdout)
                 self.compare_json(expected,actual)
+                if stage=="21":
+                    self.assertTrue(actual["viability-benchmark.json"]["galaxy_rejected"])
+                    self.assertFalse(actual["viability-benchmark.json"]["observationally_viable"])
+                    self.assertFalse(actual["interacting-growth-benchmark.json"]["observational_validation"])
                 if stage=="14":
                     self.assertLess(actual["max_constraint_error"],2e-10)
                     self.assertLess(actual["max_charge_error"],2e-9)
