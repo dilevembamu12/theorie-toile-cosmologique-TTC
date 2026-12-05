@@ -1,0 +1,50 @@
+{
+  "grid_size": 6561,
+  "repulsive_candidates": 374,
+  "resonance_filter": 0.1,
+  "reference_beta": 1.6891967969323631,
+  "reference_lam": 0.5129282312502015,
+  "embedding": {
+    "parameters": {
+      "alpha": 7.616116852495004e-85,
+      "beta": 8.372326220389624e-42,
+      "lam": 9.965666482837976e-64,
+      "v": 2.5510334130573526e+21
+    },
+    "m_eV": 1.9999999999999994e-21,
+    "g_eV_minus2": 1.1346223573944747e-43,
+    "Q": 174.61442221001442,
+    "heavy_mass_ratio": 1.8897827798630822,
+    "detuning": 0.10718026123324027,
+    "lambda_eff": 3.6307915436623177e-84,
+    "width_eV": 5.198298482034098e-108,
+    "lifetime_years": 4.012366423855194e+84,
+    "radial_fraction": 0.4251120062035075
+  },
+  "galaxies": {
+    "DDO154": {
+      "amplitude_over_v": 0.0004565563237194479,
+      "compactness": 7.695365924468397e-08,
+      "contact_cs2_over_c2": 7.695365924468397e-08,
+      "quantum_to_contact": 4.891547748361965e-07
+    },
+    "NGC3198": {
+      "amplitude_over_v": 0.0006751756948459772,
+      "compactness": 1.6829613834879338e-07,
+      "contact_cs2_over_c2": 1.6829613834879338e-07,
+      "quantum_to_contact": 2.2366674737741927e-07
+    },
+    "NGC6503": {
+      "amplitude_over_v": 0.0005834314665187901,
+      "compactness": 1.2566671072753716e-07,
+      "contact_cs2_over_c2": 1.2566671072753716e-07,
+      "quantum_to_contact": 2.99540344795595e-07
+    }
+  },
+  "R_kpc": 11.653413177686295,
+  "heldout_score": 39.10005674448563,
+  "galaxy_rejected": true,
+  "collective_stability_validated": false,
+  "abundance_validated": false,
+  "observationally_viable": false
+}
