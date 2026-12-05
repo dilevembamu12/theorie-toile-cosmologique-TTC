@@ -1,0 +1,50 @@
+name: TTC R23 instrumented domain extension
+on:
+  workflow_dispatch:
+  push:
+    branches: [research/ttc-v2]
+    paths:
+      - '.github/workflows/ttc-r23-bdg-domain-extension.yml'
+permissions:
+  contents: read
+jobs:
+  extension:
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        include:
+          - {case: 1, n: 80, L: 50}
+          - {case: 2, n: 80, L: 50}
+          - {case: 0, n: 96, L: 60}
+    if: github.ref == 'refs/heads/research/ttc-v2'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: python -m pip install -r research/TTC-R07/requirements.txt
+      - name: Instrumented domain extension
+        shell: bash
+        run: |
+          set -o pipefail
+          mkdir -p pilot-evidence
+          git rev-parse HEAD > pilot-evidence/commit.txt
+          python -m pip freeze > pilot-evidence/dependencies.txt
+          free -b > pilot-evidence/memory-before.txt
+          lscpu > pilot-evidence/cpu.txt
+          /usr/bin/time -v -o pilot-evidence/process-time.txt python -u research/TTC-R23/run_bdg_resource_benchmark.py --case ${{ matrix.case }} --n ${{ matrix.n }} --L ${{ matrix.L }} --stationary-tol 1e-11 | tee pilot-evidence/result.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: r23-bdg-extension-${{ matrix.case }}-L${{ matrix.L }}-${{ github.run_id }}
+          path: pilot-evidence/
+          retention-days: 30
