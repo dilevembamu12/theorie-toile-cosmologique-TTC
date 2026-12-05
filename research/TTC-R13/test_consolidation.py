@@ -1,4 +1,4 @@
-"""R13 consolidation gates for the R01-R21 closure snapshot.
+"""R13 consolidation gates for the R01-R22 consolidation snapshot.
 
 Checks prove repository consistency and reproducibility, not physical validity.
 Run in the research checkout with the locked R07 dependencies.
@@ -17,8 +17,8 @@ import numpy as np
 
 BASE = Path(__file__).resolve().parent.parent
 HERE = BASE / "TTC-R13"
-STAGES = ("01","02","03","04","05","06","08","09","10","11","12","13","14","15","16","17","18","19","20","21")
-COUNTS = dict(zip(STAGES, (8,11,16,14,16,15,14,12,14,12,14,14,15,18,13,16,16,16,18,45)))
+STAGES = ("01","02","03","04","05","06","08","09","10","11","12","13","14","15","16","17","18","19","20","21","22")
+COUNTS = dict(zip(STAGES, (8,11,16,14,16,15,14,12,14,12,14,14,15,18,13,16,16,16,18,45,81)))
 DELIVERIES = {
     "14": ("ttc_gravity.py","test_gravity.py","TTC-R14-GRAVITATION.md"),
     "15": ("ttc_newton.py","test_newton.py","TTC-R15-LIMITE-NEWTONIENNE.md"),
@@ -60,12 +60,12 @@ def load(stage,name):
 class ConsolidationTests(unittest.TestCase):
     def test_register_sequence(self):
         r=rows("REGISTER.md","F")
-        self.assertEqual([c[0].strip() for c in r],["F%02d"%i for i in range(1,163)])
+        self.assertEqual([c[0].strip() for c in r],["F%02d"%i for i in range(1,175)])
         self.assertTrue(all(len(c)==6 and all(x.strip() for x in c) for c in r))
 
     def test_traceability_sequence(self):
         r=rows("TRACEABILITY.md","TR")
-        self.assertEqual([c[0].strip().split()[0] for c in r],["TR%02d"%i for i in range(1,55)])
+        self.assertEqual([c[0].strip().split()[0] for c in r],["TR%02d"%i for i in range(1,63)])
         self.assertTrue(all(len(c)==6 and all(x.strip() for x in c) for c in r))
 
     def test_exact_historical_coverage(self):
@@ -92,7 +92,7 @@ class ConsolidationTests(unittest.TestCase):
                     matches={key for key in actual if key[0]==stage and key[3]==name and (not module or key[1]==module)}
                     self.assertEqual(len(matches),1,(stage,module,name,matches))
                     refs.update(matches)
-        self.assertEqual(len(actual),317)
+        self.assertEqual(len(actual),398)
         self.assertEqual(refs,actual)
 
     def test_flaw_references(self):
@@ -100,7 +100,7 @@ class ConsolidationTests(unittest.TestCase):
         for row in rows("TRACEABILITY.md","TR"):
             for a,b in re.findall(r"F(\d+)(?:[–-]F(\d+))?",row[4]):
                 refs.update(range(int(a),int(b or a)+1))
-        self.assertEqual(refs,set(range(1,163)))
+        self.assertEqual(refs,set(range(1,175)))
 
     def test_gravity_gates(self):
         r=rows("GRAVITY-GATES.md","G")
@@ -126,6 +126,7 @@ class ConsolidationTests(unittest.TestCase):
         self.check_blobs("../TTC-R19/delivery-blobs.txt",8)
         self.check_blobs("../TTC-R20/delivery-blobs.txt",11)
         self.check_blobs("../TTC-R21/delivery-blobs.txt",26)
+        self.check_blobs("../TTC-R22/delivery-blobs-provisional.txt",40)
 
     def test_delivery_completeness(self):
         expected=set()
@@ -136,6 +137,19 @@ class ConsolidationTests(unittest.TestCase):
                 expected.add(path)
                 self.assertTrue((BASE/path).is_file() and (BASE/path).stat().st_size>0,path)
         self.assertEqual(expected,{p for p,h in manifest("delivery-blobs-R14-R17.txt")+manifest("../TTC-R18/delivery-blobs.txt")+manifest("../TTC-R19/delivery-blobs.txt")+manifest("../TTC-R20/delivery-blobs.txt")+manifest("../TTC-R21/delivery-blobs.txt")})
+
+        # R22 provisional delivery is checked independently; a missing original
+        # benchmark must keep the consolidation gate red.
+        folder=BASE/"TTC-R22"
+        expected22={"ttc_dynamics.py","test_dynamics.py","run_benchmark.py","benchmark-results.json","test-results.txt","TTC-R22-DYNAMICS.md"}
+        for module in ("stability","collapse","refinement","multimode","baryons","observables","compatibility"):
+            prefix="baryon" if module=="baryons" else module
+            expected22.update({f"ttc_{module}.py",f"test_{module}.py",f"{prefix}-benchmark.json",f"{prefix}-test-results.txt",f"TTC-R22-{module.upper()}.md"})
+        provisional={p for p,h in manifest("../TTC-R22/delivery-blobs-provisional.txt")}
+        self.assertEqual(provisional,{"TTC-R22/"+n for n in expected22-{"stability-benchmark.json"}})
+        missing=sorted(n for n in expected22 if not (folder/n).is_file() or (folder/n).stat().st_size==0)
+        self.assertFalse(missing, "R22 original delivery missing: "+", ".join(missing))
+        self.assertEqual(self.check_blobs("../TTC-R22/delivery-blobs.txt",41),{"TTC-R22/"+n for n in expected22})
 
     def test_historical_logs(self):
         for stage in DELIVERIES:
