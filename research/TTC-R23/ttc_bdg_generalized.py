@@ -10,7 +10,7 @@ from ttc_spectrum import generator
 from ttc_translation import translation_basis
 
 def solve(box,phi,mu,count=6,tol=1e-8,maxiter=400,
-          stationary_tol=1e-8,positive_tol=1e-7,oversample=6):
+          stationary_tol=1e-8,positive_tol=1e-7,oversample=6,mode_sink=None):
     phi=np.asarray(phi)
     if not np.isrealobj(phi) or phi.shape!=(box.n,)*3 or not np.isfinite(phi).all():
         raise ValueError("invalid real background")
@@ -90,6 +90,8 @@ def solve(box,phi,mu,count=6,tol=1e-8,maxiter=400,
                 row['sign_resolved']=bool(abs(w2)>10*err/max(np.linalg.norm(wa),1e-300))
                 row["accepted"]=bool(err<=10*tol and full<=10*tol
                                      and abs(p@a)<=1e-8)
+                if mode_sink is not None and row["accepted"]:
+                    mode_sink(len(report["modes"]), row.copy(), z/np.linalg.norm(z))
             report["modes"].append(row)
         report["status"]="computed_partial"
     except (RuntimeError,ValueError,np.linalg.LinAlgError) as e:
