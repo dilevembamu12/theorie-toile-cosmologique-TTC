@@ -1,0 +1,47 @@
+name: TTC R23 refined constrained benchmark
+on:
+  push:
+    branches: [research/ttc-v2]
+    paths:
+      - '.github/workflows/ttc-r23-refined-spectrum.yml'
+      - 'research/TTC-R23/run_refined_spectrum.py'
+      - 'research/TTC-R23/ttc_constrained.py'
+permissions:
+  contents: read
+jobs:
+  refined:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        case: [0, 1, 2]
+        n: [8, 16, 24, 32]
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: python -m pip install -r research/TTC-R07/requirements.txt
+      - name: Run refined diagnostic
+        shell: bash
+        run: |
+          set -o pipefail
+          mkdir -p refined-evidence
+          git rev-parse HEAD > refined-evidence/commit.txt
+          python -m pip freeze > refined-evidence/dependencies.txt
+          python -u research/TTC-R23/run_refined_spectrum.py --case ${{ matrix.case }} --n ${{ matrix.n }} | tee refined-evidence/result.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: r23-refined-${{ matrix.case }}-n${{ matrix.n }}-${{ github.run_id }}
+          path: refined-evidence/
+          if-no-files-found: warn
+          retention-days: 30
