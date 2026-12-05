@@ -1,0 +1,14 @@
+test_detuning (test_viability.ViabilityTests.test_detuning) ... ok
+test_dilute_central (test_viability.ViabilityTests.test_dilute_central) ... ok
+test_invalid (test_viability.ViabilityTests.test_invalid) ... ok
+test_invariant (test_viability.ViabilityTests.test_invariant) ... ok
+test_lifetime (test_viability.ViabilityTests.test_lifetime) ... ok
+test_no_empirical_claim (test_viability.ViabilityTests.test_no_empirical_claim) ... ok
+test_physical_coupling (test_viability.ViabilityTests.test_physical_coupling) ... ok
+test_physical_mass (test_viability.ViabilityTests.test_physical_mass) ... ok
+test_width_identity (test_viability.ViabilityTests.test_width_identity) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.442s
+
+OK
