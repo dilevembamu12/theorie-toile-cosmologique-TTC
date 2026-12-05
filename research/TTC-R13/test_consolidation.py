@@ -71,16 +71,28 @@ class ConsolidationTests(unittest.TestCase):
     def test_exact_historical_coverage(self):
         actual=set()
         for stage,count in COUNTS.items():
-            names=methods(stage)
-            self.assertEqual(len(names),count,stage)
-            self.assertEqual(len(set(names)),count,stage) if stage != '21' else self.assertEqual(names.count('test_invalid'),3)
-            actual.update((stage,n) for n in names)
+            qualified=[]
+            by_name={}
+            for p in sorted((BASE/("TTC-R"+stage)).glob("test_*.py")):
+                tree=ast.parse(p.read_text(encoding="utf-8"))
+                for cls in tree.body:
+                    if isinstance(cls,ast.ClassDef):
+                        for n in cls.body:
+                            if isinstance(n,ast.FunctionDef) and n.name.startswith("test_"):
+                                key=(stage,p.stem,cls.name,n.name)
+                                qualified.append(key)
+                                by_name.setdefault(n.name,[]).append(key)
+            self.assertEqual(len(qualified),count,stage)
+            self.assertEqual(len(set(qualified)),count,stage)
+            actual.update(qualified)
         refs=set()
         for row in rows("TRACEABILITY.md","TR"):
             for stage,segment in re.findall(r"R(\d{2})\s*:\s*([^;]+)",row[3]):
-                refs.update((stage,n) for n in re.findall(r"\btest_\w+\b",segment))
-        self.assertEqual(sum(COUNTS.values()),317)
-        self.assertEqual(len(actual),315)
+                for module,name in re.findall(r"(?:(test_\w+)\.)?\b(test_\w+)\b",segment):
+                    matches={key for key in actual if key[0]==stage and key[3]==name and (not module or key[1]==module)}
+                    self.assertEqual(len(matches),1,(stage,module,name,matches))
+                    refs.update(matches)
+        self.assertEqual(len(actual),317)
         self.assertEqual(refs,actual)
 
     def test_flaw_references(self):
