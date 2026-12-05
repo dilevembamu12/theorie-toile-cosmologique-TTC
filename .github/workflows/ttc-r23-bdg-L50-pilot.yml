@@ -1,6 +1,10 @@
 name: TTC R23 instrumented L50 pilot
 on:
   workflow_dispatch:
+  push:
+    branches: [research/ttc-v2]
+    paths:
+      - '.github/workflows/ttc-r23-bdg-L50-pilot.yml'
 permissions:
   contents: read
 jobs:
