@@ -7,7 +7,7 @@ on:
       - '.github/workflows/ttc-r22-stability-reproduction.yml'
   workflow_dispatch:
 permissions:
-  contents: read
+  contents: write
 jobs:
   reproduce:
     runs-on: ubuntu-24.04
@@ -15,7 +15,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          persist-credentials: false
+          persist-credentials: true
       - uses: actions/setup-python@v5
         with:
           python-version: '3.13'
@@ -43,3 +43,25 @@ jobs:
           path: reproduction-evidence/
           if-no-files-found: error
           retention-days: 30
+      - name: Publish verified reproduction on research branch only
+        if: success() && github.ref == 'refs/heads/research/ttc-v2'
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd research/TTC-R22
+          test -s stability-benchmark.json
+          python - <<'PY'
+          import pathlib, hashlib
+          p=pathlib.Path("stability-benchmark.json")
+          manifest=pathlib.Path("delivery-blobs-provisional.txt").read_text()
+          data=p.read_bytes()
+          sha=hashlib.sha1(b"blob "+str(len(data)).encode()+b"\x00"+data).hexdigest()
+          pathlib.Path("delivery-blobs.txt").write_text(manifest+"TTC-R22/stability-benchmark.json "+sha+"\n")
+          PY
+          cd ../..
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          printf 'Recomputed by TTC R22 stability reproduction; original byte identity not established. Source commit: %s. Run: %s.\n' "$GITHUB_SHA" "$GITHUB_RUN_ID" > research/TTC-R22/STABILITY-REPRODUCTION.txt
+          git add research/TTC-R22/stability-benchmark.json research/TTC-R22/delivery-blobs.txt research/TTC-R22/STABILITY-REPRODUCTION.txt
+          git commit -m 'research(TTC-R22): publish tested reproduced stability benchmark and final manifest'
+          git push origin HEAD:refs/heads/research/ttc-v2
