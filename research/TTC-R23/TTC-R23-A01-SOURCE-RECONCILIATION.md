@@ -1,0 +1,14 @@
+# TTC-R23.A.01 — Source reconciliation and linearization
+Status: analytical draft; not a spectral validation or R23 closure.
+Base: dbe3db277d16c8aab4bf1919a7ee58cf8272346a.
+Sources: ../TTC-R07/TTC-R-CANONICAL-SPEC.md, ../TTC-R13/TTC-R-DYNAMIC-SPEC.md, ../TTC-R18/TTC-R18-COSMOLOGIE.md, ../TTC-R19/TTC-R19-PERTURBATIONS.md, ../TTC-R22/ttc_dynamics.py, ../TTC-R22/ttc_stability.py.
+## Canonical sector
+u=(X,Y,T), D=X²+Y²-v², tau=T-w, F=alpha D+2 lambda tau.
+U=alpha D²/4+beta tau²/2+lambda tau D.
+H_U=[[F+2alpha X²,2alpha XY,2lambda X],[2alpha XY,F+2alpha Y²,2lambda Y],[2lambda X,2lambda Y,beta]].
+On prescribed metric, exact background: Box_g xi-H_U(ubar)xi=0. Kinetic matrix I3. No scalar gauge constraint in this sector. At constant vacuum (v,0,w), one zero eigenvalue and two positive eigenvalues for beta>0, alpha beta>2lambda², v>0. This does not establish stability of arbitrary backgrounds. Dynamical metric perturbations belong to the postulated G0 extension (R19), not the canonical fixed-metric model.
+## Periodic GPP sector of R22 (distinct approximation)
+Use exact R22 code normalization: i psi_t=(-Delta/2+P[|psi|²]+eta |psi|²)psi, P=Delta^{-1} on mean-zero source, P[constant]=0; mass integral |psi|²/(4pi). Let psi=e^{-i mu t}(phi+epsilon(a+i b)), phi real, exact stationary solution. Define Lminus=-Delta/2+P[phi²]+eta phi²-mu, Lplus a=Lminus a+2eta phi² a+2phi P[phi a]. Then a_t=Lminus b, b_t=-Lplus a. Poisson perturbation is 2P[phi a]. For approximate stationary phi the b equation has an additional zeroth-order residual -Lminus phi (before dividing by epsilon); do not interpret this as an eigenmode. Fixed mass tangent condition integral phi a=0; phase zero mode Lminus phi=0 for exact stationary state. Both operators self-adjoint on periodic domain with appropriate regularity. Gravity term is nonlocal and cannot be replaced by a local mass shift. Generator J=[[0,Lminus],[-Lplus,0]]. Spectral analysis requires handling neutral modes, convergence, residuals and nonnormality. Purely imaginary eigenvalues alone do not guarantee bounded evolution if Jordan blocks occur.
+Uniform real background phi=c>0: mu=eta c², for nonzero k, Lminus=k²/2, Lplus=k²/2+2eta c²-2c²/k² (gravity enabled). Thus omega²=k⁴/4+eta c² k²-c². Zero Fourier mode must be handled separately; mean-subtracted Poisson excludes its gravitational response. Gravity disabled: omit -c². This uniform diagnostic does not establish localized halo stability.
+## Open gates
+Symbolic verification, finite-difference linearization, exact/approximate stationary residual controls, mass/phase constraints, discrete spectral tests and spatial/box convergence remain open. R22 finite-time experiment cannot certify spectral stability. No empirical claim, no change to canonical postulates, no change to master. R23 scope is a new research proposal, not a recovered original specification.
