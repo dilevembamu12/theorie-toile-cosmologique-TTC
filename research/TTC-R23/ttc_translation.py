@@ -27,14 +27,22 @@ def analyze(box,phi,mu,count=6,tol=1e-8,maxiter=3000,exclude=False):
         return y-Y@(Y.T@y)+Y@(Y.T@x)
     op=LinearOperator(A.shape,matvec=action,dtype=float)
     X=np.random.default_rng(23).normal(size=(p.size,count))
-    vals,V=lobpcg(op,X,Y=Y,largest=False,tol=tol,maxiter=maxiter)
+    def precondition(x):
+        x=np.asarray(x).reshape(-1)
+        q=x-Y@(Y.T@x)
+        z=np.fft.ifftn(np.fft.fftn(q.reshape(phi.shape))/(1+.5*box.k2)).real.ravel()
+        return z-Y@(Y.T@z)+Y@(Y.T@x)
+    M=LinearOperator(A.shape,matvec=precondition,dtype=float)
+    vals,V=lobpcg(op,X,Y=Y,M=M,largest=False,tol=tol,maxiter=maxiter)
+    order=np.argsort(vals); vals,V=vals[order],V[:,order]
     rows=[]
     for v,z in zip(vals,V.T):
         err=float(np.linalg.norm(op@z-v*z))
         rows.append(dict(value=float(v),projected_residual=err,
                          full_residual=float(np.linalg.norm(A@z-v*z)),
                          translation_overlap=float(np.linalg.norm(T.T@z)**2),
-                         accepted=bool(err<=10*tol)))
+                         mass_overlap=float(abs(p@z)),
+                         accepted=bool(err<=10*tol and abs(p@z)<=1e-8 and (not exclude or np.linalg.norm(T.T@z)<=1e-8))))
     return dict(rank=T.shape[1],translation_residuals=[float(np.linalg.norm(A@t)) for t in T.T],
                 leakage=float(np.linalg.norm(A.matmat(T)-T@(T.T@A.matmat(T)))) if T.shape[1] else 0.,
                 excluded=exclude,modes=rows,all_modes_accepted=all(r['accepted'] for r in rows),
