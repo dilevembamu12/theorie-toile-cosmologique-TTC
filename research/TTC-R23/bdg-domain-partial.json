@@ -125,6 +125,128 @@
         }
       },
       "seconds": 203.662620618
+    },
+    {
+      "job_id": 145810445052,
+      "stationary_tol": 1e-11,
+      "case": 1,
+      "eta": 0,
+      "M": 2.0622374647,
+      "n": 48,
+      "L": 30,
+      "mu": -0.4971800588773538,
+      "refinement": {
+        "initial_residual": 0.0015652804568783228,
+        "residual": 9.00518883167559e-12,
+        "iterations": 133,
+        "converged": true
+      },
+      "mass_error": 3.552713678800501e-15,
+      "imaginary_fraction": 8.121435198765685e-15,
+      "profile": {
+        "mass": 2.0622374647000075,
+        "K": 0.47248174517658964,
+        "W": -0.7488925446476112,
+        "I": 0,
+        "E": -0.2764107994710216,
+        "rms_radius": 2.2561806479964,
+        "peak_density": 0.07881419913036887
+      },
+      "spectral_stability_validated": false,
+      "bdg": {
+        "stationary_residual": 9.005175609675131e-12,
+        "dimension": 221184,
+        "spectral_stability_validated": false,
+        "modes": [
+          {
+            "omega_squared": 3.261570314211948e-9,
+            "s_real": 0,
+            "s_imag": 0.00005711015946582489,
+            "generalized_residual": 3.5958605199365907e-9,
+            "mass_overlap": 4.2413988987632933e-16,
+            "full_residual": 3.5958604497999627e-9,
+            "accepted": true,
+            "translation_overlap": 0.9999999999465603,
+            "sign_resolved": false
+          },
+          {
+            "omega_squared": 3.2615703798091636e-9,
+            "s_real": 0,
+            "s_imag": 0.000057110160040129146,
+            "generalized_residual": 7.073442931482067e-9,
+            "mass_overlap": 8.716985466783456e-16,
+            "full_residual": 7.073442814188342e-9,
+            "accepted": true,
+            "translation_overlap": 0.9999999999465592,
+            "sign_resolved": false
+          },
+          {
+            "omega_squared": 3.2615704100239584e-9,
+            "s_real": 0,
+            "s_imag": 0.00005711016030465996,
+            "generalized_residual": 1.3425681456331503e-8,
+            "mass_overlap": 0,
+            "full_residual": 1.3425681199027212e-8,
+            "accepted": true,
+            "translation_overlap": 0.9999999999465587,
+            "sign_resolved": false
+          },
+          {
+            "omega_squared": 0.08191437277651828,
+            "s_real": 0,
+            "s_imag": 0.2862068705962844,
+            "generalized_residual": 3.3149131883080674e-9,
+            "mass_overlap": 9.367506770274758e-17,
+            "full_residual": 1.7695495694441165e-9,
+            "accepted": true,
+            "translation_overlap": 3.970209725737863e-21,
+            "sign_resolved": true
+          },
+          {
+            "omega_squared": 0.19708524045925152,
+            "s_real": 0,
+            "s_imag": 0.44394283467497425,
+            "generalized_residual": 5.832735666125169e-9,
+            "mass_overlap": 1.3877787807814457e-17,
+            "full_residual": 4.201920025680248e-9,
+            "accepted": true,
+            "translation_overlap": 2.1980741033392234e-20,
+            "sign_resolved": true
+          },
+          {
+            "omega_squared": 0.19708524045925174,
+            "s_real": 0,
+            "s_imag": 0.44394283467497453,
+            "generalized_residual": 2.968200645057852e-9,
+            "mass_overlap": 2.8796409701215e-16,
+            "full_residual": 2.1383005944042325e-9,
+            "accepted": true,
+            "translation_overlap": 6.95333401287788e-21,
+            "sign_resolved": true
+          }
+        ],
+        "positivity_screen": {
+          "values": [
+            0.28499514320841535,
+            0.28499514320841546,
+            0.28499514320841557
+          ],
+          "residuals": [
+            2.736353672753891e-9,
+            3.5679504841145196e-9,
+            4.342732339451512e-9
+          ],
+          "passed": true,
+          "certified": false
+        },
+        "translation_rank": 3,
+        "status": "computed_partial",
+        "inverse_diagnostics": {
+          "calls": 363,
+          "max_relative_residual": 5.8577915347946e-12
+        }
+      },
+      "seconds": 158.913518045
     }
   ],
   "spectral_stability_validated": false
