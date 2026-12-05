@@ -1,0 +1,78 @@
+{
+  "source_run": 47524064375,
+  "source_commit": "86923ef70e38012fa7f95833e6647a24d2422302",
+  "source": "JSON extracted from GitHub Actions job logs; artifact ZIP contents not independently inspected",
+  "cases": [
+    {
+      "job_id": 145686502793,
+      "eta": -0.2,
+      "M": 1.7553105945,
+      "n": 24,
+      "L": 20,
+      "steps": 500,
+      "dt": 0.08,
+      "mu": -0.36721211614876864,
+      "mass": 1.7553105945000005,
+      "imaginary_fraction": 8.334696821966677e-15,
+      "stationary_residual": 0.0023109309517971317,
+      "phase_residual": 0.0023109309517971325,
+      "dimension": 27648,
+      "spectral_stability_validated": false,
+      "status": "nonconverged",
+      "modes": [],
+      "max_sampled_real": null
+    },
+    {
+      "job_id": 145686502981,
+      "eta": 0,
+      "M": 2.0622374647,
+      "n": 24,
+      "L": 20,
+      "steps": 500,
+      "dt": 0.08,
+      "mu": -0.3966066101675399,
+      "mass": 2.062237464699999,
+      "imaginary_fraction": 8.380101239667756e-15,
+      "stationary_residual": 0.0015341900927537588,
+      "phase_residual": 0.00153419009275376,
+      "dimension": 27648,
+      "spectral_stability_validated": false,
+      "status": "nonconverged",
+      "modes": [
+        {
+          "real": -4.440892098500626e-16,
+          "imag": 21.72040705771384,
+          "residual": 9.685407898518992e-14,
+          "mass_overlap": 1.7211889686953082e-12
+        },
+        {
+          "real": -4.440892098500626e-16,
+          "imag": -21.72040705771384,
+          "residual": 9.685407898518992e-14,
+          "mass_overlap": 1.7211889686953082e-12
+        }
+      ],
+      "max_sampled_real": -4.440892098500626e-16
+    },
+    {
+      "job_id": 145686503023,
+      "eta": 1,
+      "M": 4.8376647319,
+      "n": 24,
+      "L": 20,
+      "steps": 500,
+      "dt": 0.08,
+      "mu": -0.5728096918112442,
+      "mass": 4.8376647318999995,
+      "imaginary_fraction": 8.421848788021917e-15,
+      "stationary_residual": 0.000245381792985236,
+      "phase_residual": 0.00024538179298523593,
+      "dimension": 27648,
+      "spectral_stability_validated": false,
+      "status": "nonconverged",
+      "modes": [],
+      "max_sampled_real": null
+    }
+  ],
+  "spectral_stability_validated": false
+}
