@@ -29,7 +29,7 @@ def run(case,n,L=20.):
 if __name__=='__main__':
     p=argparse.ArgumentParser()
     p.add_argument('--case',type=int,choices=range(3),required=True)
-    p.add_argument('--n',type=int,choices=[8,16,24,32,36,48],required=True)
+    p.add_argument('--n',type=int,choices=[8,16,24,32,36,48,60,72],required=True)
     p.add_argument('--L',type=float,default=20.)
     a=p.parse_args()
     print(json.dumps(run(a.case,a.n,a.L),indent=2,allow_nan=False))
