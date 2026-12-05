@@ -62,4 +62,16 @@ class GeneralizedBdG(unittest.TestCase):
             self.assertFalse(m['accepted'])
             self.assertIsNone(m['full_residual'])
 
+    def test_uniform_translation_overlap(self):
+        r=solve(self.b,self.p,.2,count=3)
+        self.assertEqual(r['translation_rank'],0)
+        self.assertTrue(all(m['translation_overlap']==0 for m in r['modes']))
+        self.assertTrue(all(m['sign_resolved'] for m in r['modes']))
+    def test_stationary_gate_stricter(self):
+        p=self.p.copy();p[0,0,0]+=1e-8
+        r=solve(self.b,p,.2,count=3,stationary_tol=1e-12)
+        self.assertEqual(r['status'],'stationary_gate_failed')
+    def test_invalid_oversampling(self):
+        with self.assertRaises(ValueError):solve(self.b,self.p,.2,count=3,oversample=1)
+
 if __name__=='__main__':unittest.main()
