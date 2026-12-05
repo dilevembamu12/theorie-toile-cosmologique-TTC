@@ -1,0 +1,152 @@
+{
+  "source_run": 47580326788,
+  "source_commit": "97525cb648b96780cf5562b33fd3073a37d93d3d",
+  "partial": true,
+  "cases": [
+    {
+      "job_id": 145863054265,
+      "case": 1,
+      "eta": 0,
+      "M": 2.0622374647,
+      "n": 80,
+      "L": 50,
+      "mu": -0.5752046455695256,
+      "refinement": {
+        "initial_residual": 0.0015754387976080638,
+        "residual": 8.987094049569899e-12,
+        "iterations": 131,
+        "converged": true
+      },
+      "mass_error": 3.552713678800501e-15,
+      "imaginary_fraction": 1.5841118037742276e-15,
+      "profile": {
+        "mass": 2.0622374647000075,
+        "K": 0.4751252198896724,
+        "W": -0.830666894926318,
+        "I": 0,
+        "E": -0.3555416750366456,
+        "rms_radius": 2.2494800111568907,
+        "peak_density": 0.07941369449327758
+      },
+      "spectral_stability_validated": false,
+      "bdg": {
+        "stationary_residual": 8.98710097302979e-12,
+        "dimension": 1024000,
+        "spectral_stability_validated": false,
+        "modes": [
+          {
+            "omega_squared": 3.4938168801885364e-9,
+            "s_real": 0,
+            "s_imag": 0.00005910851783109213,
+            "generalized_residual": 3.6115338475080206e-9,
+            "mass_overlap": 1.7312540290248535e-15,
+            "full_residual": 3.611533774875465e-9,
+            "accepted": true,
+            "translation_overlap": 0.9999999999274236,
+            "sign_resolved": false
+          },
+          {
+            "omega_squared": 3.493817011634082e-9,
+            "s_real": 0,
+            "s_imag": 0.00005910851894299232,
+            "generalized_residual": 5.02894085447116e-9,
+            "mass_overlap": 1.1882855810441129e-16,
+            "full_residual": 5.028940758687873e-9,
+            "accepted": true,
+            "translation_overlap": 0.9999999999274216,
+            "sign_resolved": false
+          },
+          {
+            "omega_squared": 3.4938170569660644e-9,
+            "s_real": 0,
+            "s_imag": 0.000059108519326456354,
+            "generalized_residual": 3.494174859793031e-9,
+            "mass_overlap": 1.4849232954361469e-15,
+            "full_residual": 3.494174780563047e-9,
+            "accepted": true,
+            "translation_overlap": 0.999999999927423,
+            "sign_resolved": false
+          },
+          {
+            "omega_squared": 0.08374805814753232,
+            "s_real": 0,
+            "s_imag": 0.2893925675402399,
+            "generalized_residual": 9.11086850685136e-9,
+            "mass_overlap": 2.9906632725840154e-15,
+            "full_residual": 4.876507410238836e-9,
+            "accepted": true,
+            "translation_overlap": 4.4569057518013085e-21,
+            "sign_resolved": true
+          },
+          {
+            "omega_squared": 0.20108835934387514,
+            "s_real": 0,
+            "s_imag": 0.44842876730187053,
+            "generalized_residual": 3.51535531528227e-9,
+            "mass_overlap": 9.419548474554063e-16,
+            "full_residual": 2.533798099337197e-9,
+            "accepted": true,
+            "translation_overlap": 4.010848330245823e-21,
+            "sign_resolved": true
+          },
+          {
+            "omega_squared": 0.20108835934387564,
+            "s_real": 0,
+            "s_imag": 0.4484287673018711,
+            "generalized_residual": 2.3937729915475958e-9,
+            "mass_overlap": 1.4762496780562628e-15,
+            "full_residual": 1.7253839221477012e-9,
+            "accepted": true,
+            "translation_overlap": 2.123534858322928e-21,
+            "sign_resolved": true
+          }
+        ],
+        "positivity_screen": {
+          "values": [
+            0.28686860504871337,
+            0.2868686050487136,
+            0.28686860504871436
+          ],
+          "residuals": [
+            3.75365523890448e-9,
+            1.129604403059921e-9,
+            2.097418242467766e-9
+          ],
+          "passed": true,
+          "certified": false
+        },
+        "translation_rank": 3,
+        "status": "computed_partial",
+        "inverse_diagnostics": {
+          "calls": 341,
+          "max_relative_residual": 9.875071475705483e-12
+        }
+      },
+      "seconds": 843.1705200670001,
+      "stationary_tol": 1e-11,
+      "resources": {
+        "wall_seconds": 882.856506817,
+        "user_cpu_seconds": 873.373728,
+        "system_cpu_seconds": 9.284875,
+        "peak_rss_kib": 1145728,
+        "peak_rss_mib": 1118.875,
+        "rss_scope": "process lifetime high-water mark, includes imports and background",
+        "platform": "Linux-7.0.0-1018-aws-x86_64-with-glibc2.39",
+        "python": "3.13.18",
+        "numpy": "2.3.5",
+        "scipy": "1.17.0"
+      },
+      "comparison": {
+        "omega": 0.2893925675402399,
+        "relative_errors": [
+          0.009080828249398598,
+          0.004076161404870993,
+          0.0004705075495168298
+        ],
+        "relative_change_from_L40": 0.002879315852727826
+      }
+    }
+  ],
+  "source": "Job log JSON; binary artifacts not independently inspected",
+  "spectral_stability_validated": false
+}
