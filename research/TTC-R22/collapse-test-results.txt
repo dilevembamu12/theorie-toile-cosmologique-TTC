@@ -1,0 +1,33 @@
+test_free_control (test_collapse.CollapseTests.test_free_control) ... ok
+test_invalid (test_collapse.CollapseTests.test_invalid) ... ok
+test_mass (test_collapse.CollapseTests.test_mass) ... ok
+test_no_physical_claim (test_collapse.CollapseTests.test_no_physical_claim) ... ok
+test_reproduce_short (test_collapse.CollapseTests.test_reproduce_short) ... ok
+test_repulsive_contraction (test_collapse.CollapseTests.test_repulsive_contraction) ... ok
+test_repulsive_energy (test_collapse.CollapseTests.test_repulsive_energy) ... ok
+test_spatial_warning (test_collapse.CollapseTests.test_spatial_warning) ... ok
+test_time_refinement (test_collapse.CollapseTests.test_time_refinement) ... ok
+test_underresolution_flag (test_collapse.CollapseTests.test_underresolution_flag) ... ok
+test_energy (test_dynamics.DynamicsTests.test_energy) ... ok
+test_free_energy (test_dynamics.DynamicsTests.test_free_energy) ... ok
+test_invalid (test_dynamics.DynamicsTests.test_invalid) ... ok
+test_mass (test_dynamics.DynamicsTests.test_mass) ... ok
+test_plane_wave (test_dynamics.DynamicsTests.test_plane_wave) ... ok
+test_poisson_mode (test_dynamics.DynamicsTests.test_poisson_mode) ... ok
+test_reverse (test_dynamics.DynamicsTests.test_reverse) ... ok
+test_temporal_order (test_dynamics.DynamicsTests.test_temporal_order) ... ok
+test_uniform_source (test_dynamics.DynamicsTests.test_uniform_source) ... ok
+test_benchmark_conservation (test_stability.StabilityTests.test_benchmark_conservation) ... ok
+test_benchmark_time_refinement (test_stability.StabilityTests.test_benchmark_time_refinement) ... ok
+test_control (test_stability.StabilityTests.test_control) ... ok
+test_invalid (test_stability.StabilityTests.test_invalid) ... ok
+test_mass_normalization (test_stability.StabilityTests.test_mass_normalization) ... ok
+test_perturbation_mass (test_stability.StabilityTests.test_perturbation_mass) ... ok
+test_quadrupole (test_stability.StabilityTests.test_quadrupole) ... ok
+test_relaxation (test_stability.StabilityTests.test_relaxation) ... ok
+test_scope (test_stability.StabilityTests.test_scope) ... ok
+
+----------------------------------------------------------------------
+Ran 28 tests in 0.464s
+
+OK
