@@ -172,6 +172,19 @@ Registre historique fusionné à partir de R07 et des cinq registres R08–R12. 
 | F161 | Condensat stationnaire assimilé à halo formé | Formation et stabilité collective ouvertes | Stabilité collective et validation observationnelle ouvertes | TTC-R21 | GRAV/COSMO |
 | F162 | Candidat microscopique assimilé à validation empirique | Abondance, lentillage et likelihood conjointe ouverts | Stabilité collective et validation observationnelle ouvertes | TTC-R21 | GRAV/COSMO |
 
+| F163 | Boîte périodique assimilée à un halo isolé | Images périodiques et dépendance au volume | Contrôler la limite de grand volume et les conditions isolées | TTC-R22 | NUM |
+| F164 | Stabilité temporelle assimilée à stabilité spectrale | Perturbations finies sur horizon limité | Calculer le spectre linéarisé et les modes instables | TTC-R22 | NUM |
+| F165 | Effondrement attractif sous-résolu | Convergence spatiale et temporelle insuffisante | Raffiner et contrôler énergie et résolution du cœur | TTC-R22 | NUM |
+| F166 | Effondrement libre sous-résolu | Erreur énergétique non négligeable | Vérifier convergence avant interprétation physique | TTC-R22 | NUM |
+| F167 | Contraction assimilée à relaxation permanente | Oscillations et évolution tardive | Prolonger les simulations et contrôler les flux | TTC-R22 | NUM |
+| F168 | Configuration multimode supposée universelle | Sensibilité aux phases et réalisations | Échantillonner phases et conditions initiales | TTC-R22 | NUM |
+| F169 | Concentration assimilée à halo lié | Liaison et persistance non établies | Vérifier énergie de liaison et évolution isolée | TTC-R22 | GRAV |
+| F170 | Baryons externes assimilés à système couplé | Potentiel baryonique statique | Inclure rétroaction et conservation du système total | TTC-R22 | GRAV |
+| F171 | Force radiale assimilée à vitesse circulaire réelle | Non-stationnarité et non-axisymétrie | Valider orbites et équilibre cinématique | TTC-R22 | OBS |
+| F172 | Projection périodique assimilée à lentillage physique | Normalisation et frontières non physiques | Calculer lentillage métrique et projection isolée | TTC-R22 | OBS |
+| F173 | Ajustement effectif assimilé à paramètres microscopiques universels | Échelles galactiques incompatibles ou non démontrées | Tester une masse et un couplage communs | TTC-R22 | COSMO |
+| F174 | Ajustement pilote assimilé à validation conjointe | Absence de likelihood indépendante complète | Confronter abondance, croissance, rotation et lentillage | TTC-R22 | COSMO |
+
 ## Recoupements et réserves bloquantes
 - F05/F96 : invariance conforme de la lumière ; rétroaction métrique ouverte.
 - F07/F82–F87/F90/F97 : profil galactique et portée ; aucune courbe prédite.
