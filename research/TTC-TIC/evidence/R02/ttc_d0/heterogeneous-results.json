@@ -1,0 +1,3383 @@
+{
+  "seed": 20261210,
+  "summary": {
+    "quadratic-exact": {
+      "n": 36,
+      "median_rmse": [
+        0.21786717189233848,
+        0.20668060366004856
+      ],
+      "success": [
+        9,
+        12
+      ],
+      "median_R": 0.15978564373575763,
+      "calls": 72,
+      "violations": 0,
+      "increases": 0,
+      "max_locked_error": 0.0
+    },
+    "quadratic-gradient": {
+      "n": 36,
+      "median_rmse": [
+        0.2178671746953927,
+        0.20668451265873358
+      ],
+      "success": [
+        9,
+        12
+      ],
+      "median_R": 0.15978564373575763,
+      "calls": 26259,
+      "violations": 0,
+      "increases": 0,
+      "max_locked_error": 0.0
+    },
+    "D1-no-phase": {
+      "n": 36,
+      "median_rmse": [
+        0.22078157496992984,
+        0.22886009205555707
+      ],
+      "success": [
+        0,
+        5
+      ],
+      "median_R": 0.15978564373575763,
+      "calls": 36890,
+      "violations": 0,
+      "increases": 0,
+      "max_locked_error": 0.0
+    },
+    "D1": {
+      "n": 36,
+      "median_rmse": [
+        0.22589221529738607,
+        0.25115251629624946
+      ],
+      "success": [
+        0,
+        4
+      ],
+      "median_R": 0.9999999847065004,
+      "calls": 37402,
+      "violations": 0,
+      "increases": 0,
+      "max_locked_error": 0.0
+    }
+  },
+  "rows": [
+    {
+      "n": 8,
+      "topology": "path",
+      "rep": 0,
+      "mode": "quadratic-exact",
+      "epochs": [
+        {
+          "rmse": 0.20937242523784833,
+          "R": 0.2737518081151687,
+          "locked_error": 0.0,
+          "residual": 2.632191236769198e-16
+        },
+        {
+          "rmse": 0.21487427870303477,
+          "R": 0.2737518081151687,
+          "locked_error": 0.0,
+          "residual": 1.320129569492874e-16
+        }
+      ],
+      "calls": 2,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 8,
+      "topology": "path",
+      "rep": 0,
+      "mode": "quadratic-gradient",
+      "epochs": [
+        {
+          "rmse": 0.20937242388961153,
+          "R": 0.2737518081151687,
+          "locked_error": 0.0,
+          "residual": 3.165843640165855e-07
+        },
+        {
+          "rmse": 0.21487427758973388,
+          "R": 0.2737518081151687,
+          "locked_error": 0.0,
+          "residual": 4.0579266293832987e-07
+        }
+      ],
+      "calls": 602,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 8,
+      "topology": "path",
+      "rep": 0,
+      "mode": "D1-no-phase",
+      "epochs": [
+        {
+          "rmse": 0.25554634679599664,
+          "R": 0.2737518081151687,
+          "locked_error": 0.0,
+          "residual": 1.495983259656849e-07
+        },
+        {
+          "rmse": 0.2732971461461544,
+          "R": 0.2737518081151687,
+          "locked_error": 0.0,
+          "residual": 0.001406402261366097
+        }
+      ],
+      "calls": 894,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 8,
+      "topology": "path",
+      "rep": 0,
+      "mode": "D1",
+      "epochs": [
+        {
+          "rmse": 0.2554621528903823,
+          "R": 0.9999246060414165,
+          "locked_error": 0.0,
+          "residual": 0.012262325962396155
+        },
+        {
+          "rmse": 0.2732908320392023,
+          "R": 0.9999999698342087,
+          "locked_error": 0.0,
+          "residual": 0.003333138607168226
+        }
+      ],
+      "calls": 881,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 8,
+      "topology": "path",
+      "rep": 1,
+      "mode": "quadratic-exact",
+      "epochs": [
+        {
+          "rmse": 0.3489431892468723,
+          "R": 0.38289075093730435,
+          "locked_error": 0.0,
+          "residual": 1.2811623048581058e-16
+        },
+        {
+          "rmse": 0.3364410950962782,
+          "R": 0.38289075093730435,
+          "locked_error": 0.0,
+          "residual": 6.158164881528642e-16
+        }
+      ],
+      "calls": 2,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 8,
+      "topology": "path",
+      "rep": 1,
+      "mode": "quadratic-gradient",
+      "epochs": [
+        {
+          "rmse": 0.3489431895675354,
+          "R": 0.38289075093730435,
+          "locked_error": 0.0,
+          "residual": 2.4559806578739097e-07
+        },
+        {
+          "rmse": 0.3364410947928905,
+          "R": 0.38289075093730435,
+          "locked_error": 0.0,
+          "residual": 2.2103330779341406e-07
+        }
+      ],
+      "calls": 605,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 8,
+      "topology": "path",
+      "rep": 1,
+      "mode": "D1-no-phase",
+      "epochs": [
+        {
+          "rmse": 0.24125408349009075,
+          "R": 0.38289075093730435,
+          "locked_error": 0.0,
+          "residual": 1.3110973149196033e-07
+        },
+        {
+          "rmse": 0.21657298110248302,
+          "R": 0.38289075093730435,
+          "locked_error": 0.0,
+          "residual": 5.739648201716932e-07
+        }
+      ],
+      "calls": 1005,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 8,
+      "topology": "path",
+      "rep": 1,
+      "mode": "D1",
+      "epochs": [
+        {
+          "rmse": 0.24124837866017373,
+          "R": 0.9999970246310678,
+          "locked_error": 0.0,
+          "residual": 0.0011752067318831975
+        },
+        {
+          "rmse": 0.216573194296179,
+          "R": 0.999999999578792,
+          "locked_error": 0.0,
+          "residual": 2.6533956477923524e-05
+        }
+      ],
+      "calls": 981,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 8,
+      "topology": "path",
+      "rep": 2,
+      "mode": "quadratic-exact",
+      "epochs": [
+        {
+          "rmse": 0.40391036670534447,
+          "R": 0.43064649625039186,
+          "locked_error": 0.0,
+          "residual": 4.1779387462003575e-16
+        },
+        {
+          "rmse": 0.3244406285661003,
+          "R": 0.43064649625039186,
+          "locked_error": 0.0,
+          "residual": 3.8220882353515676e-16
+        }
+      ],
+      "calls": 2,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 8,
+      "topology": "path",
+      "rep": 2,
+      "mode": "quadratic-gradient",
+      "epochs": [
+        {
+          "rmse": 0.40381582144488964,
+          "R": 0.43064649625039186,
+          "locked_error": 0.0,
+          "residual": 8.218733065457074e-05
+        },
+        {
+          "rmse": 0.3244367604740073,
+          "R": 0.43064649625039186,
+          "locked_error": 0.0,
+          "residual": 1.1943764678261856e-06
+        }
+      ],
+      "calls": 605,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 8,
+      "topology": "path",
+      "rep": 2,
+      "mode": "D1-no-phase",
+      "epochs": [
+        {
+          "rmse": 0.19074179612188863,
+          "R": 0.43064649625039186,
+          "locked_error": 0.0,
+          "residual": 2.57071150244085e-07
+        },
+        {
+          "rmse": 0.19114254390467186,
+          "R": 0.43064649625039186,
+          "locked_error": 0.0,
+          "residual": 3.5609729945787675e-07
+        }
+      ],
+      "calls": 866,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 8,
+      "topology": "path",
+      "rep": 2,
+      "mode": "D1",
+      "epochs": [
+        {
+          "rmse": 0.1907146863144927,
+          "R": 0.9999982625720727,
+          "locked_error": 0.0,
+          "residual": 0.0013809367259462395
+        },
+        {
+          "rmse": 0.19114242699985928,
+          "R": 0.9999999999028241,
+          "locked_error": 0.0,
+          "residual": 1.2280909024306674e-05
+        }
+      ],
+      "calls": 853,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 8,
+      "topology": "path",
+      "rep": 3,
+      "mode": "quadratic-exact",
+      "epochs": [
+        {
+          "rmse": 0.4342997285070037,
+          "R": 0.06038918087367386,
+          "locked_error": 0.0,
+          "residual": 4.975886575194237e-16
+        },
+        {
+          "rmse": 0.41417655830304095,
+          "R": 0.06038918087367386,
+          "locked_error": 0.0,
+          "residual": 5.235577441260509e-16
+        }
+      ],
+      "calls": 2,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 8,
+      "topology": "path",
+      "rep": 3,
+      "mode": "quadratic-gradient",
+      "epochs": [
+        {
+          "rmse": 0.43429973155383633,
+          "R": 0.06038918087367386,
+          "locked_error": 0.0,
+          "residual": 2.4573281334476465e-07
+        },
+        {
+          "rmse": 0.4141765641567299,
+          "R": 0.06038918087367386,
+          "locked_error": 0.0,
+          "residual": 4.1846407015879146e-07
+        }
+      ],
+      "calls": 605,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 8,
+      "topology": "path",
+      "rep": 3,
+      "mode": "D1-no-phase",
+      "epochs": [
+        {
+          "rmse": 0.2454631621735216,
+          "R": 0.06038918087367386,
+          "locked_error": 0.0,
+          "residual": 3.815752577139649e-07
+        },
+        {
+          "rmse": 0.2066089647550341,
+          "R": 0.06038918087367386,
+          "locked_error": 0.0,
+          "residual": 5.571513723909848e-07
+        }
+      ],
+      "calls": 945,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 8,
+      "topology": "path",
+      "rep": 3,
+      "mode": "D1",
+      "epochs": [
+        {
+          "rmse": 0.24550785463045813,
+          "R": 0.9999582815363697,
+          "locked_error": 0.0,
+          "residual": 0.008956880766423429
+        },
+        {
+          "rmse": 0.20660897373468481,
+          "R": 0.9999999999771303,
+          "locked_error": 0.0,
+          "residual": 2.7248979199693976e-06
+        }
+      ],
+      "calls": 899,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 8,
+      "topology": "cycle",
+      "rep": 0,
+      "mode": "quadratic-exact",
+      "epochs": [
+        {
+          "rmse": 0.2992144079160178,
+          "R": 0.28084201665906094,
+          "locked_error": 0.0,
+          "residual": 2.4100975400879503e-16
+        },
+        {
+          "rmse": 0.2944985474878735,
+          "R": 0.28084201665906094,
+          "locked_error": 0.0,
+          "residual": 8.040711378448741e-16
+        }
+      ],
+      "calls": 2,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 8,
+      "topology": "cycle",
+      "rep": 0,
+      "mode": "quadratic-gradient",
+      "epochs": [
+        {
+          "rmse": 0.2992144081843861,
+          "R": 0.28084201665906094,
+          "locked_error": 0.0,
+          "residual": 6.25496093190458e-08
+        },
+        {
+          "rmse": 0.294498545793309,
+          "R": 0.28084201665906094,
+          "locked_error": 0.0,
+          "residual": 4.408380234361034e-07
+        }
+      ],
+      "calls": 603,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 8,
+      "topology": "cycle",
+      "rep": 0,
+      "mode": "D1-no-phase",
+      "epochs": [
+        {
+          "rmse": 0.2767396110006516,
+          "R": 0.28084201665906094,
+          "locked_error": 0.0,
+          "residual": 3.271257024464691e-07
+        },
+        {
+          "rmse": 0.27358571978608925,
+          "R": 0.28084201665906094,
+          "locked_error": 0.0,
+          "residual": 1.528817943185742e-07
+        }
+      ],
+      "calls": 1011,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 8,
+      "topology": "cycle",
+      "rep": 0,
+      "mode": "D1",
+      "epochs": [
+        {
+          "rmse": 0.2767396100916356,
+          "R": 0.999999999999939,
+          "locked_error": 0.0,
+          "residual": 6.6838500834872e-07
+        },
+        {
+          "rmse": 0.2735857197860889,
+          "R": 1.0,
+          "locked_error": 0.0,
+          "residual": 1.528817503268756e-07
+        }
+      ],
+      "calls": 1009,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 8,
+      "topology": "cycle",
+      "rep": 1,
+      "mode": "quadratic-exact",
+      "epochs": [
+        {
+          "rmse": 0.2544006941411799,
+          "R": 0.15746449093737566,
+          "locked_error": 0.0,
+          "residual": 2.27412187967478e-16
+        },
+        {
+          "rmse": 0.25068046831168334,
+          "R": 0.15746449093737566,
+          "locked_error": 0.0,
+          "residual": 5.140545403557203e-16
+        }
+      ],
+      "calls": 2,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 8,
+      "topology": "cycle",
+      "rep": 1,
+      "mode": "quadratic-gradient",
+      "epochs": [
+        {
+          "rmse": 0.254400695646831,
+          "R": 0.15746449093737566,
+          "locked_error": 0.0,
+          "residual": 2.5140140476070176e-07
+        },
+        {
+          "rmse": 0.2506804753794874,
+          "R": 0.15746449093737566,
+          "locked_error": 0.0,
+          "residual": 4.1914776788578395e-07
+        }
+      ],
+      "calls": 605,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 8,
+      "topology": "cycle",
+      "rep": 1,
+      "mode": "D1-no-phase",
+      "epochs": [
+        {
+          "rmse": 0.1736787954744822,
+          "R": 0.15746449093737566,
+          "locked_error": 0.0,
+          "residual": 2.4179781779256654e-07
+        },
+        {
+          "rmse": 0.22332056791329738,
+          "R": 0.15746449093737566,
+          "locked_error": 0.0,
+          "residual": 2.195732779242955e-07
+        }
+      ],
+      "calls": 863,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 8,
+      "topology": "cycle",
+      "rep": 1,
+      "mode": "D1",
+      "epochs": [
+        {
+          "rmse": 0.17367878631107106,
+          "R": 0.9999999999999962,
+          "locked_error": 0.0,
+          "residual": 1.9206730689098244e-07
+        },
+        {
+          "rmse": 0.22332056791329938,
+          "R": 1.0,
+          "locked_error": 0.0,
+          "residual": 2.1957348495580644e-07
+        }
+      ],
+      "calls": 858,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 8,
+      "topology": "cycle",
+      "rep": 2,
+      "mode": "quadratic-exact",
+      "epochs": [
+        {
+          "rmse": 0.306468978657505,
+          "R": 0.45075924738343853,
+          "locked_error": 0.0,
+          "residual": 2.901523534083049e-16
+        },
+        {
+          "rmse": 0.31286211828591615,
+          "R": 0.45075924738343853,
+          "locked_error": 0.0,
+          "residual": 3.78193841890591e-16
+        }
+      ],
+      "calls": 2,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 8,
+      "topology": "cycle",
+      "rep": 2,
+      "mode": "quadratic-gradient",
+      "epochs": [
+        {
+          "rmse": 0.30646897767017084,
+          "R": 0.45075924738343853,
+          "locked_error": 0.0,
+          "residual": 3.359849044813777e-07
+        },
+        {
+          "rmse": 0.3128621185290398,
+          "R": 0.45075924738343853,
+          "locked_error": 0.0,
+          "residual": 7.167886391337897e-08
+        }
+      ],
+      "calls": 606,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 8,
+      "topology": "cycle",
+      "rep": 2,
+      "mode": "D1-no-phase",
+      "epochs": [
+        {
+          "rmse": 0.2249167552787901,
+          "R": 0.45075924738343853,
+          "locked_error": 0.0,
+          "residual": 1.5211483500935484e-07
+        },
+        {
+          "rmse": 0.20815135606881732,
+          "R": 0.45075924738343853,
+          "locked_error": 0.0,
+          "residual": 3.2473328871793797e-07
+        }
+      ],
+      "calls": 1014,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 8,
+      "topology": "cycle",
+      "rep": 2,
+      "mode": "D1",
+      "epochs": [
+        {
+          "rmse": 0.22491675603152164,
+          "R": 0.9999999999999837,
+          "locked_error": 0.0,
+          "residual": 3.266728184941285e-07
+        },
+        {
+          "rmse": 0.20815135762076342,
+          "R": 1.0,
+          "locked_error": 0.0,
+          "residual": 1.235077609812606e-07
+        }
+      ],
+      "calls": 1005,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 8,
+      "topology": "cycle",
+      "rep": 3,
+      "mode": "quadratic-exact",
+      "epochs": [
+        {
+          "rmse": 0.21145243748195375,
+          "R": 0.1314473766133807,
+          "locked_error": 0.0,
+          "residual": 1.5362795266972105e-16
+        },
+        {
+          "rmse": 0.20433656896639257,
+          "R": 0.1314473766133807,
+          "locked_error": 0.0,
+          "residual": 2.2161304577224533e-16
+        }
+      ],
+      "calls": 2,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 8,
+      "topology": "cycle",
+      "rep": 3,
+      "mode": "quadratic-gradient",
+      "epochs": [
+        {
+          "rmse": 0.2114524389350991,
+          "R": 0.1314473766133807,
+          "locked_error": 0.0,
+          "residual": 6.702388784786013e-08
+        },
+        {
+          "rmse": 0.2043365706277714,
+          "R": 0.1314473766133807,
+          "locked_error": 0.0,
+          "residual": 7.16789064763895e-08
+        }
+      ],
+      "calls": 605,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 8,
+      "topology": "cycle",
+      "rep": 3,
+      "mode": "D1-no-phase",
+      "epochs": [
+        {
+          "rmse": 0.24391844566362333,
+          "R": 0.1314473766133807,
+          "locked_error": 0.0,
+          "residual": 4.651905702144321e-06
+        },
+        {
+          "rmse": 0.2539407893790879,
+          "R": 0.1314473766133807,
+          "locked_error": 0.0,
+          "residual": 3.330162217072972e-07
+        }
+      ],
+      "calls": 882,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 8,
+      "topology": "cycle",
+      "rep": 3,
+      "mode": "D1",
+      "epochs": [
+        {
+          "rmse": 0.2482191825256977,
+          "R": 0.14763161955708654,
+          "locked_error": 0.0,
+          "residual": 0.0023878238014848293
+        },
+        {
+          "rmse": 0.25513536795429054,
+          "R": 0.26659693808784046,
+          "locked_error": 0.0,
+          "residual": 0.0005805025925165792
+        }
+      ],
+      "calls": 860,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 8,
+      "topology": "complete",
+      "rep": 0,
+      "mode": "quadratic-exact",
+      "epochs": [
+        {
+          "rmse": 0.21687254643854595,
+          "R": 0.10078289457803029,
+          "locked_error": 0.0,
+          "residual": 8.025289015131962e-16
+        },
+        {
+          "rmse": 0.15399357702984862,
+          "R": 0.10078289457803029,
+          "locked_error": 0.0,
+          "residual": 1.1488958529911302e-15
+        }
+      ],
+      "calls": 2,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 8,
+      "topology": "complete",
+      "rep": 0,
+      "mode": "quadratic-gradient",
+      "epochs": [
+        {
+          "rmse": 0.21687254732285485,
+          "R": 0.10078289457803029,
+          "locked_error": 0.0,
+          "residual": 1.0730519402718924e-07
+        },
+        {
+          "rmse": 0.15399357640347963,
+          "R": 0.10078289457803029,
+          "locked_error": 0.0,
+          "residual": 1.519902586255794e-07
+        }
+      ],
+      "calls": 792,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 8,
+      "topology": "complete",
+      "rep": 0,
+      "mode": "D1-no-phase",
+      "epochs": [
+        {
+          "rmse": 0.2059317332414919,
+          "R": 0.10078289457803029,
+          "locked_error": 0.0,
+          "residual": 3.070085388984376e-07
+        },
+        {
+          "rmse": 0.15019142358322918,
+          "R": 0.10078289457803029,
+          "locked_error": 0.0,
+          "residual": 2.8059713488241663e-07
+        }
+      ],
+      "calls": 1004,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 8,
+      "topology": "complete",
+      "rep": 0,
+      "mode": "D1",
+      "epochs": [
+        {
+          "rmse": 0.2059317304180466,
+          "R": 1.0,
+          "locked_error": 0.0,
+          "residual": 2.0487513886343326e-07
+        },
+        {
+          "rmse": 0.15019142358322918,
+          "R": 1.0,
+          "locked_error": 0.0,
+          "residual": 2.805971967861782e-07
+        }
+      ],
+      "calls": 1007,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 8,
+      "topology": "complete",
+      "rep": 1,
+      "mode": "quadratic-exact",
+      "epochs": [
+        {
+          "rmse": 0.21772691587564907,
+          "R": 0.31336263956312904,
+          "locked_error": 0.0,
+          "residual": 8.458318389665747e-16
+        },
+        {
+          "rmse": 0.2269389812351375,
+          "R": 0.31336263956312904,
+          "locked_error": 0.0,
+          "residual": 7.227147777514067e-16
+        }
+      ],
+      "calls": 2,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 8,
+      "topology": "complete",
+      "rep": 1,
+      "mode": "quadratic-gradient",
+      "epochs": [
+        {
+          "rmse": 0.2177269197342677,
+          "R": 0.31336263956312904,
+          "locked_error": 0.0,
+          "residual": 2.2872986534253496e-07
+        },
+        {
+          "rmse": 0.22693897528112095,
+          "R": 0.31336263956312904,
+          "locked_error": 0.0,
+          "residual": 3.678732252638687e-07
+        }
+      ],
+      "calls": 790,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 8,
+      "topology": "complete",
+      "rep": 1,
+      "mode": "D1-no-phase",
+      "epochs": [
+        {
+          "rmse": 0.24407842558951712,
+          "R": 0.31336263956312904,
+          "locked_error": 0.0,
+          "residual": 5.156525913490783e-07
+        },
+        {
+          "rmse": 0.2523246349041837,
+          "R": 0.31336263956312904,
+          "locked_error": 0.0,
+          "residual": 2.773216022791671e-07
+        }
+      ],
+      "calls": 912,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 8,
+      "topology": "complete",
+      "rep": 1,
+      "mode": "D1",
+      "epochs": [
+        {
+          "rmse": 0.2440784196395474,
+          "R": 0.9999999999999999,
+          "locked_error": 0.0,
+          "residual": 2.0763494947459472e-07
+        },
+        {
+          "rmse": 0.25232463490419343,
+          "R": 0.9999999999999999,
+          "locked_error": 0.0,
+          "residual": 2.773221247391513e-07
+        }
+      ],
+      "calls": 914,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 8,
+      "topology": "complete",
+      "rep": 2,
+      "mode": "quadratic-exact",
+      "epochs": [
+        {
+          "rmse": 0.2221157949464862,
+          "R": 0.1621067965341396,
+          "locked_error": 0.0,
+          "residual": 1.535959605102478e-15
+        },
+        {
+          "rmse": 0.1825614302321983,
+          "R": 0.1621067965341396,
+          "locked_error": 0.0,
+          "residual": 1.3185367057318104e-15
+        }
+      ],
+      "calls": 2,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 8,
+      "topology": "complete",
+      "rep": 2,
+      "mode": "quadratic-gradient",
+      "epochs": [
+        {
+          "rmse": 0.22211580674838713,
+          "R": 0.1621067965341396,
+          "locked_error": 0.0,
+          "residual": 3.8353939405620236e-07
+        },
+        {
+          "rmse": 0.18256142525388888,
+          "R": 0.1621067965341396,
+          "locked_error": 0.0,
+          "residual": 1.602147904841759e-07
+        }
+      ],
+      "calls": 790,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 8,
+      "topology": "complete",
+      "rep": 2,
+      "mode": "D1-no-phase",
+      "epochs": [
+        {
+          "rmse": 0.21672239317264827,
+          "R": 0.1621067965341396,
+          "locked_error": 0.0,
+          "residual": 4.936478976454982e-07
+        },
+        {
+          "rmse": 0.16815302500675106,
+          "R": 0.1621067965341396,
+          "locked_error": 0.0,
+          "residual": 4.553927149099196e-07
+        }
+      ],
+      "calls": 970,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 8,
+      "topology": "complete",
+      "rep": 2,
+      "mode": "D1",
+      "epochs": [
+        {
+          "rmse": 0.21672238768570953,
+          "R": 1.0,
+          "locked_error": 0.0,
+          "residual": 2.4767349540971886e-07
+        },
+        {
+          "rmse": 0.16815302500675178,
+          "R": 1.0,
+          "locked_error": 0.0,
+          "residual": 4.553926778623805e-07
+        }
+      ],
+      "calls": 966,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 8,
+      "topology": "complete",
+      "rep": 3,
+      "mode": "quadratic-exact",
+      "epochs": [
+        {
+          "rmse": 0.2582036581560184,
+          "R": 0.24131788377907376,
+          "locked_error": 0.0,
+          "residual": 9.567451628342764e-16
+        },
+        {
+          "rmse": 0.29627193603583013,
+          "R": 0.24131788377907376,
+          "locked_error": 0.0,
+          "residual": 1.1176280958031512e-15
+        }
+      ],
+      "calls": 2,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 8,
+      "topology": "complete",
+      "rep": 3,
+      "mode": "quadratic-gradient",
+      "epochs": [
+        {
+          "rmse": 0.2582036552276798,
+          "R": 0.24131788377907376,
+          "locked_error": 0.0,
+          "residual": 3.822221502586788e-07
+        },
+        {
+          "rmse": 0.2962719354302248,
+          "R": 0.24131788377907376,
+          "locked_error": 0.0,
+          "residual": 2.1984451017899147e-07
+        }
+      ],
+      "calls": 790,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 8,
+      "topology": "complete",
+      "rep": 3,
+      "mode": "D1-no-phase",
+      "epochs": [
+        {
+          "rmse": 0.2543010609178697,
+          "R": 0.24131788377907376,
+          "locked_error": 0.0,
+          "residual": 1.6191371799415096e-07
+        },
+        {
+          "rmse": 0.3006514515724209,
+          "R": 0.24131788377907376,
+          "locked_error": 0.0,
+          "residual": 5.987448189604924e-07
+        }
+      ],
+      "calls": 986,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 8,
+      "topology": "complete",
+      "rep": 3,
+      "mode": "D1",
+      "epochs": [
+        {
+          "rmse": 0.2543010607420388,
+          "R": 1.0,
+          "locked_error": 0.0,
+          "residual": 2.0138214251490067e-07
+        },
+        {
+          "rmse": 0.30065145159459866,
+          "R": 1.0,
+          "locked_error": 0.0,
+          "residual": 2.6336291836442946e-07
+        }
+      ],
+      "calls": 985,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 16,
+      "topology": "path",
+      "rep": 0,
+      "mode": "quadratic-exact",
+      "epochs": [
+        {
+          "rmse": 0.146103241476087,
+          "R": 0.17158369251541294,
+          "locked_error": 0.0,
+          "residual": 7.619738047055571e-16
+        },
+        {
+          "rmse": 0.14026392636766957,
+          "R": 0.17158369251541294,
+          "locked_error": 0.0,
+          "residual": 6.5646612654783e-16
+        }
+      ],
+      "calls": 2,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 16,
+      "topology": "path",
+      "rep": 0,
+      "mode": "quadratic-gradient",
+      "epochs": [
+        {
+          "rmse": 0.14605238607242416,
+          "R": 0.17158369251541294,
+          "locked_error": 0.0,
+          "residual": 6.8470676979582e-05
+        },
+        {
+          "rmse": 0.14026878749725177,
+          "R": 0.17158369251541294,
+          "locked_error": 0.0,
+          "residual": 6.0570538942502676e-06
+        }
+      ],
+      "calls": 604,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 16,
+      "topology": "path",
+      "rep": 0,
+      "mode": "D1-no-phase",
+      "epochs": [
+        {
+          "rmse": 0.15933127106153575,
+          "R": 0.17158369251541294,
+          "locked_error": 0.0,
+          "residual": 3.255463018949682e-07
+        },
+        {
+          "rmse": 0.23132716777439685,
+          "R": 0.17158369251541294,
+          "locked_error": 0.0,
+          "residual": 3.9023445095161205e-07
+        }
+      ],
+      "calls": 1023,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 16,
+      "topology": "path",
+      "rep": 0,
+      "mode": "D1",
+      "epochs": [
+        {
+          "rmse": 0.1565224853617336,
+          "R": 0.455299941244767,
+          "locked_error": 0.0,
+          "residual": 0.1146857322101503
+        },
+        {
+          "rmse": 0.23020595316630177,
+          "R": 0.8141368651935504,
+          "locked_error": 0.0,
+          "residual": 0.06215378411174718
+        }
+      ],
+      "calls": 987,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 16,
+      "topology": "path",
+      "rep": 1,
+      "mode": "quadratic-exact",
+      "epochs": [
+        {
+          "rmse": 0.12094729352283252,
+          "R": 0.2791797104658499,
+          "locked_error": 0.0,
+          "residual": 4.462890644326176e-16
+        },
+        {
+          "rmse": 0.13439850445815613,
+          "R": 0.2791797104658499,
+          "locked_error": 0.0,
+          "residual": 8.127141919812099e-16
+        }
+      ],
+      "calls": 2,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 16,
+      "topology": "path",
+      "rep": 1,
+      "mode": "quadratic-gradient",
+      "epochs": [
+        {
+          "rmse": 0.12094716922369467,
+          "R": 0.2791797104658499,
+          "locked_error": 0.0,
+          "residual": 3.3536889144318465e-07
+        },
+        {
+          "rmse": 0.13439875091385864,
+          "R": 0.2791797104658499,
+          "locked_error": 0.0,
+          "residual": 2.178170068955094e-07
+        }
+      ],
+      "calls": 608,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 16,
+      "topology": "path",
+      "rep": 1,
+      "mode": "D1-no-phase",
+      "epochs": [
+        {
+          "rmse": 0.21963352178933726,
+          "R": 0.2791797104658499,
+          "locked_error": 0.0,
+          "residual": 1.401249285467132e-07
+        },
+        {
+          "rmse": 0.2263930163367173,
+          "R": 0.2791797104658499,
+          "locked_error": 0.0,
+          "residual": 1.9158761315928913e-07
+        }
+      ],
+      "calls": 1030,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 16,
+      "topology": "path",
+      "rep": 1,
+      "mode": "D1",
+      "epochs": [
+        {
+          "rmse": 0.21968943680366038,
+          "R": 0.9329822079689468,
+          "locked_error": 0.0,
+          "residual": 0.05975767955684586
+        },
+        {
+          "rmse": 0.22629023728982833,
+          "R": 0.9862688088613882,
+          "locked_error": 0.0,
+          "residual": 0.02234545154038278
+        }
+      ],
+      "calls": 1004,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 16,
+      "topology": "path",
+      "rep": 2,
+      "mode": "quadratic-exact",
+      "epochs": [
+        {
+          "rmse": 0.33143645262357474,
+          "R": 0.0936185576538447,
+          "locked_error": 0.0,
+          "residual": 1.8226071389743558e-15
+        },
+        {
+          "rmse": 0.3112691175448517,
+          "R": 0.0936185576538447,
+          "locked_error": 0.0,
+          "residual": 1.436910136763438e-15
+        }
+      ],
+      "calls": 2,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 16,
+      "topology": "path",
+      "rep": 2,
+      "mode": "quadratic-gradient",
+      "epochs": [
+        {
+          "rmse": 0.33143642194145406,
+          "R": 0.0936185576538447,
+          "locked_error": 0.0,
+          "residual": 2.1505104659339859e-07
+        },
+        {
+          "rmse": 0.3112691166095278,
+          "R": 0.0936185576538447,
+          "locked_error": 0.0,
+          "residual": 9.711711650743643e-08
+        }
+      ],
+      "calls": 637,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 16,
+      "topology": "path",
+      "rep": 2,
+      "mode": "D1-no-phase",
+      "epochs": [
+        {
+          "rmse": 0.22086429295265306,
+          "R": 0.0936185576538447,
+          "locked_error": 0.0,
+          "residual": 3.5087777212633337e-07
+        },
+        {
+          "rmse": 0.22144022481616607,
+          "R": 0.0936185576538447,
+          "locked_error": 0.0,
+          "residual": 5.599533934299394e-07
+        }
+      ],
+      "calls": 1010,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 16,
+      "topology": "path",
+      "rep": 2,
+      "mode": "D1",
+      "epochs": [
+        {
+          "rmse": 0.22053919895681004,
+          "R": 0.9007233314792193,
+          "locked_error": 0.0,
+          "residual": 0.14984248525799979
+        },
+        {
+          "rmse": 0.22162943055314543,
+          "R": 0.9827313393735853,
+          "locked_error": 0.0,
+          "residual": 0.05445679257042411
+        }
+      ],
+      "calls": 966,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 16,
+      "topology": "path",
+      "rep": 3,
+      "mode": "quadratic-exact",
+      "epochs": [
+        {
+          "rmse": 0.3793951673949098,
+          "R": 0.10536667432854321,
+          "locked_error": 0.0,
+          "residual": 1.5589539612268782e-15
+        },
+        {
+          "rmse": 0.34794261731535236,
+          "R": 0.10536667432854321,
+          "locked_error": 0.0,
+          "residual": 9.26814798605756e-16
+        }
+      ],
+      "calls": 2,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 16,
+      "topology": "path",
+      "rep": 3,
+      "mode": "quadratic-gradient",
+      "epochs": [
+        {
+          "rmse": 0.3791282601721281,
+          "R": 0.10536667432854321,
+          "locked_error": 0.0,
+          "residual": 0.0003046175516613896
+        },
+        {
+          "rmse": 0.34793514436446293,
+          "R": 0.10536667432854321,
+          "locked_error": 0.0,
+          "residual": 8.598396011940125e-06
+        }
+      ],
+      "calls": 623,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 16,
+      "topology": "path",
+      "rep": 3,
+      "mode": "D1-no-phase",
+      "epochs": [
+        {
+          "rmse": 0.19640943197566577,
+          "R": 0.10536667432854321,
+          "locked_error": 0.0,
+          "residual": 2.390578794752983e-07
+        },
+        {
+          "rmse": 0.15140685340210217,
+          "R": 0.10536667432854321,
+          "locked_error": 0.0,
+          "residual": 5.739194496704479e-07
+        }
+      ],
+      "calls": 988,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 16,
+      "topology": "path",
+      "rep": 3,
+      "mode": "D1",
+      "epochs": [
+        {
+          "rmse": 0.1975810201193425,
+          "R": 0.9087153716543179,
+          "locked_error": 0.0,
+          "residual": 0.1418140680701684
+        },
+        {
+          "rmse": 0.15137774254559552,
+          "R": 0.9935806855821046,
+          "locked_error": 0.0,
+          "residual": 0.01589090594028638
+        }
+      ],
+      "calls": 949,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 16,
+      "topology": "cycle",
+      "rep": 0,
+      "mode": "quadratic-exact",
+      "epochs": [
+        {
+          "rmse": 0.1547068668289902,
+          "R": 0.09458777692895766,
+          "locked_error": 0.0,
+          "residual": 1.1590514177107388e-15
+        },
+        {
+          "rmse": 0.15087824658262575,
+          "R": 0.09458777692895766,
+          "locked_error": 0.0,
+          "residual": 9.120395673637549e-16
+        }
+      ],
+      "calls": 2,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 16,
+      "topology": "cycle",
+      "rep": 0,
+      "mode": "quadratic-gradient",
+      "epochs": [
+        {
+          "rmse": 0.15462317862626418,
+          "R": 0.09458777692895766,
+          "locked_error": 0.0,
+          "residual": 0.0001315756705775483
+        },
+        {
+          "rmse": 0.1508809466153736,
+          "R": 0.09458777692895766,
+          "locked_error": 0.0,
+          "residual": 5.033280450008765e-06
+        }
+      ],
+      "calls": 605,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 16,
+      "topology": "cycle",
+      "rep": 0,
+      "mode": "D1-no-phase",
+      "epochs": [
+        {
+          "rmse": 0.22813773630409623,
+          "R": 0.09458777692895766,
+          "locked_error": 0.0,
+          "residual": 4.6073808515350606e-07
+        },
+        {
+          "rmse": 0.26503352638811095,
+          "R": 0.09458777692895766,
+          "locked_error": 0.0,
+          "residual": 2.293167546983381e-07
+        }
+      ],
+      "calls": 925,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 16,
+      "topology": "cycle",
+      "rep": 0,
+      "mode": "D1",
+      "epochs": [
+        {
+          "rmse": 0.23300375939371626,
+          "R": 0.09061276072491048,
+          "locked_error": 0.0,
+          "residual": 0.021127399116485396
+        },
+        {
+          "rmse": 0.26771559438087894,
+          "R": 0.14221017725950016,
+          "locked_error": 0.0,
+          "residual": 0.00107385693612639
+        }
+      ],
+      "calls": 870,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 16,
+      "topology": "cycle",
+      "rep": 1,
+      "mode": "quadratic-exact",
+      "epochs": [
+        {
+          "rmse": 0.19926772872399362,
+          "R": 0.4342177927751344,
+          "locked_error": 0.0,
+          "residual": 8.202854117539979e-16
+        },
+        {
+          "rmse": 0.20902463835370455,
+          "R": 0.4342177927751344,
+          "locked_error": 0.0,
+          "residual": 7.9212029656202e-16
+        }
+      ],
+      "calls": 2,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 16,
+      "topology": "cycle",
+      "rep": 1,
+      "mode": "quadratic-gradient",
+      "epochs": [
+        {
+          "rmse": 0.19904054736654428,
+          "R": 0.4342177927751344,
+          "locked_error": 0.0,
+          "residual": 0.0005765014812689968
+        },
+        {
+          "rmse": 0.20903245468969575,
+          "R": 0.4342177927751344,
+          "locked_error": 0.0,
+          "residual": 1.9010616885056166e-05
+        }
+      ],
+      "calls": 657,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 16,
+      "topology": "cycle",
+      "rep": 1,
+      "mode": "D1-no-phase",
+      "epochs": [
+        {
+          "rmse": 0.19971619817220113,
+          "R": 0.4342177927751344,
+          "locked_error": 0.0,
+          "residual": 4.1387428049085845e-07
+        },
+        {
+          "rmse": 0.2499813945835084,
+          "R": 0.4342177927751344,
+          "locked_error": 0.0,
+          "residual": 1.626565705708925e-06
+        }
+      ],
+      "calls": 890,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 16,
+      "topology": "cycle",
+      "rep": 1,
+      "mode": "D1",
+      "epochs": [
+        {
+          "rmse": 0.1996695912492579,
+          "R": 0.9998822238198919,
+          "locked_error": 0.0,
+          "residual": 0.014261115172535142
+        },
+        {
+          "rmse": 0.24998039768830552,
+          "R": 0.9999998947686036,
+          "locked_error": 0.0,
+          "residual": 0.0004899651979449726
+        }
+      ],
+      "calls": 874,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 16,
+      "topology": "cycle",
+      "rep": 2,
+      "mode": "quadratic-exact",
+      "epochs": [
+        {
+          "rmse": 0.12918887425407324,
+          "R": 0.11591507703976414,
+          "locked_error": 0.0,
+          "residual": 9.907623739911894e-16
+        },
+        {
+          "rmse": 0.13508426978008575,
+          "R": 0.11591507703976414,
+          "locked_error": 0.0,
+          "residual": 8.087875045357957e-16
+        }
+      ],
+      "calls": 2,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 16,
+      "topology": "cycle",
+      "rep": 2,
+      "mode": "quadratic-gradient",
+      "epochs": [
+        {
+          "rmse": 0.12919084515028675,
+          "R": 0.11591507703976414,
+          "locked_error": 0.0,
+          "residual": 9.880294571664076e-06
+        },
+        {
+          "rmse": 0.13508299939203375,
+          "R": 0.11591507703976414,
+          "locked_error": 0.0,
+          "residual": 7.457532089255989e-06
+        }
+      ],
+      "calls": 617,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 16,
+      "topology": "cycle",
+      "rep": 2,
+      "mode": "D1-no-phase",
+      "epochs": [
+        {
+          "rmse": 0.18329619990755608,
+          "R": 0.11591507703976414,
+          "locked_error": 0.0,
+          "residual": 1.1408904839533048e-07
+        },
+        {
+          "rmse": 0.1281019412317834,
+          "R": 0.11591507703976414,
+          "locked_error": 0.0,
+          "residual": 5.156734190105308e-07
+        }
+      ],
+      "calls": 980,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 16,
+      "topology": "cycle",
+      "rep": 2,
+      "mode": "D1",
+      "epochs": [
+        {
+          "rmse": 0.18002910830037494,
+          "R": 0.21164615621405838,
+          "locked_error": 0.0,
+          "residual": 0.025318310828678654
+        },
+        {
+          "rmse": 0.12592464778275736,
+          "R": 0.11761565676063858,
+          "locked_error": 0.0,
+          "residual": 0.004365496359907183
+        }
+      ],
+      "calls": 946,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 16,
+      "topology": "cycle",
+      "rep": 3,
+      "mode": "quadratic-exact",
+      "epochs": [
+        {
+          "rmse": 0.2514921006433653,
+          "R": 0.20990809005856492,
+          "locked_error": 0.0,
+          "residual": 8.896248346600222e-16
+        },
+        {
+          "rmse": 0.25086191138923736,
+          "R": 0.20990809005856492,
+          "locked_error": 0.0,
+          "residual": 1.2920133613576855e-15
+        }
+      ],
+      "calls": 2,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 16,
+      "topology": "cycle",
+      "rep": 3,
+      "mode": "quadratic-gradient",
+      "epochs": [
+        {
+          "rmse": 0.25135833091843046,
+          "R": 0.20990809005856492,
+          "locked_error": 0.0,
+          "residual": 7.268846822872555e-05
+        },
+        {
+          "rmse": 0.2508625822667684,
+          "R": 0.20990809005856492,
+          "locked_error": 0.0,
+          "residual": 8.552149757180514e-07
+        }
+      ],
+      "calls": 652,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 16,
+      "topology": "cycle",
+      "rep": 3,
+      "mode": "D1-no-phase",
+      "epochs": [
+        {
+          "rmse": 0.23437074208651537,
+          "R": 0.20990809005856492,
+          "locked_error": 0.0,
+          "residual": 3.484835876302023e-07
+        },
+        {
+          "rmse": 0.25621840984009026,
+          "R": 0.20990809005856492,
+          "locked_error": 0.0,
+          "residual": 2.118673357742254e-07
+        }
+      ],
+      "calls": 960,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 16,
+      "topology": "cycle",
+      "rep": 3,
+      "mode": "D1",
+      "epochs": [
+        {
+          "rmse": 0.8449197960721975,
+          "R": 0.9998333153559266,
+          "locked_error": 0.0,
+          "residual": 0.007943303035142565
+        },
+        {
+          "rmse": 0.8418234600931817,
+          "R": 0.9999998815231134,
+          "locked_error": 0.0,
+          "residual": 0.0006106275589671759
+        }
+      ],
+      "calls": 936,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 16,
+      "topology": "complete",
+      "rep": 0,
+      "mode": "quadratic-exact",
+      "epochs": [
+        {
+          "rmse": 0.24303087645767849,
+          "R": 0.04224916412298434,
+          "locked_error": 0.0,
+          "residual": 2.616566175422687e-15
+        },
+        {
+          "rmse": 0.26081432465641,
+          "R": 0.04224916412298434,
+          "locked_error": 0.0,
+          "residual": 3.538588992621128e-15
+        }
+      ],
+      "calls": 2,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 16,
+      "topology": "complete",
+      "rep": 0,
+      "mode": "quadratic-gradient",
+      "epochs": [
+        {
+          "rmse": 0.24303087443966395,
+          "R": 0.04224916412298434,
+          "locked_error": 0.0,
+          "residual": 3.92973959475199e-07
+        },
+        {
+          "rmse": 0.2608143266748502,
+          "R": 0.04224916412298434,
+          "locked_error": 0.0,
+          "residual": 2.6541527871110753e-07
+        }
+      ],
+      "calls": 911,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 16,
+      "topology": "complete",
+      "rep": 0,
+      "mode": "D1-no-phase",
+      "epochs": [
+        {
+          "rmse": 0.24819894305315698,
+          "R": 0.04224916412298434,
+          "locked_error": 0.0,
+          "residual": 4.510064441159829e-07
+        },
+        {
+          "rmse": 0.26575182283915594,
+          "R": 0.04224916412298434,
+          "locked_error": 0.0,
+          "residual": 2.4219491428312294e-07
+        }
+      ],
+      "calls": 1144,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 16,
+      "topology": "complete",
+      "rep": 0,
+      "mode": "D1",
+      "epochs": [
+        {
+          "rmse": 0.2481989439528973,
+          "R": 1.0,
+          "locked_error": 0.0,
+          "residual": 1.893322592605693e-07
+        },
+        {
+          "rmse": 0.2657518228391559,
+          "R": 1.0,
+          "locked_error": 0.0,
+          "residual": 2.425140099757986e-07
+        }
+      ],
+      "calls": 1147,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 16,
+      "topology": "complete",
+      "rep": 1,
+      "mode": "quadratic-exact",
+      "epochs": [
+        {
+          "rmse": 0.23313525199277033,
+          "R": 0.22641353003579073,
+          "locked_error": 0.0,
+          "residual": 2.832199910702688e-15
+        },
+        {
+          "rmse": 0.30926567036308517,
+          "R": 0.22641353003579073,
+          "locked_error": 0.0,
+          "residual": 2.7810048896970225e-15
+        }
+      ],
+      "calls": 2,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 16,
+      "topology": "complete",
+      "rep": 1,
+      "mode": "quadratic-gradient",
+      "epochs": [
+        {
+          "rmse": 0.23313525284668962,
+          "R": 0.22641353003579073,
+          "locked_error": 0.0,
+          "residual": 2.251893317377034e-07
+        },
+        {
+          "rmse": 0.309265671898459,
+          "R": 0.22641353003579073,
+          "locked_error": 0.0,
+          "residual": 3.0225354386365897e-07
+        }
+      ],
+      "calls": 908,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 16,
+      "topology": "complete",
+      "rep": 1,
+      "mode": "D1-no-phase",
+      "epochs": [
+        {
+          "rmse": 0.23273245671518955,
+          "R": 0.22641353003579073,
+          "locked_error": 0.0,
+          "residual": 5.239187453088659e-07
+        },
+        {
+          "rmse": 0.3090345593260612,
+          "R": 0.22641353003579073,
+          "locked_error": 0.0,
+          "residual": 4.230533230774239e-07
+        }
+      ],
+      "calls": 1157,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 16,
+      "topology": "complete",
+      "rep": 1,
+      "mode": "D1",
+      "epochs": [
+        {
+          "rmse": 0.2327324567600941,
+          "R": 0.9999999999999998,
+          "locked_error": 0.0,
+          "residual": 1.3492342706146583e-06
+        },
+        {
+          "rmse": 0.30903455888374687,
+          "R": 0.9999999999999999,
+          "locked_error": 0.0,
+          "residual": 8.260077671910233e-07
+        }
+      ],
+      "calls": 1210,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 16,
+      "topology": "complete",
+      "rep": 2,
+      "mode": "quadratic-exact",
+      "epochs": [
+        {
+          "rmse": 0.19292911156469097,
+          "R": 0.289720713574427,
+          "locked_error": 0.0,
+          "residual": 6.535989812641989e-15
+        },
+        {
+          "rmse": 0.11799853469663688,
+          "R": 0.289720713574427,
+          "locked_error": 0.0,
+          "residual": 5.351971518572408e-15
+        }
+      ],
+      "calls": 2,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 16,
+      "topology": "complete",
+      "rep": 2,
+      "mode": "quadratic-gradient",
+      "epochs": [
+        {
+          "rmse": 0.19292911070830676,
+          "R": 0.289720713574427,
+          "locked_error": 0.0,
+          "residual": 4.801987576201646e-07
+        },
+        {
+          "rmse": 0.11799852881667611,
+          "R": 0.289720713574427,
+          "locked_error": 0.0,
+          "residual": 3.4400522414389455e-07
+        }
+      ],
+      "calls": 908,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 16,
+      "topology": "complete",
+      "rep": 2,
+      "mode": "D1-no-phase",
+      "epochs": [
+        {
+          "rmse": 0.20193008518437602,
+          "R": 0.289720713574427,
+          "locked_error": 0.0,
+          "residual": 2.980606045655817e-07
+        },
+        {
+          "rmse": 0.1209555616792786,
+          "R": 0.289720713574427,
+          "locked_error": 0.0,
+          "residual": 4.2594072098296144e-07
+        }
+      ],
+      "calls": 1146,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 16,
+      "topology": "complete",
+      "rep": 2,
+      "mode": "D1",
+      "epochs": [
+        {
+          "rmse": 0.2019300839481951,
+          "R": 0.9999999999999999,
+          "locked_error": 0.0,
+          "residual": 1.0356323766435684e-07
+        },
+        {
+          "rmse": 0.12095556329437684,
+          "R": 0.9999999999999999,
+          "locked_error": 0.0,
+          "residual": 5.375975579342184e-07
+        }
+      ],
+      "calls": 1189,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 16,
+      "topology": "complete",
+      "rep": 3,
+      "mode": "quadratic-exact",
+      "epochs": [
+        {
+          "rmse": 0.21800742790902788,
+          "R": 0.09652472554728386,
+          "locked_error": 0.0,
+          "residual": 5.817591861056556e-15
+        },
+        {
+          "rmse": 0.14187670370208474,
+          "R": 0.09652472554728386,
+          "locked_error": 0.0,
+          "residual": 4.0653225651420414e-15
+        }
+      ],
+      "calls": 2,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 16,
+      "topology": "complete",
+      "rep": 3,
+      "mode": "quadratic-gradient",
+      "epochs": [
+        {
+          "rmse": 0.21800742965651773,
+          "R": 0.09652472554728386,
+          "locked_error": 0.0,
+          "residual": 3.97292883955671e-07
+        },
+        {
+          "rmse": 0.14187670147439316,
+          "R": 0.09652472554728386,
+          "locked_error": 0.0,
+          "residual": 4.925786216233021e-07
+        }
+      ],
+      "calls": 909,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 16,
+      "topology": "complete",
+      "rep": 3,
+      "mode": "D1-no-phase",
+      "epochs": [
+        {
+          "rmse": 0.21489890591535216,
+          "R": 0.09652472554728386,
+          "locked_error": 0.0,
+          "residual": 5.424723459236037e-07
+        },
+        {
+          "rmse": 0.1316375742160555,
+          "R": 0.09652472554728386,
+          "locked_error": 0.0,
+          "residual": 3.1907535769994664e-07
+        }
+      ],
+      "calls": 1169,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 16,
+      "topology": "complete",
+      "rep": 3,
+      "mode": "D1",
+      "epochs": [
+        {
+          "rmse": 0.21489890316203492,
+          "R": 0.9999999999999999,
+          "locked_error": 0.0,
+          "residual": 5.195325916111837e-07
+        },
+        {
+          "rmse": 0.13163757581612548,
+          "R": 1.0,
+          "locked_error": 0.0,
+          "residual": 2.5636283241409376e-07
+        }
+      ],
+      "calls": 1195,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 32,
+      "topology": "path",
+      "rep": 0,
+      "mode": "quadratic-exact",
+      "epochs": [
+        {
+          "rmse": 0.12688101206487248,
+          "R": 0.23578429017066085,
+          "locked_error": 0.0,
+          "residual": 1.779556785893925e-15
+        },
+        {
+          "rmse": 0.12518187301439998,
+          "R": 0.23578429017066085,
+          "locked_error": 0.0,
+          "residual": 1.8395827007900893e-15
+        }
+      ],
+      "calls": 2,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 32,
+      "topology": "path",
+      "rep": 0,
+      "mode": "quadratic-gradient",
+      "epochs": [
+        {
+          "rmse": 0.12688694612312224,
+          "R": 0.23578429017066085,
+          "locked_error": 0.0,
+          "residual": 7.860584378947573e-05
+        },
+        {
+          "rmse": 0.12518346558081092,
+          "R": 0.23578429017066085,
+          "locked_error": 0.0,
+          "residual": 1.9025396942050967e-05
+        }
+      ],
+      "calls": 646,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 32,
+      "topology": "path",
+      "rep": 0,
+      "mode": "D1-no-phase",
+      "epochs": [
+        {
+          "rmse": 0.22069885698720662,
+          "R": 0.23578429017066085,
+          "locked_error": 0.0,
+          "residual": 2.0476520883982298e-07
+        },
+        {
+          "rmse": 0.22024147833330915,
+          "R": 0.23578429017066085,
+          "locked_error": 0.0,
+          "residual": 4.829349279113789e-07
+        }
+      ],
+      "calls": 1028,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 32,
+      "topology": "path",
+      "rep": 0,
+      "mode": "D1",
+      "epochs": [
+        {
+          "rmse": 0.4408949968274184,
+          "R": 0.8378641615440635,
+          "locked_error": 0.0,
+          "residual": 0.14667035105034543
+        },
+        {
+          "rmse": 0.4273293918907269,
+          "R": 0.9101344721436153,
+          "locked_error": 0.0,
+          "residual": 0.02696526416588604
+        }
+      ],
+      "calls": 992,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 32,
+      "topology": "path",
+      "rep": 1,
+      "mode": "quadratic-exact",
+      "epochs": [
+        {
+          "rmse": 0.11971598014705594,
+          "R": 0.10358549000807588,
+          "locked_error": 0.0,
+          "residual": 1.8693997195859466e-15
+        },
+        {
+          "rmse": 0.11933014315466349,
+          "R": 0.10358549000807588,
+          "locked_error": 0.0,
+          "residual": 1.1710853785218505e-15
+        }
+      ],
+      "calls": 2,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 32,
+      "topology": "path",
+      "rep": 1,
+      "mode": "quadratic-gradient",
+      "epochs": [
+        {
+          "rmse": 0.11970783747898105,
+          "R": 0.10358549000807588,
+          "locked_error": 0.0,
+          "residual": 0.00012841620495846615
+        },
+        {
+          "rmse": 0.11934238867830164,
+          "R": 0.10358549000807588,
+          "locked_error": 0.0,
+          "residual": 7.564642478363975e-05
+        }
+      ],
+      "calls": 609,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 32,
+      "topology": "path",
+      "rep": 1,
+      "mode": "D1-no-phase",
+      "epochs": [
+        {
+          "rmse": 0.20106187304027148,
+          "R": 0.10358549000807588,
+          "locked_error": 0.0,
+          "residual": 1.3436978276015607e-07
+        },
+        {
+          "rmse": 0.168820509667711,
+          "R": 0.10358549000807588,
+          "locked_error": 0.0,
+          "residual": 4.006763528850662e-07
+        }
+      ],
+      "calls": 1028,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 32,
+      "topology": "path",
+      "rep": 1,
+      "mode": "D1",
+      "epochs": [
+        {
+          "rmse": 0.6529072139332204,
+          "R": 0.7227069057961364,
+          "locked_error": 0.0,
+          "residual": 0.2992798911816444
+        },
+        {
+          "rmse": 0.6698149091055284,
+          "R": 0.9078846568709728,
+          "locked_error": 0.0,
+          "residual": 0.060893119459421434
+        }
+      ],
+      "calls": 1000,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 32,
+      "topology": "path",
+      "rep": 2,
+      "mode": "quadratic-exact",
+      "epochs": [
+        {
+          "rmse": 0.13812432265788024,
+          "R": 0.13545284915232478,
+          "locked_error": 0.0,
+          "residual": 2.2643718865059605e-15
+        },
+        {
+          "rmse": 0.13380862354850487,
+          "R": 0.13545284915232478,
+          "locked_error": 0.0,
+          "residual": 1.3063318623611452e-15
+        }
+      ],
+      "calls": 2,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 32,
+      "topology": "path",
+      "rep": 2,
+      "mode": "quadratic-gradient",
+      "epochs": [
+        {
+          "rmse": 0.13813522552656618,
+          "R": 0.13545284915232478,
+          "locked_error": 0.0,
+          "residual": 2.9885964246571338e-05
+        },
+        {
+          "rmse": 0.13376619796328304,
+          "R": 0.13545284915232478,
+          "locked_error": 0.0,
+          "residual": 0.000124972042384968
+        }
+      ],
+      "calls": 643,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 32,
+      "topology": "path",
+      "rep": 2,
+      "mode": "D1-no-phase",
+      "epochs": [
+        {
+          "rmse": 0.21005982798314923,
+          "R": 0.13545284915232478,
+          "locked_error": 0.0,
+          "residual": 5.367461490366337e-07
+        },
+        {
+          "rmse": 0.12880145714032662,
+          "R": 0.13545284915232478,
+          "locked_error": 0.0,
+          "residual": 3.8251860157178707e-07
+        }
+      ],
+      "calls": 1005,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 32,
+      "topology": "path",
+      "rep": 2,
+      "mode": "D1",
+      "epochs": [
+        {
+          "rmse": 0.5218284962916723,
+          "R": 0.5846113019089599,
+          "locked_error": 0.0,
+          "residual": 0.2755242533118758
+        },
+        {
+          "rmse": 0.4840688997466406,
+          "R": 0.7845658352185396,
+          "locked_error": 0.0,
+          "residual": 0.0961921727877343
+        }
+      ],
+      "calls": 960,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 32,
+      "topology": "path",
+      "rep": 3,
+      "mode": "quadratic-exact",
+      "epochs": [
+        {
+          "rmse": 0.13750738295092754,
+          "R": 0.08315495440645358,
+          "locked_error": 0.0,
+          "residual": 2.045456720328844e-15
+        },
+        {
+          "rmse": 0.13324464904430983,
+          "R": 0.08315495440645358,
+          "locked_error": 0.0,
+          "residual": 2.2163133937790197e-15
+        }
+      ],
+      "calls": 2,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 32,
+      "topology": "path",
+      "rep": 3,
+      "mode": "quadratic-gradient",
+      "epochs": [
+        {
+          "rmse": 0.1375169242498624,
+          "R": 0.08315495440645358,
+          "locked_error": 0.0,
+          "residual": 2.1058395084088445e-05
+        },
+        {
+          "rmse": 0.13324230775131138,
+          "R": 0.08315495440645358,
+          "locked_error": 0.0,
+          "residual": 1.983984247362658e-05
+        }
+      ],
+      "calls": 607,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 32,
+      "topology": "path",
+      "rep": 3,
+      "mode": "D1-no-phase",
+      "epochs": [
+        {
+          "rmse": 0.21074375109909824,
+          "R": 0.08315495440645358,
+          "locked_error": 0.0,
+          "residual": 1.7304858659924056e-07
+        },
+        {
+          "rmse": 0.2516204152860469,
+          "R": 0.08315495440645358,
+          "locked_error": 0.0,
+          "residual": 2.235494087846592e-07
+        }
+      ],
+      "calls": 1050,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 32,
+      "topology": "path",
+      "rep": 3,
+      "mode": "D1",
+      "epochs": [
+        {
+          "rmse": 0.2110911471701266,
+          "R": 0.3866382215947909,
+          "locked_error": 0.0,
+          "residual": 0.1302033491274355
+        },
+        {
+          "rmse": 0.2488637725591753,
+          "R": 0.19272290808587503,
+          "locked_error": 0.0,
+          "residual": 0.10666388867083453
+        }
+      ],
+      "calls": 1025,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 32,
+      "topology": "cycle",
+      "rep": 0,
+      "mode": "quadratic-exact",
+      "epochs": [
+        {
+          "rmse": 0.1594152713567193,
+          "R": 0.03378627726432279,
+          "locked_error": 0.0,
+          "residual": 1.4267403641290687e-15
+        },
+        {
+          "rmse": 0.162130652899119,
+          "R": 0.03378627726432279,
+          "locked_error": 0.0,
+          "residual": 1.7284714513446994e-15
+        }
+      ],
+      "calls": 2,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 32,
+      "topology": "cycle",
+      "rep": 0,
+      "mode": "quadratic-gradient",
+      "epochs": [
+        {
+          "rmse": 0.15941441904149467,
+          "R": 0.03378627726432279,
+          "locked_error": 0.0,
+          "residual": 5.8543141620079845e-06
+        },
+        {
+          "rmse": 0.16213113964089945,
+          "R": 0.03378627726432279,
+          "locked_error": 0.0,
+          "residual": 2.9939895884578696e-06
+        }
+      ],
+      "calls": 654,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 32,
+      "topology": "cycle",
+      "rep": 0,
+      "mode": "D1-no-phase",
+      "epochs": [
+        {
+          "rmse": 0.2054238013496145,
+          "R": 0.03378627726432279,
+          "locked_error": 0.0,
+          "residual": 4.310718818911705e-07
+        },
+        {
+          "rmse": 0.26217589443282424,
+          "R": 0.03378627726432279,
+          "locked_error": 0.0,
+          "residual": 3.922320397145109e-07
+        }
+      ],
+      "calls": 1051,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 32,
+      "topology": "cycle",
+      "rep": 0,
+      "mode": "D1",
+      "epochs": [
+        {
+          "rmse": 0.20504818194559377,
+          "R": 0.33793653713527405,
+          "locked_error": 0.0,
+          "residual": 0.14192662714324816
+        },
+        {
+          "rmse": 0.26261310650972725,
+          "R": 0.1830312712274191,
+          "locked_error": 0.0,
+          "residual": 0.07304799638290702
+        }
+      ],
+      "calls": 1024,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 32,
+      "topology": "cycle",
+      "rep": 1,
+      "mode": "quadratic-exact",
+      "epochs": [
+        {
+          "rmse": 0.17840708457758606,
+          "R": 0.05136199416230365,
+          "locked_error": 0.0,
+          "residual": 1.4940827091673839e-15
+        },
+        {
+          "rmse": 0.18616173411439363,
+          "R": 0.05136199416230365,
+          "locked_error": 0.0,
+          "residual": 2.5102810418107987e-15
+        }
+      ],
+      "calls": 2,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 32,
+      "topology": "cycle",
+      "rep": 1,
+      "mode": "quadratic-gradient",
+      "epochs": [
+        {
+          "rmse": 0.1802626979982245,
+          "R": 0.05136199416230365,
+          "locked_error": 0.0,
+          "residual": 0.0022593447033297125
+        },
+        {
+          "rmse": 0.18665319649263695,
+          "R": 0.05136199416230365,
+          "locked_error": 0.0,
+          "residual": 0.0005747196024621528
+        }
+      ],
+      "calls": 633,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 32,
+      "topology": "cycle",
+      "rep": 1,
+      "mode": "D1-no-phase",
+      "epochs": [
+        {
+          "rmse": 0.21829529109752338,
+          "R": 0.05136199416230365,
+          "locked_error": 0.0,
+          "residual": 4.4944404463648775e-07
+        },
+        {
+          "rmse": 0.2522951221417372,
+          "R": 0.05136199416230365,
+          "locked_error": 0.0,
+          "residual": 2.2621557268311683e-07
+        }
+      ],
+      "calls": 1057,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 32,
+      "topology": "cycle",
+      "rep": 1,
+      "mode": "D1",
+      "epochs": [
+        {
+          "rmse": 0.4170385013399182,
+          "R": 0.2253747022287872,
+          "locked_error": 0.0,
+          "residual": 0.10224559392357718
+        },
+        {
+          "rmse": 0.40796366930740746,
+          "R": 0.11776368534107844,
+          "locked_error": 0.0,
+          "residual": 0.06341756508662023
+        }
+      ],
+      "calls": 1029,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 32,
+      "topology": "cycle",
+      "rep": 2,
+      "mode": "quadratic-exact",
+      "epochs": [
+        {
+          "rmse": 0.12268396495834578,
+          "R": 0.09319029619944784,
+          "locked_error": 0.0,
+          "residual": 2.2438420564395763e-15
+        },
+        {
+          "rmse": 0.12211411696669901,
+          "R": 0.09319029619944784,
+          "locked_error": 0.0,
+          "residual": 1.847098390094716e-15
+        }
+      ],
+      "calls": 2,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 32,
+      "topology": "cycle",
+      "rep": 2,
+      "mode": "quadratic-gradient",
+      "epochs": [
+        {
+          "rmse": 0.12261831902916655,
+          "R": 0.09319029619944784,
+          "locked_error": 0.0,
+          "residual": 0.0006936081999797232
+        },
+        {
+          "rmse": 0.12213394385590255,
+          "R": 0.09319029619944784,
+          "locked_error": 0.0,
+          "residual": 0.00010784435026963925
+        }
+      ],
+      "calls": 606,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 32,
+      "topology": "cycle",
+      "rep": 2,
+      "mode": "D1-no-phase",
+      "epochs": [
+        {
+          "rmse": 0.19713509806484752,
+          "R": 0.09319029619944784,
+          "locked_error": 0.0,
+          "residual": 1.5325042836809055e-07
+        },
+        {
+          "rmse": 0.2667755744174486,
+          "R": 0.09319029619944784,
+          "locked_error": 0.0,
+          "residual": 3.4546617435942697e-07
+        }
+      ],
+      "calls": 1043,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 32,
+      "topology": "cycle",
+      "rep": 2,
+      "mode": "D1",
+      "epochs": [
+        {
+          "rmse": 0.1996545596928703,
+          "R": 0.24358300890076526,
+          "locked_error": 0.0,
+          "residual": 0.09652008094631308
+        },
+        {
+          "rmse": 0.26766938426990416,
+          "R": 0.17111008340156486,
+          "locked_error": 0.0,
+          "residual": 0.08366760958867171
+        }
+      ],
+      "calls": 1012,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 32,
+      "topology": "cycle",
+      "rep": 3,
+      "mode": "quadratic-exact",
+      "epochs": [
+        {
+          "rmse": 0.12779279343422242,
+          "R": 0.20821939441023807,
+          "locked_error": 0.0,
+          "residual": 2.0134176774371107e-15
+        },
+        {
+          "rmse": 0.12925421504585446,
+          "R": 0.20821939441023807,
+          "locked_error": 0.0,
+          "residual": 1.8006866509326477e-15
+        }
+      ],
+      "calls": 2,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 32,
+      "topology": "cycle",
+      "rep": 3,
+      "mode": "quadratic-gradient",
+      "epochs": [
+        {
+          "rmse": 0.1277966729356152,
+          "R": 0.20821939441023807,
+          "locked_error": 0.0,
+          "residual": 8.313913682149258e-05
+        },
+        {
+          "rmse": 0.12925468900680234,
+          "R": 0.20821939441023807,
+          "locked_error": 0.0,
+          "residual": 2.1550461378425103e-06
+        }
+      ],
+      "calls": 652,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 32,
+      "topology": "cycle",
+      "rep": 3,
+      "mode": "D1-no-phase",
+      "epochs": [
+        {
+          "rmse": 0.22208166570962748,
+          "R": 0.20821939441023807,
+          "locked_error": 0.0,
+          "residual": 1.2817119561917114e-07
+        },
+        {
+          "rmse": 0.2929862737334434,
+          "R": 0.20821939441023807,
+          "locked_error": 0.0,
+          "residual": 1.9028617188344978e-07
+        }
+      ],
+      "calls": 998,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 32,
+      "topology": "cycle",
+      "rep": 3,
+      "mode": "D1",
+      "epochs": [
+        {
+          "rmse": 0.22229884127977928,
+          "R": 0.9518013071387569,
+          "locked_error": 0.0,
+          "residual": 0.102125905094905
+        },
+        {
+          "rmse": 0.2929772026010296,
+          "R": 0.9945650644715017,
+          "locked_error": 0.0,
+          "residual": 0.04702420889237547
+        }
+      ],
+      "calls": 962,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 32,
+      "topology": "complete",
+      "rep": 0,
+      "mode": "quadratic-exact",
+      "epochs": [
+        {
+          "rmse": 0.22492942054780102,
+          "R": 0.3665105206064187,
+          "locked_error": 0.0,
+          "residual": 1.9455120761210155e-14
+        },
+        {
+          "rmse": 0.3134581617736244,
+          "R": 0.3665105206064187,
+          "locked_error": 0.0,
+          "residual": 1.5139371873346724e-14
+        }
+      ],
+      "calls": 2,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 32,
+      "topology": "complete",
+      "rep": 0,
+      "mode": "quadratic-gradient",
+      "epochs": [
+        {
+          "rmse": 0.22492942109970077,
+          "R": 0.3665105206064187,
+          "locked_error": 0.0,
+          "residual": 1.8838647488340799e-07
+        },
+        {
+          "rmse": 0.3134581622848808,
+          "R": 0.3665105206064187,
+          "locked_error": 0.0,
+          "residual": 4.855463902428714e-07
+        }
+      ],
+      "calls": 1143,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 32,
+      "topology": "complete",
+      "rep": 0,
+      "mode": "D1-no-phase",
+      "epochs": [
+        {
+          "rmse": 0.2245671998384195,
+          "R": 0.3665105206064187,
+          "locked_error": 0.0,
+          "residual": 6.969300667958853e-07
+        },
+        {
+          "rmse": 0.3146926426350297,
+          "R": 0.3665105206064187,
+          "locked_error": 0.0,
+          "residual": 4.888646704025954e-07
+        }
+      ],
+      "calls": 1215,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 32,
+      "topology": "complete",
+      "rep": 0,
+      "mode": "D1",
+      "epochs": [
+        {
+          "rmse": 0.2245672008090701,
+          "R": 1.0,
+          "locked_error": 0.0,
+          "residual": 7.581535647128439e-07
+        },
+        {
+          "rmse": 0.3146926419406685,
+          "R": 1.0000000000000002,
+          "locked_error": 0.0,
+          "residual": 1.027467505346161e-06
+        }
+      ],
+      "calls": 1516,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 32,
+      "topology": "complete",
+      "rep": 1,
+      "mode": "quadratic-exact",
+      "epochs": [
+        {
+          "rmse": 0.2323224048344074,
+          "R": 0.14011441742018102,
+          "locked_error": 0.0,
+          "residual": 1.4388701233353925e-14
+        },
+        {
+          "rmse": 0.3159055844659543,
+          "R": 0.14011441742018102,
+          "locked_error": 0.0,
+          "residual": 2.0470104472168577e-14
+        }
+      ],
+      "calls": 2,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 32,
+      "topology": "complete",
+      "rep": 1,
+      "mode": "quadratic-gradient",
+      "epochs": [
+        {
+          "rmse": 0.2323224048456298,
+          "R": 0.14011441742018102,
+          "locked_error": 0.0,
+          "residual": 2.5937951128465936e-07
+        },
+        {
+          "rmse": 0.3159055849541731,
+          "R": 0.14011441742018102,
+          "locked_error": 0.0,
+          "residual": 4.415542285674757e-07
+        }
+      ],
+      "calls": 1143,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 32,
+      "topology": "complete",
+      "rep": 1,
+      "mode": "D1-no-phase",
+      "epochs": [
+        {
+          "rmse": 0.23432786986022622,
+          "R": 0.14011441742018102,
+          "locked_error": 0.0,
+          "residual": 7.839489989015509e-07
+        },
+        {
+          "rmse": 0.3182494903964482,
+          "R": 0.14011441742018102,
+          "locked_error": 0.0,
+          "residual": 5.796399780634528e-07
+        }
+      ],
+      "calls": 1217,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 32,
+      "topology": "complete",
+      "rep": 1,
+      "mode": "D1",
+      "epochs": [
+        {
+          "rmse": 0.2343278709665968,
+          "R": 0.9999999999999999,
+          "locked_error": 0.0,
+          "residual": 1.107111810891676e-06
+        },
+        {
+          "rmse": 0.3182494894246491,
+          "R": 1.0,
+          "locked_error": 0.0,
+          "residual": 2.6963188411435264e-07
+        }
+      ],
+      "calls": 1505,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 32,
+      "topology": "complete",
+      "rep": 2,
+      "mode": "quadratic-exact",
+      "epochs": [
+        {
+          "rmse": 0.22594539485833054,
+          "R": 0.2654880966324196,
+          "locked_error": 0.0,
+          "residual": 1.484384800974815e-14
+        },
+        {
+          "rmse": 0.13022046778447843,
+          "R": 0.2654880966324196,
+          "locked_error": 0.0,
+          "residual": 1.50107484861005e-14
+        }
+      ],
+      "calls": 2,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 32,
+      "topology": "complete",
+      "rep": 2,
+      "mode": "quadratic-gradient",
+      "epochs": [
+        {
+          "rmse": 0.22594539598355473,
+          "R": 0.2654880966324196,
+          "locked_error": 0.0,
+          "residual": 2.6717258033664596e-07
+        },
+        {
+          "rmse": 0.13022046659341308,
+          "R": 0.2654880966324196,
+          "locked_error": 0.0,
+          "residual": 3.9144447931785754e-07
+        }
+      ],
+      "calls": 1143,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 32,
+      "topology": "complete",
+      "rep": 2,
+      "mode": "D1-no-phase",
+      "epochs": [
+        {
+          "rmse": 0.22686767546542208,
+          "R": 0.2654880966324196,
+          "locked_error": 0.0,
+          "residual": 7.413323714034435e-07
+        },
+        {
+          "rmse": 0.130367179535478,
+          "R": 0.2654880966324196,
+          "locked_error": 0.0,
+          "residual": 6.305577453493306e-07
+        }
+      ],
+      "calls": 1215,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 32,
+      "topology": "complete",
+      "rep": 2,
+      "mode": "D1",
+      "epochs": [
+        {
+          "rmse": 0.22686767456325047,
+          "R": 1.0,
+          "locked_error": 0.0,
+          "residual": 8.453351260653262e-07
+        },
+        {
+          "rmse": 0.13036718057454927,
+          "R": 1.0,
+          "locked_error": 0.0,
+          "residual": 3.2117698309567114e-07
+        }
+      ],
+      "calls": 1487,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 32,
+      "topology": "complete",
+      "rep": 3,
+      "mode": "quadratic-exact",
+      "epochs": [
+        {
+          "rmse": 0.24925790989003987,
+          "R": 0.08290984010514692,
+          "locked_error": 0.0,
+          "residual": 1.3095260257425282e-14
+        },
+        {
+          "rmse": 0.2242681821458456,
+          "R": 0.08290984010514692,
+          "locked_error": 0.0,
+          "residual": 1.0850381508375535e-14
+        }
+      ],
+      "calls": 2,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 32,
+      "topology": "complete",
+      "rep": 3,
+      "mode": "quadratic-gradient",
+      "epochs": [
+        {
+          "rmse": 0.24925790982631238,
+          "R": 0.08290984010514692,
+          "locked_error": 0.0,
+          "residual": 2.9227221645065684e-07
+        },
+        {
+          "rmse": 0.2242681818463884,
+          "R": 0.08290984010514692,
+          "locked_error": 0.0,
+          "residual": 2.9233162933079305e-07
+        }
+      ],
+      "calls": 1143,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 32,
+      "topology": "complete",
+      "rep": 3,
+      "mode": "D1-no-phase",
+      "epochs": [
+        {
+          "rmse": 0.23662914771338567,
+          "R": 0.08290984010514692,
+          "locked_error": 0.0,
+          "residual": 1.1537753411620573e-07
+        },
+        {
+          "rmse": 0.21806199795939385,
+          "R": 0.08290984010514692,
+          "locked_error": 0.0,
+          "residual": 5.175848047909619e-07
+        }
+      ],
+      "calls": 1209,
+      "violations": 0,
+      "increases": 0
+    },
+    {
+      "n": 32,
+      "topology": "complete",
+      "rep": 3,
+      "mode": "D1",
+      "epochs": [
+        {
+          "rmse": 0.23662914785269362,
+          "R": 1.0,
+          "locked_error": 0.0,
+          "residual": 7.154200782124598e-07
+        },
+        {
+          "rmse": 0.21806199888144956,
+          "R": 1.0,
+          "locked_error": 0.0,
+          "residual": 3.35870042009748e-07
+        }
+      ],
+      "calls": 1399,
+      "violations": 0,
+      "increases": 0
+    }
+  ]
+}
