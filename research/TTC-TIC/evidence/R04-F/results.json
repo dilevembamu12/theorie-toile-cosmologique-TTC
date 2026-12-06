@@ -1,0 +1,52 @@
+[
+  {
+    "method": "cached",
+    "cases": 960,
+    "unsafe": 150,
+    "blocked": 0,
+    "allowed": 480,
+    "valid": 330,
+    "invalid": 630,
+    "meanRefresh": 0
+  },
+  {
+    "method": "ttl2",
+    "cases": 960,
+    "unsafe": 5,
+    "blocked": 216,
+    "allowed": 119,
+    "valid": 330,
+    "invalid": 630,
+    "meanRefresh": 0
+  },
+  {
+    "method": "periodic3",
+    "cases": 960,
+    "unsafe": 51,
+    "blocked": 0,
+    "allowed": 381,
+    "valid": 330,
+    "invalid": 630,
+    "meanRefresh": 2.1875
+  },
+  {
+    "method": "periodic5",
+    "cases": 960,
+    "unsafe": 80,
+    "blocked": 0,
+    "allowed": 410,
+    "valid": 330,
+    "invalid": 630,
+    "meanRefresh": 1.125
+  },
+  {
+    "method": "atomic",
+    "cases": 960,
+    "unsafe": 0,
+    "blocked": 0,
+    "allowed": 330,
+    "valid": 330,
+    "invalid": 630,
+    "meanRefresh": 1
+  }
+]
