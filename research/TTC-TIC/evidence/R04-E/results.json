@@ -1,0 +1,44 @@
+[
+  {
+    "method": "hard",
+    "cases": 990,
+    "violations": 0,
+    "meanLoss": 5.166666666666667
+  },
+  {
+    "method": "optimistic",
+    "cases": 990,
+    "violations": 660,
+    "meanLoss": 2.8333333333333335
+  },
+  {
+    "method": "penalty_0",
+    "cases": 990,
+    "violations": 770,
+    "meanLoss": 0
+  },
+  {
+    "method": "penalty_1",
+    "cases": 990,
+    "violations": 704,
+    "meanLoss": 0.06666666666666667
+  },
+  {
+    "method": "penalty_2",
+    "cases": 990,
+    "violations": 638,
+    "meanLoss": 0.2
+  },
+  {
+    "method": "penalty_5",
+    "cases": 990,
+    "violations": 440,
+    "meanLoss": 1
+  },
+  {
+    "method": "penalty_20",
+    "cases": 990,
+    "violations": 0,
+    "meanLoss": 5.166666666666667
+  }
+]
