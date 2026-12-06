@@ -1,0 +1,143 @@
+{
+  "date": "2026-12-06",
+  "parent": "2123a0af0ab2e9229cb34b33ce8f486b6c9ac16c",
+  "method": "11 targeted web queries in two batches; publisher/arXiv notices and indexed extracts; not direct systematic index export",
+  "queries": [
+    "site.arxiv.org nonlinear cellular sheaf diffusion Hansen Ghrist nonlinear Laplacians",
+    "site.arxiv.org synchronization multi agent systems directed graphs consensus Olfati Saber Murray",
+    "site.arxiv.org paraconsistent multi context systems inconsistency management Brewka",
+    "site.arxiv.org active inference multi agent systems collective intelligence",
+    "contextual intelligence mathematical computational theory context reasoning formal models contextual intelligence",
+    "nonlinear sheaf Laplacian diffusion Hansen Ghrist nonlinear opinion dynamics sheaves arxiv",
+    "paraconsistent logic four valued Belnap information logic bilattice Fitting",
+    "control barrier functions safety critical systems Ames 2019 arxiv",
+    "contextual reasoning Giunchiglia 1993 formal context local models semantics Ghidini Giunchiglia 2001",
+    "site:arxiv.org \"Revisiting LLMs as Context Engineers\"",
+    "site:arxiv.org \"Agent Retrieval Bench\" coding agents"
+  ],
+  "records": [
+    {
+      "id": "A26",
+      "year": 2004,
+      "authors": "Olfati-Saber and Murray",
+      "title": "Consensus Problems in Networks of Agents With Switching Topology and Time-Delays",
+      "url": "https://doi.org/10.1109/TAC.2004.834113",
+      "family": "Q3",
+      "hypotheses": "H02",
+      "extraction": "Consensus with switching topology and delays; non-phase baseline",
+      "reading": "abstract or indexed extract",
+      "status": "provisional include",
+      "full_text_review": false
+    },
+    {
+      "id": "A27",
+      "year": 2007,
+      "authors": "Olfati-Saber, Fax and Murray",
+      "title": "Consensus and Cooperation in Networked Multi-Agent Systems",
+      "url": "https://doi.org/10.1109/JPROC.2006.887293",
+      "family": "Q3",
+      "hypotheses": "H02",
+      "extraction": "Distributed consensus and robustness",
+      "reading": "abstract or indexed extract",
+      "status": "provisional include",
+      "full_text_review": false
+    },
+    {
+      "id": "A28",
+      "year": 2021,
+      "authors": "Kaufmann, Gupta and Taylor",
+      "title": "An Active Inference Model of Collective Intelligence",
+      "url": "https://doi.org/10.3390/e23070830",
+      "family": "Q5",
+      "hypotheses": "H02/H04",
+      "extraction": "Local and global goal alignment in simulated agents",
+      "reading": "abstract or indexed extract",
+      "status": "provisional include",
+      "full_text_review": false
+    },
+    {
+      "id": "A29",
+      "year": 2025,
+      "authors": "Maisto, Nuzzi and Pezzulo",
+      "title": "What the flock knows that the birds do not: exploring the emergence of joint agency in multi-agent active inference",
+      "url": "https://arxiv.org/abs/2511.10835",
+      "family": "Q5",
+      "hypotheses": "H02/H04",
+      "extraction": "Collective information and joint agency; preprint consulted",
+      "reading": "abstract or indexed extract",
+      "status": "provisional include",
+      "full_text_review": false
+    },
+    {
+      "id": "A30",
+      "year": 2011,
+      "authors": "Brewka, Eiter, Fink and Weinzierl",
+      "title": "Managed Multi-Context Systems",
+      "url": "https://ijcai.org/proceedings/2011/138",
+      "family": "Q1/Q5",
+      "hypotheses": "H01/H03",
+      "extraction": "Bridge rules with arbitrary knowledge revision operations",
+      "reading": "abstract or indexed extract",
+      "status": "provisional include",
+      "full_text_review": false
+    },
+    {
+      "id": "A31",
+      "year": 2001,
+      "authors": "Ghidini and Giunchiglia",
+      "title": "Local Models Semantics, or contextual reasoning=locality+compatibility",
+      "url": "https://doi.org/10.1016/S0004-3702(01)00064-9",
+      "family": "Q1/Q7",
+      "hypotheses": "H01/H03",
+      "extraction": "Local reasoning plus compatibility; primary comparator",
+      "reading": "abstract or indexed extract",
+      "status": "provisional include",
+      "full_text_review": false
+    },
+    {
+      "id": "A32",
+      "year": 2026,
+      "authors": "Bosca and Ghrist",
+      "title": "Selective Adaptation of Beliefs and Communication on Cellular Sheaves",
+      "url": "https://arxiv.org/abs/2601.22431",
+      "family": "Q2",
+      "hypotheses": "H01/H02",
+      "extraction": "Clamped directions, selective adaptation, nondegenerate equilibria; preprint consulted",
+      "reading": "abstract or indexed extract",
+      "status": "provisional include",
+      "full_text_review": false
+    },
+    {
+      "id": "A33",
+      "year": 2026,
+      "authors": "Venkatesh and Cui",
+      "title": "Do Agent Societies Develop Intellectual Elites? The Hidden Power Laws of Collective Cognition in LLM Multi-Agent Systems",
+      "url": "https://arxiv.org/abs/2604.02674",
+      "family": "Q3/Q6",
+      "hypotheses": "H02/H04",
+      "extraction": "Coordination cascades and deficit-triggered integration; preprint consulted",
+      "reading": "abstract or indexed extract",
+      "status": "provisional include",
+      "full_text_review": false
+    }
+  ],
+  "rechecked": [
+    "A08 spectral sheaf theory",
+    "A09 opinion dynamics: nonlinear edge potentials already described, indexed page 18; no novelty claim",
+    "A16 control barrier functions",
+    "A23 arXiv title/date confirmed; A25 not reverified this batch"
+  ],
+  "counts": {
+    "new": 8,
+    "previous_registry": 25,
+    "registry_total": 33,
+    "systematic_indexes_completed": 0
+  },
+  "limitations": [
+    "No full index exports; no global deduplication or independent screening",
+    "Q7 contextual intelligence search not exhaustive; Belnap primary bibliography still due",
+    "No full text or experimental validation",
+    "Exact per-query result counts unavailable"
+  ],
+  "next": "R01.D.03: direct index collection with logged pagination and raw exports; prioritize arXiv/OpenAlex/Crossref; do not close R01 before critical synthesis"
+}
