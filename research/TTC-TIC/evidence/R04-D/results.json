@@ -1,0 +1,5160 @@
+{
+  "summary": [
+    {
+      "n": 3,
+      "cases": 27,
+      "compatible": 7,
+      "meanTree": 2,
+      "meanGlobal": 0.666666666666667,
+      "meanDiscrete": 1.1111111111111112
+    },
+    {
+      "n": 4,
+      "cases": 81,
+      "compatible": 19,
+      "meanTree": 2.6666666666666665,
+      "meanGlobal": 0.6666666666666666,
+      "meanDiscrete": 1.2839506172839505
+    },
+    {
+      "n": 5,
+      "cases": 243,
+      "compatible": 51,
+      "meanTree": 3.3333333333333335,
+      "meanGlobal": 0.666666666666667,
+      "meanDiscrete": 1.440329218106996
+    }
+  ],
+  "rows": [
+    {
+      "n": 3,
+      "b": [
+        -1,
+        -1,
+        -1
+      ],
+      "sum": -3,
+      "treeLoss": 9,
+      "globalLoss": 3,
+      "discrete": 3,
+      "compatible": false
+    },
+    {
+      "n": 3,
+      "b": [
+        -1,
+        -1,
+        0
+      ],
+      "sum": -2,
+      "treeLoss": 4,
+      "globalLoss": 1.3333333333333333,
+      "discrete": 2,
+      "compatible": false
+    },
+    {
+      "n": 3,
+      "b": [
+        -1,
+        -1,
+        1
+      ],
+      "sum": -1,
+      "treeLoss": 1,
+      "globalLoss": 0.33333333333333337,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 3,
+      "b": [
+        -1,
+        0,
+        -1
+      ],
+      "sum": -2,
+      "treeLoss": 4,
+      "globalLoss": 1.3333333333333335,
+      "discrete": 2,
+      "compatible": false
+    },
+    {
+      "n": 3,
+      "b": [
+        -1,
+        0,
+        0
+      ],
+      "sum": -1,
+      "treeLoss": 1,
+      "globalLoss": 0.3333333333333333,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 3,
+      "b": [
+        -1,
+        0,
+        1
+      ],
+      "sum": 0,
+      "treeLoss": 0,
+      "globalLoss": 0,
+      "discrete": 0,
+      "compatible": true
+    },
+    {
+      "n": 3,
+      "b": [
+        -1,
+        1,
+        -1
+      ],
+      "sum": -1,
+      "treeLoss": 1,
+      "globalLoss": 0.33333333333333337,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 3,
+      "b": [
+        -1,
+        1,
+        0
+      ],
+      "sum": 0,
+      "treeLoss": 0,
+      "globalLoss": 0,
+      "discrete": 0,
+      "compatible": true
+    },
+    {
+      "n": 3,
+      "b": [
+        -1,
+        1,
+        1
+      ],
+      "sum": 1,
+      "treeLoss": 1,
+      "globalLoss": 0.33333333333333337,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 3,
+      "b": [
+        0,
+        -1,
+        -1
+      ],
+      "sum": -2,
+      "treeLoss": 4,
+      "globalLoss": 1.3333333333333335,
+      "discrete": 2,
+      "compatible": false
+    },
+    {
+      "n": 3,
+      "b": [
+        0,
+        -1,
+        0
+      ],
+      "sum": -1,
+      "treeLoss": 1,
+      "globalLoss": 0.3333333333333333,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 3,
+      "b": [
+        0,
+        -1,
+        1
+      ],
+      "sum": 0,
+      "treeLoss": 0,
+      "globalLoss": 0,
+      "discrete": 0,
+      "compatible": true
+    },
+    {
+      "n": 3,
+      "b": [
+        0,
+        0,
+        -1
+      ],
+      "sum": -1,
+      "treeLoss": 1,
+      "globalLoss": 0.33333333333333337,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 3,
+      "b": [
+        0,
+        0,
+        0
+      ],
+      "sum": 0,
+      "treeLoss": 0,
+      "globalLoss": 0,
+      "discrete": 0,
+      "compatible": true
+    },
+    {
+      "n": 3,
+      "b": [
+        0,
+        0,
+        1
+      ],
+      "sum": 1,
+      "treeLoss": 1,
+      "globalLoss": 0.33333333333333337,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 3,
+      "b": [
+        0,
+        1,
+        -1
+      ],
+      "sum": 0,
+      "treeLoss": 0,
+      "globalLoss": 0,
+      "discrete": 0,
+      "compatible": true
+    },
+    {
+      "n": 3,
+      "b": [
+        0,
+        1,
+        0
+      ],
+      "sum": 1,
+      "treeLoss": 1,
+      "globalLoss": 0.3333333333333333,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 3,
+      "b": [
+        0,
+        1,
+        1
+      ],
+      "sum": 2,
+      "treeLoss": 4,
+      "globalLoss": 1.3333333333333335,
+      "discrete": 2,
+      "compatible": false
+    },
+    {
+      "n": 3,
+      "b": [
+        1,
+        -1,
+        -1
+      ],
+      "sum": -1,
+      "treeLoss": 1,
+      "globalLoss": 0.33333333333333337,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 3,
+      "b": [
+        1,
+        -1,
+        0
+      ],
+      "sum": 0,
+      "treeLoss": 0,
+      "globalLoss": 0,
+      "discrete": 0,
+      "compatible": true
+    },
+    {
+      "n": 3,
+      "b": [
+        1,
+        -1,
+        1
+      ],
+      "sum": 1,
+      "treeLoss": 1,
+      "globalLoss": 0.33333333333333337,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 3,
+      "b": [
+        1,
+        0,
+        -1
+      ],
+      "sum": 0,
+      "treeLoss": 0,
+      "globalLoss": 0,
+      "discrete": 0,
+      "compatible": true
+    },
+    {
+      "n": 3,
+      "b": [
+        1,
+        0,
+        0
+      ],
+      "sum": 1,
+      "treeLoss": 1,
+      "globalLoss": 0.3333333333333333,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 3,
+      "b": [
+        1,
+        0,
+        1
+      ],
+      "sum": 2,
+      "treeLoss": 4,
+      "globalLoss": 1.3333333333333335,
+      "discrete": 2,
+      "compatible": false
+    },
+    {
+      "n": 3,
+      "b": [
+        1,
+        1,
+        -1
+      ],
+      "sum": 1,
+      "treeLoss": 1,
+      "globalLoss": 0.33333333333333337,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 3,
+      "b": [
+        1,
+        1,
+        0
+      ],
+      "sum": 2,
+      "treeLoss": 4,
+      "globalLoss": 1.3333333333333333,
+      "discrete": 2,
+      "compatible": false
+    },
+    {
+      "n": 3,
+      "b": [
+        1,
+        1,
+        1
+      ],
+      "sum": 3,
+      "treeLoss": 9,
+      "globalLoss": 3,
+      "discrete": 3,
+      "compatible": false
+    },
+    {
+      "n": 4,
+      "b": [
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "sum": -4,
+      "treeLoss": 16,
+      "globalLoss": 4,
+      "discrete": 4,
+      "compatible": false
+    },
+    {
+      "n": 4,
+      "b": [
+        -1,
+        -1,
+        -1,
+        0
+      ],
+      "sum": -3,
+      "treeLoss": 9,
+      "globalLoss": 2.25,
+      "discrete": 3,
+      "compatible": false
+    },
+    {
+      "n": 4,
+      "b": [
+        -1,
+        -1,
+        -1,
+        1
+      ],
+      "sum": -2,
+      "treeLoss": 4,
+      "globalLoss": 1,
+      "discrete": 2,
+      "compatible": false
+    },
+    {
+      "n": 4,
+      "b": [
+        -1,
+        -1,
+        0,
+        -1
+      ],
+      "sum": -3,
+      "treeLoss": 9,
+      "globalLoss": 2.25,
+      "discrete": 3,
+      "compatible": false
+    },
+    {
+      "n": 4,
+      "b": [
+        -1,
+        -1,
+        0,
+        0
+      ],
+      "sum": -2,
+      "treeLoss": 4,
+      "globalLoss": 1,
+      "discrete": 2,
+      "compatible": false
+    },
+    {
+      "n": 4,
+      "b": [
+        -1,
+        -1,
+        0,
+        1
+      ],
+      "sum": -1,
+      "treeLoss": 1,
+      "globalLoss": 0.25,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 4,
+      "b": [
+        -1,
+        -1,
+        1,
+        -1
+      ],
+      "sum": -2,
+      "treeLoss": 4,
+      "globalLoss": 1,
+      "discrete": 2,
+      "compatible": false
+    },
+    {
+      "n": 4,
+      "b": [
+        -1,
+        -1,
+        1,
+        0
+      ],
+      "sum": -1,
+      "treeLoss": 1,
+      "globalLoss": 0.25,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 4,
+      "b": [
+        -1,
+        -1,
+        1,
+        1
+      ],
+      "sum": 0,
+      "treeLoss": 0,
+      "globalLoss": 0,
+      "discrete": 0,
+      "compatible": true
+    },
+    {
+      "n": 4,
+      "b": [
+        -1,
+        0,
+        -1,
+        -1
+      ],
+      "sum": -3,
+      "treeLoss": 9,
+      "globalLoss": 2.25,
+      "discrete": 3,
+      "compatible": false
+    },
+    {
+      "n": 4,
+      "b": [
+        -1,
+        0,
+        -1,
+        0
+      ],
+      "sum": -2,
+      "treeLoss": 4,
+      "globalLoss": 1,
+      "discrete": 2,
+      "compatible": false
+    },
+    {
+      "n": 4,
+      "b": [
+        -1,
+        0,
+        -1,
+        1
+      ],
+      "sum": -1,
+      "treeLoss": 1,
+      "globalLoss": 0.25,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 4,
+      "b": [
+        -1,
+        0,
+        0,
+        -1
+      ],
+      "sum": -2,
+      "treeLoss": 4,
+      "globalLoss": 1,
+      "discrete": 2,
+      "compatible": false
+    },
+    {
+      "n": 4,
+      "b": [
+        -1,
+        0,
+        0,
+        0
+      ],
+      "sum": -1,
+      "treeLoss": 1,
+      "globalLoss": 0.25,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 4,
+      "b": [
+        -1,
+        0,
+        0,
+        1
+      ],
+      "sum": 0,
+      "treeLoss": 0,
+      "globalLoss": 0,
+      "discrete": 0,
+      "compatible": true
+    },
+    {
+      "n": 4,
+      "b": [
+        -1,
+        0,
+        1,
+        -1
+      ],
+      "sum": -1,
+      "treeLoss": 1,
+      "globalLoss": 0.25,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 4,
+      "b": [
+        -1,
+        0,
+        1,
+        0
+      ],
+      "sum": 0,
+      "treeLoss": 0,
+      "globalLoss": 0,
+      "discrete": 0,
+      "compatible": true
+    },
+    {
+      "n": 4,
+      "b": [
+        -1,
+        0,
+        1,
+        1
+      ],
+      "sum": 1,
+      "treeLoss": 1,
+      "globalLoss": 0.25,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 4,
+      "b": [
+        -1,
+        1,
+        -1,
+        -1
+      ],
+      "sum": -2,
+      "treeLoss": 4,
+      "globalLoss": 1,
+      "discrete": 2,
+      "compatible": false
+    },
+    {
+      "n": 4,
+      "b": [
+        -1,
+        1,
+        -1,
+        0
+      ],
+      "sum": -1,
+      "treeLoss": 1,
+      "globalLoss": 0.25,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 4,
+      "b": [
+        -1,
+        1,
+        -1,
+        1
+      ],
+      "sum": 0,
+      "treeLoss": 0,
+      "globalLoss": 0,
+      "discrete": 0,
+      "compatible": true
+    },
+    {
+      "n": 4,
+      "b": [
+        -1,
+        1,
+        0,
+        -1
+      ],
+      "sum": -1,
+      "treeLoss": 1,
+      "globalLoss": 0.25,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 4,
+      "b": [
+        -1,
+        1,
+        0,
+        0
+      ],
+      "sum": 0,
+      "treeLoss": 0,
+      "globalLoss": 0,
+      "discrete": 0,
+      "compatible": true
+    },
+    {
+      "n": 4,
+      "b": [
+        -1,
+        1,
+        0,
+        1
+      ],
+      "sum": 1,
+      "treeLoss": 1,
+      "globalLoss": 0.25,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 4,
+      "b": [
+        -1,
+        1,
+        1,
+        -1
+      ],
+      "sum": 0,
+      "treeLoss": 0,
+      "globalLoss": 0,
+      "discrete": 0,
+      "compatible": true
+    },
+    {
+      "n": 4,
+      "b": [
+        -1,
+        1,
+        1,
+        0
+      ],
+      "sum": 1,
+      "treeLoss": 1,
+      "globalLoss": 0.25,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 4,
+      "b": [
+        -1,
+        1,
+        1,
+        1
+      ],
+      "sum": 2,
+      "treeLoss": 4,
+      "globalLoss": 1,
+      "discrete": 2,
+      "compatible": false
+    },
+    {
+      "n": 4,
+      "b": [
+        0,
+        -1,
+        -1,
+        -1
+      ],
+      "sum": -3,
+      "treeLoss": 9,
+      "globalLoss": 2.25,
+      "discrete": 3,
+      "compatible": false
+    },
+    {
+      "n": 4,
+      "b": [
+        0,
+        -1,
+        -1,
+        0
+      ],
+      "sum": -2,
+      "treeLoss": 4,
+      "globalLoss": 1,
+      "discrete": 2,
+      "compatible": false
+    },
+    {
+      "n": 4,
+      "b": [
+        0,
+        -1,
+        -1,
+        1
+      ],
+      "sum": -1,
+      "treeLoss": 1,
+      "globalLoss": 0.25,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 4,
+      "b": [
+        0,
+        -1,
+        0,
+        -1
+      ],
+      "sum": -2,
+      "treeLoss": 4,
+      "globalLoss": 1,
+      "discrete": 2,
+      "compatible": false
+    },
+    {
+      "n": 4,
+      "b": [
+        0,
+        -1,
+        0,
+        0
+      ],
+      "sum": -1,
+      "treeLoss": 1,
+      "globalLoss": 0.25,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 4,
+      "b": [
+        0,
+        -1,
+        0,
+        1
+      ],
+      "sum": 0,
+      "treeLoss": 0,
+      "globalLoss": 0,
+      "discrete": 0,
+      "compatible": true
+    },
+    {
+      "n": 4,
+      "b": [
+        0,
+        -1,
+        1,
+        -1
+      ],
+      "sum": -1,
+      "treeLoss": 1,
+      "globalLoss": 0.25,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 4,
+      "b": [
+        0,
+        -1,
+        1,
+        0
+      ],
+      "sum": 0,
+      "treeLoss": 0,
+      "globalLoss": 0,
+      "discrete": 0,
+      "compatible": true
+    },
+    {
+      "n": 4,
+      "b": [
+        0,
+        -1,
+        1,
+        1
+      ],
+      "sum": 1,
+      "treeLoss": 1,
+      "globalLoss": 0.25,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 4,
+      "b": [
+        0,
+        0,
+        -1,
+        -1
+      ],
+      "sum": -2,
+      "treeLoss": 4,
+      "globalLoss": 1,
+      "discrete": 2,
+      "compatible": false
+    },
+    {
+      "n": 4,
+      "b": [
+        0,
+        0,
+        -1,
+        0
+      ],
+      "sum": -1,
+      "treeLoss": 1,
+      "globalLoss": 0.25,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 4,
+      "b": [
+        0,
+        0,
+        -1,
+        1
+      ],
+      "sum": 0,
+      "treeLoss": 0,
+      "globalLoss": 0,
+      "discrete": 0,
+      "compatible": true
+    },
+    {
+      "n": 4,
+      "b": [
+        0,
+        0,
+        0,
+        -1
+      ],
+      "sum": -1,
+      "treeLoss": 1,
+      "globalLoss": 0.25,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 4,
+      "b": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sum": 0,
+      "treeLoss": 0,
+      "globalLoss": 0,
+      "discrete": 0,
+      "compatible": true
+    },
+    {
+      "n": 4,
+      "b": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "sum": 1,
+      "treeLoss": 1,
+      "globalLoss": 0.25,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 4,
+      "b": [
+        0,
+        0,
+        1,
+        -1
+      ],
+      "sum": 0,
+      "treeLoss": 0,
+      "globalLoss": 0,
+      "discrete": 0,
+      "compatible": true
+    },
+    {
+      "n": 4,
+      "b": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "sum": 1,
+      "treeLoss": 1,
+      "globalLoss": 0.25,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 4,
+      "b": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "sum": 2,
+      "treeLoss": 4,
+      "globalLoss": 1,
+      "discrete": 2,
+      "compatible": false
+    },
+    {
+      "n": 4,
+      "b": [
+        0,
+        1,
+        -1,
+        -1
+      ],
+      "sum": -1,
+      "treeLoss": 1,
+      "globalLoss": 0.25,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 4,
+      "b": [
+        0,
+        1,
+        -1,
+        0
+      ],
+      "sum": 0,
+      "treeLoss": 0,
+      "globalLoss": 0,
+      "discrete": 0,
+      "compatible": true
+    },
+    {
+      "n": 4,
+      "b": [
+        0,
+        1,
+        -1,
+        1
+      ],
+      "sum": 1,
+      "treeLoss": 1,
+      "globalLoss": 0.25,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 4,
+      "b": [
+        0,
+        1,
+        0,
+        -1
+      ],
+      "sum": 0,
+      "treeLoss": 0,
+      "globalLoss": 0,
+      "discrete": 0,
+      "compatible": true
+    },
+    {
+      "n": 4,
+      "b": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "sum": 1,
+      "treeLoss": 1,
+      "globalLoss": 0.25,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 4,
+      "b": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "sum": 2,
+      "treeLoss": 4,
+      "globalLoss": 1,
+      "discrete": 2,
+      "compatible": false
+    },
+    {
+      "n": 4,
+      "b": [
+        0,
+        1,
+        1,
+        -1
+      ],
+      "sum": 1,
+      "treeLoss": 1,
+      "globalLoss": 0.25,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 4,
+      "b": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "sum": 2,
+      "treeLoss": 4,
+      "globalLoss": 1,
+      "discrete": 2,
+      "compatible": false
+    },
+    {
+      "n": 4,
+      "b": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "sum": 3,
+      "treeLoss": 9,
+      "globalLoss": 2.25,
+      "discrete": 3,
+      "compatible": false
+    },
+    {
+      "n": 4,
+      "b": [
+        1,
+        -1,
+        -1,
+        -1
+      ],
+      "sum": -2,
+      "treeLoss": 4,
+      "globalLoss": 1,
+      "discrete": 2,
+      "compatible": false
+    },
+    {
+      "n": 4,
+      "b": [
+        1,
+        -1,
+        -1,
+        0
+      ],
+      "sum": -1,
+      "treeLoss": 1,
+      "globalLoss": 0.25,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 4,
+      "b": [
+        1,
+        -1,
+        -1,
+        1
+      ],
+      "sum": 0,
+      "treeLoss": 0,
+      "globalLoss": 0,
+      "discrete": 0,
+      "compatible": true
+    },
+    {
+      "n": 4,
+      "b": [
+        1,
+        -1,
+        0,
+        -1
+      ],
+      "sum": -1,
+      "treeLoss": 1,
+      "globalLoss": 0.25,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 4,
+      "b": [
+        1,
+        -1,
+        0,
+        0
+      ],
+      "sum": 0,
+      "treeLoss": 0,
+      "globalLoss": 0,
+      "discrete": 0,
+      "compatible": true
+    },
+    {
+      "n": 4,
+      "b": [
+        1,
+        -1,
+        0,
+        1
+      ],
+      "sum": 1,
+      "treeLoss": 1,
+      "globalLoss": 0.25,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 4,
+      "b": [
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "sum": 0,
+      "treeLoss": 0,
+      "globalLoss": 0,
+      "discrete": 0,
+      "compatible": true
+    },
+    {
+      "n": 4,
+      "b": [
+        1,
+        -1,
+        1,
+        0
+      ],
+      "sum": 1,
+      "treeLoss": 1,
+      "globalLoss": 0.25,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 4,
+      "b": [
+        1,
+        -1,
+        1,
+        1
+      ],
+      "sum": 2,
+      "treeLoss": 4,
+      "globalLoss": 1,
+      "discrete": 2,
+      "compatible": false
+    },
+    {
+      "n": 4,
+      "b": [
+        1,
+        0,
+        -1,
+        -1
+      ],
+      "sum": -1,
+      "treeLoss": 1,
+      "globalLoss": 0.25,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 4,
+      "b": [
+        1,
+        0,
+        -1,
+        0
+      ],
+      "sum": 0,
+      "treeLoss": 0,
+      "globalLoss": 0,
+      "discrete": 0,
+      "compatible": true
+    },
+    {
+      "n": 4,
+      "b": [
+        1,
+        0,
+        -1,
+        1
+      ],
+      "sum": 1,
+      "treeLoss": 1,
+      "globalLoss": 0.25,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 4,
+      "b": [
+        1,
+        0,
+        0,
+        -1
+      ],
+      "sum": 0,
+      "treeLoss": 0,
+      "globalLoss": 0,
+      "discrete": 0,
+      "compatible": true
+    },
+    {
+      "n": 4,
+      "b": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "sum": 1,
+      "treeLoss": 1,
+      "globalLoss": 0.25,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 4,
+      "b": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "sum": 2,
+      "treeLoss": 4,
+      "globalLoss": 1,
+      "discrete": 2,
+      "compatible": false
+    },
+    {
+      "n": 4,
+      "b": [
+        1,
+        0,
+        1,
+        -1
+      ],
+      "sum": 1,
+      "treeLoss": 1,
+      "globalLoss": 0.25,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 4,
+      "b": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "sum": 2,
+      "treeLoss": 4,
+      "globalLoss": 1,
+      "discrete": 2,
+      "compatible": false
+    },
+    {
+      "n": 4,
+      "b": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "sum": 3,
+      "treeLoss": 9,
+      "globalLoss": 2.25,
+      "discrete": 3,
+      "compatible": false
+    },
+    {
+      "n": 4,
+      "b": [
+        1,
+        1,
+        -1,
+        -1
+      ],
+      "sum": 0,
+      "treeLoss": 0,
+      "globalLoss": 0,
+      "discrete": 0,
+      "compatible": true
+    },
+    {
+      "n": 4,
+      "b": [
+        1,
+        1,
+        -1,
+        0
+      ],
+      "sum": 1,
+      "treeLoss": 1,
+      "globalLoss": 0.25,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 4,
+      "b": [
+        1,
+        1,
+        -1,
+        1
+      ],
+      "sum": 2,
+      "treeLoss": 4,
+      "globalLoss": 1,
+      "discrete": 2,
+      "compatible": false
+    },
+    {
+      "n": 4,
+      "b": [
+        1,
+        1,
+        0,
+        -1
+      ],
+      "sum": 1,
+      "treeLoss": 1,
+      "globalLoss": 0.25,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 4,
+      "b": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "sum": 2,
+      "treeLoss": 4,
+      "globalLoss": 1,
+      "discrete": 2,
+      "compatible": false
+    },
+    {
+      "n": 4,
+      "b": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "sum": 3,
+      "treeLoss": 9,
+      "globalLoss": 2.25,
+      "discrete": 3,
+      "compatible": false
+    },
+    {
+      "n": 4,
+      "b": [
+        1,
+        1,
+        1,
+        -1
+      ],
+      "sum": 2,
+      "treeLoss": 4,
+      "globalLoss": 1,
+      "discrete": 2,
+      "compatible": false
+    },
+    {
+      "n": 4,
+      "b": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "sum": 3,
+      "treeLoss": 9,
+      "globalLoss": 2.25,
+      "discrete": 3,
+      "compatible": false
+    },
+    {
+      "n": 4,
+      "b": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "sum": 4,
+      "treeLoss": 16,
+      "globalLoss": 4,
+      "discrete": 4,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "sum": -5,
+      "treeLoss": 25,
+      "globalLoss": 5,
+      "discrete": 5,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        -1,
+        -1,
+        -1,
+        -1,
+        0
+      ],
+      "sum": -4,
+      "treeLoss": 16,
+      "globalLoss": 3.2,
+      "discrete": 4,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        -1,
+        -1,
+        -1,
+        -1,
+        1
+      ],
+      "sum": -3,
+      "treeLoss": 9,
+      "globalLoss": 1.8,
+      "discrete": 3,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        -1,
+        -1,
+        -1,
+        0,
+        -1
+      ],
+      "sum": -4,
+      "treeLoss": 16,
+      "globalLoss": 3.2,
+      "discrete": 4,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        -1,
+        -1,
+        -1,
+        0,
+        0
+      ],
+      "sum": -3,
+      "treeLoss": 9,
+      "globalLoss": 1.8,
+      "discrete": 3,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        -1,
+        -1,
+        -1,
+        0,
+        1
+      ],
+      "sum": -2,
+      "treeLoss": 4,
+      "globalLoss": 0.7999999999999999,
+      "discrete": 2,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        -1,
+        -1,
+        -1,
+        1,
+        -1
+      ],
+      "sum": -3,
+      "treeLoss": 9,
+      "globalLoss": 1.8,
+      "discrete": 3,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        -1,
+        -1,
+        -1,
+        1,
+        0
+      ],
+      "sum": -2,
+      "treeLoss": 4,
+      "globalLoss": 0.7999999999999998,
+      "discrete": 2,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        -1,
+        -1,
+        -1,
+        1,
+        1
+      ],
+      "sum": -1,
+      "treeLoss": 1,
+      "globalLoss": 0.19999999999999998,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        -1,
+        -1,
+        0,
+        -1,
+        -1
+      ],
+      "sum": -4,
+      "treeLoss": 16,
+      "globalLoss": 3.2,
+      "discrete": 4,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        -1,
+        -1,
+        0,
+        -1,
+        0
+      ],
+      "sum": -3,
+      "treeLoss": 9,
+      "globalLoss": 1.7999999999999998,
+      "discrete": 3,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        -1,
+        -1,
+        0,
+        -1,
+        1
+      ],
+      "sum": -2,
+      "treeLoss": 4,
+      "globalLoss": 0.7999999999999999,
+      "discrete": 2,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        -1,
+        -1,
+        0,
+        0,
+        -1
+      ],
+      "sum": -3,
+      "treeLoss": 9,
+      "globalLoss": 1.7999999999999998,
+      "discrete": 3,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        -1,
+        -1,
+        0,
+        0,
+        0
+      ],
+      "sum": -2,
+      "treeLoss": 4,
+      "globalLoss": 0.8,
+      "discrete": 2,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        -1,
+        -1,
+        0,
+        0,
+        1
+      ],
+      "sum": -1,
+      "treeLoss": 1,
+      "globalLoss": 0.19999999999999998,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        -1,
+        -1,
+        0,
+        1,
+        -1
+      ],
+      "sum": -2,
+      "treeLoss": 4,
+      "globalLoss": 0.7999999999999999,
+      "discrete": 2,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        -1,
+        -1,
+        0,
+        1,
+        0
+      ],
+      "sum": -1,
+      "treeLoss": 1,
+      "globalLoss": 0.19999999999999996,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        -1,
+        -1,
+        0,
+        1,
+        1
+      ],
+      "sum": 0,
+      "treeLoss": 0,
+      "globalLoss": 0,
+      "discrete": 0,
+      "compatible": true
+    },
+    {
+      "n": 5,
+      "b": [
+        -1,
+        -1,
+        1,
+        -1,
+        -1
+      ],
+      "sum": -3,
+      "treeLoss": 9,
+      "globalLoss": 1.7999999999999998,
+      "discrete": 3,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        -1,
+        -1,
+        1,
+        -1,
+        0
+      ],
+      "sum": -2,
+      "treeLoss": 4,
+      "globalLoss": 0.7999999999999999,
+      "discrete": 2,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        -1,
+        -1,
+        1,
+        -1,
+        1
+      ],
+      "sum": -1,
+      "treeLoss": 1,
+      "globalLoss": 0.19999999999999998,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        -1,
+        -1,
+        1,
+        0,
+        -1
+      ],
+      "sum": -2,
+      "treeLoss": 4,
+      "globalLoss": 0.7999999999999999,
+      "discrete": 2,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        -1,
+        -1,
+        1,
+        0,
+        0
+      ],
+      "sum": -1,
+      "treeLoss": 1,
+      "globalLoss": 0.19999999999999998,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        -1,
+        -1,
+        1,
+        0,
+        1
+      ],
+      "sum": 0,
+      "treeLoss": 0,
+      "globalLoss": 0,
+      "discrete": 0,
+      "compatible": true
+    },
+    {
+      "n": 5,
+      "b": [
+        -1,
+        -1,
+        1,
+        1,
+        -1
+      ],
+      "sum": -1,
+      "treeLoss": 1,
+      "globalLoss": 0.19999999999999998,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        -1,
+        -1,
+        1,
+        1,
+        0
+      ],
+      "sum": 0,
+      "treeLoss": 0,
+      "globalLoss": 0,
+      "discrete": 0,
+      "compatible": true
+    },
+    {
+      "n": 5,
+      "b": [
+        -1,
+        -1,
+        1,
+        1,
+        1
+      ],
+      "sum": 1,
+      "treeLoss": 1,
+      "globalLoss": 0.19999999999999998,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        -1,
+        0,
+        -1,
+        -1,
+        -1
+      ],
+      "sum": -4,
+      "treeLoss": 16,
+      "globalLoss": 3.2,
+      "discrete": 4,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        -1,
+        0,
+        -1,
+        -1,
+        0
+      ],
+      "sum": -3,
+      "treeLoss": 9,
+      "globalLoss": 1.8000000000000003,
+      "discrete": 3,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        -1,
+        0,
+        -1,
+        -1,
+        1
+      ],
+      "sum": -2,
+      "treeLoss": 4,
+      "globalLoss": 0.8,
+      "discrete": 2,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        -1,
+        0,
+        -1,
+        0,
+        -1
+      ],
+      "sum": -3,
+      "treeLoss": 9,
+      "globalLoss": 1.8,
+      "discrete": 3,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        -1,
+        0,
+        -1,
+        0,
+        0
+      ],
+      "sum": -2,
+      "treeLoss": 4,
+      "globalLoss": 0.8,
+      "discrete": 2,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        -1,
+        0,
+        -1,
+        0,
+        1
+      ],
+      "sum": -1,
+      "treeLoss": 1,
+      "globalLoss": 0.19999999999999998,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        -1,
+        0,
+        -1,
+        1,
+        -1
+      ],
+      "sum": -2,
+      "treeLoss": 4,
+      "globalLoss": 0.7999999999999999,
+      "discrete": 2,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        -1,
+        0,
+        -1,
+        1,
+        0
+      ],
+      "sum": -1,
+      "treeLoss": 1,
+      "globalLoss": 0.19999999999999996,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        -1,
+        0,
+        -1,
+        1,
+        1
+      ],
+      "sum": 0,
+      "treeLoss": 0,
+      "globalLoss": 0,
+      "discrete": 0,
+      "compatible": true
+    },
+    {
+      "n": 5,
+      "b": [
+        -1,
+        0,
+        0,
+        -1,
+        -1
+      ],
+      "sum": -3,
+      "treeLoss": 9,
+      "globalLoss": 1.8,
+      "discrete": 3,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        -1,
+        0,
+        0,
+        -1,
+        0
+      ],
+      "sum": -2,
+      "treeLoss": 4,
+      "globalLoss": 0.8,
+      "discrete": 2,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        -1,
+        0,
+        0,
+        -1,
+        1
+      ],
+      "sum": -1,
+      "treeLoss": 1,
+      "globalLoss": 0.2,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        -1,
+        0,
+        0,
+        0,
+        -1
+      ],
+      "sum": -2,
+      "treeLoss": 4,
+      "globalLoss": 0.8,
+      "discrete": 2,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        -1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sum": -1,
+      "treeLoss": 1,
+      "globalLoss": 0.2,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        -1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "sum": 0,
+      "treeLoss": 0,
+      "globalLoss": 0,
+      "discrete": 0,
+      "compatible": true
+    },
+    {
+      "n": 5,
+      "b": [
+        -1,
+        0,
+        0,
+        1,
+        -1
+      ],
+      "sum": -1,
+      "treeLoss": 1,
+      "globalLoss": 0.2,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        -1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "sum": 0,
+      "treeLoss": 0,
+      "globalLoss": 0,
+      "discrete": 0,
+      "compatible": true
+    },
+    {
+      "n": 5,
+      "b": [
+        -1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "sum": 1,
+      "treeLoss": 1,
+      "globalLoss": 0.19999999999999998,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        -1,
+        0,
+        1,
+        -1,
+        -1
+      ],
+      "sum": -2,
+      "treeLoss": 4,
+      "globalLoss": 0.8,
+      "discrete": 2,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        -1,
+        0,
+        1,
+        -1,
+        0
+      ],
+      "sum": -1,
+      "treeLoss": 1,
+      "globalLoss": 0.19999999999999996,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        -1,
+        0,
+        1,
+        -1,
+        1
+      ],
+      "sum": 0,
+      "treeLoss": 0,
+      "globalLoss": 0,
+      "discrete": 0,
+      "compatible": true
+    },
+    {
+      "n": 5,
+      "b": [
+        -1,
+        0,
+        1,
+        0,
+        -1
+      ],
+      "sum": -1,
+      "treeLoss": 1,
+      "globalLoss": 0.19999999999999998,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        -1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "sum": 0,
+      "treeLoss": 0,
+      "globalLoss": 0,
+      "discrete": 0,
+      "compatible": true
+    },
+    {
+      "n": 5,
+      "b": [
+        -1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "sum": 1,
+      "treeLoss": 1,
+      "globalLoss": 0.19999999999999998,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        -1,
+        0,
+        1,
+        1,
+        -1
+      ],
+      "sum": 0,
+      "treeLoss": 0,
+      "globalLoss": 0,
+      "discrete": 0,
+      "compatible": true
+    },
+    {
+      "n": 5,
+      "b": [
+        -1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "sum": 1,
+      "treeLoss": 1,
+      "globalLoss": 0.19999999999999996,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        -1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "sum": 2,
+      "treeLoss": 4,
+      "globalLoss": 0.8,
+      "discrete": 2,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        -1,
+        1,
+        -1,
+        -1,
+        -1
+      ],
+      "sum": -3,
+      "treeLoss": 9,
+      "globalLoss": 1.8,
+      "discrete": 3,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        -1,
+        1,
+        -1,
+        -1,
+        0
+      ],
+      "sum": -2,
+      "treeLoss": 4,
+      "globalLoss": 0.7999999999999999,
+      "discrete": 2,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        -1,
+        1,
+        -1,
+        -1,
+        1
+      ],
+      "sum": -1,
+      "treeLoss": 1,
+      "globalLoss": 0.19999999999999998,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        -1,
+        1,
+        -1,
+        0,
+        -1
+      ],
+      "sum": -2,
+      "treeLoss": 4,
+      "globalLoss": 0.7999999999999999,
+      "discrete": 2,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        -1,
+        1,
+        -1,
+        0,
+        0
+      ],
+      "sum": -1,
+      "treeLoss": 1,
+      "globalLoss": 0.19999999999999998,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        -1,
+        1,
+        -1,
+        0,
+        1
+      ],
+      "sum": 0,
+      "treeLoss": 0,
+      "globalLoss": 0,
+      "discrete": 0,
+      "compatible": true
+    },
+    {
+      "n": 5,
+      "b": [
+        -1,
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "sum": -1,
+      "treeLoss": 1,
+      "globalLoss": 0.19999999999999998,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        -1,
+        1,
+        -1,
+        1,
+        0
+      ],
+      "sum": 0,
+      "treeLoss": 0,
+      "globalLoss": 0,
+      "discrete": 0,
+      "compatible": true
+    },
+    {
+      "n": 5,
+      "b": [
+        -1,
+        1,
+        -1,
+        1,
+        1
+      ],
+      "sum": 1,
+      "treeLoss": 1,
+      "globalLoss": 0.19999999999999998,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        -1,
+        1,
+        0,
+        -1,
+        -1
+      ],
+      "sum": -2,
+      "treeLoss": 4,
+      "globalLoss": 0.7999999999999999,
+      "discrete": 2,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        -1,
+        1,
+        0,
+        -1,
+        0
+      ],
+      "sum": -1,
+      "treeLoss": 1,
+      "globalLoss": 0.19999999999999996,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        -1,
+        1,
+        0,
+        -1,
+        1
+      ],
+      "sum": 0,
+      "treeLoss": 0,
+      "globalLoss": 0,
+      "discrete": 0,
+      "compatible": true
+    },
+    {
+      "n": 5,
+      "b": [
+        -1,
+        1,
+        0,
+        0,
+        -1
+      ],
+      "sum": -1,
+      "treeLoss": 1,
+      "globalLoss": 0.19999999999999998,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        -1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sum": 0,
+      "treeLoss": 0,
+      "globalLoss": 0,
+      "discrete": 0,
+      "compatible": true
+    },
+    {
+      "n": 5,
+      "b": [
+        -1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "sum": 1,
+      "treeLoss": 1,
+      "globalLoss": 0.19999999999999998,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        -1,
+        1,
+        0,
+        1,
+        -1
+      ],
+      "sum": 0,
+      "treeLoss": 0,
+      "globalLoss": 0,
+      "discrete": 0,
+      "compatible": true
+    },
+    {
+      "n": 5,
+      "b": [
+        -1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "sum": 1,
+      "treeLoss": 1,
+      "globalLoss": 0.19999999999999996,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        -1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "sum": 2,
+      "treeLoss": 4,
+      "globalLoss": 0.8,
+      "discrete": 2,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        -1,
+        1,
+        1,
+        -1,
+        -1
+      ],
+      "sum": -1,
+      "treeLoss": 1,
+      "globalLoss": 0.19999999999999998,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        -1,
+        1,
+        1,
+        -1,
+        0
+      ],
+      "sum": 0,
+      "treeLoss": 0,
+      "globalLoss": 0,
+      "discrete": 0,
+      "compatible": true
+    },
+    {
+      "n": 5,
+      "b": [
+        -1,
+        1,
+        1,
+        -1,
+        1
+      ],
+      "sum": 1,
+      "treeLoss": 1,
+      "globalLoss": 0.19999999999999998,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        -1,
+        1,
+        1,
+        0,
+        -1
+      ],
+      "sum": 0,
+      "treeLoss": 0,
+      "globalLoss": 0,
+      "discrete": 0,
+      "compatible": true
+    },
+    {
+      "n": 5,
+      "b": [
+        -1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "sum": 1,
+      "treeLoss": 1,
+      "globalLoss": 0.19999999999999998,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        -1,
+        1,
+        1,
+        0,
+        1
+      ],
+      "sum": 2,
+      "treeLoss": 4,
+      "globalLoss": 0.8,
+      "discrete": 2,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        -1,
+        1,
+        1,
+        1,
+        -1
+      ],
+      "sum": 1,
+      "treeLoss": 1,
+      "globalLoss": 0.19999999999999998,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        -1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "sum": 2,
+      "treeLoss": 4,
+      "globalLoss": 0.8,
+      "discrete": 2,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        -1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "sum": 3,
+      "treeLoss": 9,
+      "globalLoss": 1.7999999999999998,
+      "discrete": 3,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        0,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "sum": -4,
+      "treeLoss": 16,
+      "globalLoss": 3.2,
+      "discrete": 4,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        0,
+        -1,
+        -1,
+        -1,
+        0
+      ],
+      "sum": -3,
+      "treeLoss": 9,
+      "globalLoss": 1.8000000000000003,
+      "discrete": 3,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        0,
+        -1,
+        -1,
+        -1,
+        1
+      ],
+      "sum": -2,
+      "treeLoss": 4,
+      "globalLoss": 0.8,
+      "discrete": 2,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        0,
+        -1,
+        -1,
+        0,
+        -1
+      ],
+      "sum": -3,
+      "treeLoss": 9,
+      "globalLoss": 1.8,
+      "discrete": 3,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        0,
+        -1,
+        -1,
+        0,
+        0
+      ],
+      "sum": -2,
+      "treeLoss": 4,
+      "globalLoss": 0.8,
+      "discrete": 2,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        0,
+        -1,
+        -1,
+        0,
+        1
+      ],
+      "sum": -1,
+      "treeLoss": 1,
+      "globalLoss": 0.2,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        0,
+        -1,
+        -1,
+        1,
+        -1
+      ],
+      "sum": -2,
+      "treeLoss": 4,
+      "globalLoss": 0.7999999999999999,
+      "discrete": 2,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        0,
+        -1,
+        -1,
+        1,
+        0
+      ],
+      "sum": -1,
+      "treeLoss": 1,
+      "globalLoss": 0.2,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        0,
+        -1,
+        -1,
+        1,
+        1
+      ],
+      "sum": 0,
+      "treeLoss": 0,
+      "globalLoss": 0,
+      "discrete": 0,
+      "compatible": true
+    },
+    {
+      "n": 5,
+      "b": [
+        0,
+        -1,
+        0,
+        -1,
+        -1
+      ],
+      "sum": -3,
+      "treeLoss": 9,
+      "globalLoss": 1.8,
+      "discrete": 3,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        0,
+        -1,
+        0,
+        -1,
+        0
+      ],
+      "sum": -2,
+      "treeLoss": 4,
+      "globalLoss": 0.8,
+      "discrete": 2,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        0,
+        -1,
+        0,
+        -1,
+        1
+      ],
+      "sum": -1,
+      "treeLoss": 1,
+      "globalLoss": 0.20000000000000004,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        0,
+        -1,
+        0,
+        0,
+        -1
+      ],
+      "sum": -2,
+      "treeLoss": 4,
+      "globalLoss": 0.8,
+      "discrete": 2,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        0,
+        -1,
+        0,
+        0,
+        0
+      ],
+      "sum": -1,
+      "treeLoss": 1,
+      "globalLoss": 0.20000000000000004,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        0,
+        -1,
+        0,
+        0,
+        1
+      ],
+      "sum": 0,
+      "treeLoss": 0,
+      "globalLoss": 0,
+      "discrete": 0,
+      "compatible": true
+    },
+    {
+      "n": 5,
+      "b": [
+        0,
+        -1,
+        0,
+        1,
+        -1
+      ],
+      "sum": -1,
+      "treeLoss": 1,
+      "globalLoss": 0.20000000000000004,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        0,
+        -1,
+        0,
+        1,
+        0
+      ],
+      "sum": 0,
+      "treeLoss": 0,
+      "globalLoss": 0,
+      "discrete": 0,
+      "compatible": true
+    },
+    {
+      "n": 5,
+      "b": [
+        0,
+        -1,
+        0,
+        1,
+        1
+      ],
+      "sum": 1,
+      "treeLoss": 1,
+      "globalLoss": 0.2,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        0,
+        -1,
+        1,
+        -1,
+        -1
+      ],
+      "sum": -2,
+      "treeLoss": 4,
+      "globalLoss": 0.8,
+      "discrete": 2,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        0,
+        -1,
+        1,
+        -1,
+        0
+      ],
+      "sum": -1,
+      "treeLoss": 1,
+      "globalLoss": 0.2,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        0,
+        -1,
+        1,
+        -1,
+        1
+      ],
+      "sum": 0,
+      "treeLoss": 0,
+      "globalLoss": 0,
+      "discrete": 0,
+      "compatible": true
+    },
+    {
+      "n": 5,
+      "b": [
+        0,
+        -1,
+        1,
+        0,
+        -1
+      ],
+      "sum": -1,
+      "treeLoss": 1,
+      "globalLoss": 0.2,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        0,
+        -1,
+        1,
+        0,
+        0
+      ],
+      "sum": 0,
+      "treeLoss": 0,
+      "globalLoss": 0,
+      "discrete": 0,
+      "compatible": true
+    },
+    {
+      "n": 5,
+      "b": [
+        0,
+        -1,
+        1,
+        0,
+        1
+      ],
+      "sum": 1,
+      "treeLoss": 1,
+      "globalLoss": 0.2,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        0,
+        -1,
+        1,
+        1,
+        -1
+      ],
+      "sum": 0,
+      "treeLoss": 0,
+      "globalLoss": 0,
+      "discrete": 0,
+      "compatible": true
+    },
+    {
+      "n": 5,
+      "b": [
+        0,
+        -1,
+        1,
+        1,
+        0
+      ],
+      "sum": 1,
+      "treeLoss": 1,
+      "globalLoss": 0.2,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        0,
+        -1,
+        1,
+        1,
+        1
+      ],
+      "sum": 2,
+      "treeLoss": 4,
+      "globalLoss": 0.8,
+      "discrete": 2,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        0,
+        0,
+        -1,
+        -1,
+        -1
+      ],
+      "sum": -3,
+      "treeLoss": 9,
+      "globalLoss": 1.8,
+      "discrete": 3,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        0,
+        0,
+        -1,
+        -1,
+        0
+      ],
+      "sum": -2,
+      "treeLoss": 4,
+      "globalLoss": 0.8,
+      "discrete": 2,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        0,
+        0,
+        -1,
+        -1,
+        1
+      ],
+      "sum": -1,
+      "treeLoss": 1,
+      "globalLoss": 0.19999999999999996,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        0,
+        0,
+        -1,
+        0,
+        -1
+      ],
+      "sum": -2,
+      "treeLoss": 4,
+      "globalLoss": 0.8,
+      "discrete": 2,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        0,
+        0,
+        -1,
+        0,
+        0
+      ],
+      "sum": -1,
+      "treeLoss": 1,
+      "globalLoss": 0.19999999999999998,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        0,
+        0,
+        -1,
+        0,
+        1
+      ],
+      "sum": 0,
+      "treeLoss": 0,
+      "globalLoss": 0,
+      "discrete": 0,
+      "compatible": true
+    },
+    {
+      "n": 5,
+      "b": [
+        0,
+        0,
+        -1,
+        1,
+        -1
+      ],
+      "sum": -1,
+      "treeLoss": 1,
+      "globalLoss": 0.19999999999999996,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        0,
+        0,
+        -1,
+        1,
+        0
+      ],
+      "sum": 0,
+      "treeLoss": 0,
+      "globalLoss": 0,
+      "discrete": 0,
+      "compatible": true
+    },
+    {
+      "n": 5,
+      "b": [
+        0,
+        0,
+        -1,
+        1,
+        1
+      ],
+      "sum": 1,
+      "treeLoss": 1,
+      "globalLoss": 0.19999999999999996,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        0,
+        0,
+        0,
+        -1,
+        -1
+      ],
+      "sum": -2,
+      "treeLoss": 4,
+      "globalLoss": 0.8,
+      "discrete": 2,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        0,
+        0,
+        0,
+        -1,
+        0
+      ],
+      "sum": -1,
+      "treeLoss": 1,
+      "globalLoss": 0.19999999999999998,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        0,
+        0,
+        0,
+        -1,
+        1
+      ],
+      "sum": 0,
+      "treeLoss": 0,
+      "globalLoss": 0,
+      "discrete": 0,
+      "compatible": true
+    },
+    {
+      "n": 5,
+      "b": [
+        0,
+        0,
+        0,
+        0,
+        -1
+      ],
+      "sum": -1,
+      "treeLoss": 1,
+      "globalLoss": 0.2,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sum": 0,
+      "treeLoss": 0,
+      "globalLoss": 0,
+      "discrete": 0,
+      "compatible": true
+    },
+    {
+      "n": 5,
+      "b": [
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "sum": 1,
+      "treeLoss": 1,
+      "globalLoss": 0.2,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        0,
+        0,
+        0,
+        1,
+        -1
+      ],
+      "sum": 0,
+      "treeLoss": 0,
+      "globalLoss": 0,
+      "discrete": 0,
+      "compatible": true
+    },
+    {
+      "n": 5,
+      "b": [
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "sum": 1,
+      "treeLoss": 1,
+      "globalLoss": 0.19999999999999998,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "sum": 2,
+      "treeLoss": 4,
+      "globalLoss": 0.8,
+      "discrete": 2,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        0,
+        0,
+        1,
+        -1,
+        -1
+      ],
+      "sum": -1,
+      "treeLoss": 1,
+      "globalLoss": 0.19999999999999996,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        0,
+        0,
+        1,
+        -1,
+        0
+      ],
+      "sum": 0,
+      "treeLoss": 0,
+      "globalLoss": 0,
+      "discrete": 0,
+      "compatible": true
+    },
+    {
+      "n": 5,
+      "b": [
+        0,
+        0,
+        1,
+        -1,
+        1
+      ],
+      "sum": 1,
+      "treeLoss": 1,
+      "globalLoss": 0.19999999999999996,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        0,
+        0,
+        1,
+        0,
+        -1
+      ],
+      "sum": 0,
+      "treeLoss": 0,
+      "globalLoss": 0,
+      "discrete": 0,
+      "compatible": true
+    },
+    {
+      "n": 5,
+      "b": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "sum": 1,
+      "treeLoss": 1,
+      "globalLoss": 0.19999999999999998,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      "sum": 2,
+      "treeLoss": 4,
+      "globalLoss": 0.8,
+      "discrete": 2,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        0,
+        0,
+        1,
+        1,
+        -1
+      ],
+      "sum": 1,
+      "treeLoss": 1,
+      "globalLoss": 0.19999999999999996,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "sum": 2,
+      "treeLoss": 4,
+      "globalLoss": 0.8,
+      "discrete": 2,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "sum": 3,
+      "treeLoss": 9,
+      "globalLoss": 1.8,
+      "discrete": 3,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        0,
+        1,
+        -1,
+        -1,
+        -1
+      ],
+      "sum": -2,
+      "treeLoss": 4,
+      "globalLoss": 0.8,
+      "discrete": 2,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        0,
+        1,
+        -1,
+        -1,
+        0
+      ],
+      "sum": -1,
+      "treeLoss": 1,
+      "globalLoss": 0.2,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        0,
+        1,
+        -1,
+        -1,
+        1
+      ],
+      "sum": 0,
+      "treeLoss": 0,
+      "globalLoss": 0,
+      "discrete": 0,
+      "compatible": true
+    },
+    {
+      "n": 5,
+      "b": [
+        0,
+        1,
+        -1,
+        0,
+        -1
+      ],
+      "sum": -1,
+      "treeLoss": 1,
+      "globalLoss": 0.2,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        0,
+        1,
+        -1,
+        0,
+        0
+      ],
+      "sum": 0,
+      "treeLoss": 0,
+      "globalLoss": 0,
+      "discrete": 0,
+      "compatible": true
+    },
+    {
+      "n": 5,
+      "b": [
+        0,
+        1,
+        -1,
+        0,
+        1
+      ],
+      "sum": 1,
+      "treeLoss": 1,
+      "globalLoss": 0.2,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        0,
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "sum": 0,
+      "treeLoss": 0,
+      "globalLoss": 0,
+      "discrete": 0,
+      "compatible": true
+    },
+    {
+      "n": 5,
+      "b": [
+        0,
+        1,
+        -1,
+        1,
+        0
+      ],
+      "sum": 1,
+      "treeLoss": 1,
+      "globalLoss": 0.2,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        0,
+        1,
+        -1,
+        1,
+        1
+      ],
+      "sum": 2,
+      "treeLoss": 4,
+      "globalLoss": 0.8,
+      "discrete": 2,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        0,
+        1,
+        0,
+        -1,
+        -1
+      ],
+      "sum": -1,
+      "treeLoss": 1,
+      "globalLoss": 0.2,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        0,
+        1,
+        0,
+        -1,
+        0
+      ],
+      "sum": 0,
+      "treeLoss": 0,
+      "globalLoss": 0,
+      "discrete": 0,
+      "compatible": true
+    },
+    {
+      "n": 5,
+      "b": [
+        0,
+        1,
+        0,
+        -1,
+        1
+      ],
+      "sum": 1,
+      "treeLoss": 1,
+      "globalLoss": 0.20000000000000004,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        0,
+        1,
+        0,
+        0,
+        -1
+      ],
+      "sum": 0,
+      "treeLoss": 0,
+      "globalLoss": 0,
+      "discrete": 0,
+      "compatible": true
+    },
+    {
+      "n": 5,
+      "b": [
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sum": 1,
+      "treeLoss": 1,
+      "globalLoss": 0.20000000000000004,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "sum": 2,
+      "treeLoss": 4,
+      "globalLoss": 0.8,
+      "discrete": 2,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        0,
+        1,
+        0,
+        1,
+        -1
+      ],
+      "sum": 1,
+      "treeLoss": 1,
+      "globalLoss": 0.20000000000000004,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "sum": 2,
+      "treeLoss": 4,
+      "globalLoss": 0.8,
+      "discrete": 2,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      "sum": 3,
+      "treeLoss": 9,
+      "globalLoss": 1.8,
+      "discrete": 3,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        0,
+        1,
+        1,
+        -1,
+        -1
+      ],
+      "sum": 0,
+      "treeLoss": 0,
+      "globalLoss": 0,
+      "discrete": 0,
+      "compatible": true
+    },
+    {
+      "n": 5,
+      "b": [
+        0,
+        1,
+        1,
+        -1,
+        0
+      ],
+      "sum": 1,
+      "treeLoss": 1,
+      "globalLoss": 0.2,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        0,
+        1,
+        1,
+        -1,
+        1
+      ],
+      "sum": 2,
+      "treeLoss": 4,
+      "globalLoss": 0.7999999999999999,
+      "discrete": 2,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        0,
+        1,
+        1,
+        0,
+        -1
+      ],
+      "sum": 1,
+      "treeLoss": 1,
+      "globalLoss": 0.2,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "sum": 2,
+      "treeLoss": 4,
+      "globalLoss": 0.8,
+      "discrete": 2,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      "sum": 3,
+      "treeLoss": 9,
+      "globalLoss": 1.8,
+      "discrete": 3,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        0,
+        1,
+        1,
+        1,
+        -1
+      ],
+      "sum": 2,
+      "treeLoss": 4,
+      "globalLoss": 0.8,
+      "discrete": 2,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      "sum": 3,
+      "treeLoss": 9,
+      "globalLoss": 1.8000000000000003,
+      "discrete": 3,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "sum": 4,
+      "treeLoss": 16,
+      "globalLoss": 3.2,
+      "discrete": 4,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "sum": -3,
+      "treeLoss": 9,
+      "globalLoss": 1.7999999999999998,
+      "discrete": 3,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        1,
+        -1,
+        -1,
+        -1,
+        0
+      ],
+      "sum": -2,
+      "treeLoss": 4,
+      "globalLoss": 0.8,
+      "discrete": 2,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        1,
+        -1,
+        -1,
+        -1,
+        1
+      ],
+      "sum": -1,
+      "treeLoss": 1,
+      "globalLoss": 0.19999999999999998,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        1,
+        -1,
+        -1,
+        0,
+        -1
+      ],
+      "sum": -2,
+      "treeLoss": 4,
+      "globalLoss": 0.8,
+      "discrete": 2,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        1,
+        -1,
+        -1,
+        0,
+        0
+      ],
+      "sum": -1,
+      "treeLoss": 1,
+      "globalLoss": 0.19999999999999998,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        1,
+        -1,
+        -1,
+        0,
+        1
+      ],
+      "sum": 0,
+      "treeLoss": 0,
+      "globalLoss": 0,
+      "discrete": 0,
+      "compatible": true
+    },
+    {
+      "n": 5,
+      "b": [
+        1,
+        -1,
+        -1,
+        1,
+        -1
+      ],
+      "sum": -1,
+      "treeLoss": 1,
+      "globalLoss": 0.19999999999999998,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        1,
+        -1,
+        -1,
+        1,
+        0
+      ],
+      "sum": 0,
+      "treeLoss": 0,
+      "globalLoss": 0,
+      "discrete": 0,
+      "compatible": true
+    },
+    {
+      "n": 5,
+      "b": [
+        1,
+        -1,
+        -1,
+        1,
+        1
+      ],
+      "sum": 1,
+      "treeLoss": 1,
+      "globalLoss": 0.19999999999999998,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        1,
+        -1,
+        0,
+        -1,
+        -1
+      ],
+      "sum": -2,
+      "treeLoss": 4,
+      "globalLoss": 0.8,
+      "discrete": 2,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        1,
+        -1,
+        0,
+        -1,
+        0
+      ],
+      "sum": -1,
+      "treeLoss": 1,
+      "globalLoss": 0.19999999999999996,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        1,
+        -1,
+        0,
+        -1,
+        1
+      ],
+      "sum": 0,
+      "treeLoss": 0,
+      "globalLoss": 0,
+      "discrete": 0,
+      "compatible": true
+    },
+    {
+      "n": 5,
+      "b": [
+        1,
+        -1,
+        0,
+        0,
+        -1
+      ],
+      "sum": -1,
+      "treeLoss": 1,
+      "globalLoss": 0.19999999999999998,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        1,
+        -1,
+        0,
+        0,
+        0
+      ],
+      "sum": 0,
+      "treeLoss": 0,
+      "globalLoss": 0,
+      "discrete": 0,
+      "compatible": true
+    },
+    {
+      "n": 5,
+      "b": [
+        1,
+        -1,
+        0,
+        0,
+        1
+      ],
+      "sum": 1,
+      "treeLoss": 1,
+      "globalLoss": 0.19999999999999998,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        1,
+        -1,
+        0,
+        1,
+        -1
+      ],
+      "sum": 0,
+      "treeLoss": 0,
+      "globalLoss": 0,
+      "discrete": 0,
+      "compatible": true
+    },
+    {
+      "n": 5,
+      "b": [
+        1,
+        -1,
+        0,
+        1,
+        0
+      ],
+      "sum": 1,
+      "treeLoss": 1,
+      "globalLoss": 0.19999999999999996,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        1,
+        -1,
+        0,
+        1,
+        1
+      ],
+      "sum": 2,
+      "treeLoss": 4,
+      "globalLoss": 0.7999999999999999,
+      "discrete": 2,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        1,
+        -1,
+        1,
+        -1,
+        -1
+      ],
+      "sum": -1,
+      "treeLoss": 1,
+      "globalLoss": 0.19999999999999998,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        1,
+        -1,
+        1,
+        -1,
+        0
+      ],
+      "sum": 0,
+      "treeLoss": 0,
+      "globalLoss": 0,
+      "discrete": 0,
+      "compatible": true
+    },
+    {
+      "n": 5,
+      "b": [
+        1,
+        -1,
+        1,
+        -1,
+        1
+      ],
+      "sum": 1,
+      "treeLoss": 1,
+      "globalLoss": 0.19999999999999998,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        1,
+        -1,
+        1,
+        0,
+        -1
+      ],
+      "sum": 0,
+      "treeLoss": 0,
+      "globalLoss": 0,
+      "discrete": 0,
+      "compatible": true
+    },
+    {
+      "n": 5,
+      "b": [
+        1,
+        -1,
+        1,
+        0,
+        0
+      ],
+      "sum": 1,
+      "treeLoss": 1,
+      "globalLoss": 0.19999999999999998,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        1,
+        -1,
+        1,
+        0,
+        1
+      ],
+      "sum": 2,
+      "treeLoss": 4,
+      "globalLoss": 0.7999999999999999,
+      "discrete": 2,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        1,
+        -1,
+        1,
+        1,
+        -1
+      ],
+      "sum": 1,
+      "treeLoss": 1,
+      "globalLoss": 0.19999999999999998,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        1,
+        -1,
+        1,
+        1,
+        0
+      ],
+      "sum": 2,
+      "treeLoss": 4,
+      "globalLoss": 0.7999999999999999,
+      "discrete": 2,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        1,
+        -1,
+        1,
+        1,
+        1
+      ],
+      "sum": 3,
+      "treeLoss": 9,
+      "globalLoss": 1.8,
+      "discrete": 3,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        1,
+        0,
+        -1,
+        -1,
+        -1
+      ],
+      "sum": -2,
+      "treeLoss": 4,
+      "globalLoss": 0.8,
+      "discrete": 2,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        1,
+        0,
+        -1,
+        -1,
+        0
+      ],
+      "sum": -1,
+      "treeLoss": 1,
+      "globalLoss": 0.19999999999999996,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        1,
+        0,
+        -1,
+        -1,
+        1
+      ],
+      "sum": 0,
+      "treeLoss": 0,
+      "globalLoss": 0,
+      "discrete": 0,
+      "compatible": true
+    },
+    {
+      "n": 5,
+      "b": [
+        1,
+        0,
+        -1,
+        0,
+        -1
+      ],
+      "sum": -1,
+      "treeLoss": 1,
+      "globalLoss": 0.19999999999999998,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        1,
+        0,
+        -1,
+        0,
+        0
+      ],
+      "sum": 0,
+      "treeLoss": 0,
+      "globalLoss": 0,
+      "discrete": 0,
+      "compatible": true
+    },
+    {
+      "n": 5,
+      "b": [
+        1,
+        0,
+        -1,
+        0,
+        1
+      ],
+      "sum": 1,
+      "treeLoss": 1,
+      "globalLoss": 0.19999999999999998,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        1,
+        0,
+        -1,
+        1,
+        -1
+      ],
+      "sum": 0,
+      "treeLoss": 0,
+      "globalLoss": 0,
+      "discrete": 0,
+      "compatible": true
+    },
+    {
+      "n": 5,
+      "b": [
+        1,
+        0,
+        -1,
+        1,
+        0
+      ],
+      "sum": 1,
+      "treeLoss": 1,
+      "globalLoss": 0.19999999999999996,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        1,
+        0,
+        -1,
+        1,
+        1
+      ],
+      "sum": 2,
+      "treeLoss": 4,
+      "globalLoss": 0.8,
+      "discrete": 2,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        1,
+        0,
+        0,
+        -1,
+        -1
+      ],
+      "sum": -1,
+      "treeLoss": 1,
+      "globalLoss": 0.19999999999999998,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        1,
+        0,
+        0,
+        -1,
+        0
+      ],
+      "sum": 0,
+      "treeLoss": 0,
+      "globalLoss": 0,
+      "discrete": 0,
+      "compatible": true
+    },
+    {
+      "n": 5,
+      "b": [
+        1,
+        0,
+        0,
+        -1,
+        1
+      ],
+      "sum": 1,
+      "treeLoss": 1,
+      "globalLoss": 0.2,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        1,
+        0,
+        0,
+        0,
+        -1
+      ],
+      "sum": 0,
+      "treeLoss": 0,
+      "globalLoss": 0,
+      "discrete": 0,
+      "compatible": true
+    },
+    {
+      "n": 5,
+      "b": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sum": 1,
+      "treeLoss": 1,
+      "globalLoss": 0.2,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "sum": 2,
+      "treeLoss": 4,
+      "globalLoss": 0.8,
+      "discrete": 2,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        1,
+        0,
+        0,
+        1,
+        -1
+      ],
+      "sum": 1,
+      "treeLoss": 1,
+      "globalLoss": 0.2,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "sum": 2,
+      "treeLoss": 4,
+      "globalLoss": 0.8,
+      "discrete": 2,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "sum": 3,
+      "treeLoss": 9,
+      "globalLoss": 1.8,
+      "discrete": 3,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        1,
+        0,
+        1,
+        -1,
+        -1
+      ],
+      "sum": 0,
+      "treeLoss": 0,
+      "globalLoss": 0,
+      "discrete": 0,
+      "compatible": true
+    },
+    {
+      "n": 5,
+      "b": [
+        1,
+        0,
+        1,
+        -1,
+        0
+      ],
+      "sum": 1,
+      "treeLoss": 1,
+      "globalLoss": 0.19999999999999996,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        1,
+        0,
+        1,
+        -1,
+        1
+      ],
+      "sum": 2,
+      "treeLoss": 4,
+      "globalLoss": 0.7999999999999999,
+      "discrete": 2,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        1,
+        0,
+        1,
+        0,
+        -1
+      ],
+      "sum": 1,
+      "treeLoss": 1,
+      "globalLoss": 0.19999999999999998,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "sum": 2,
+      "treeLoss": 4,
+      "globalLoss": 0.8,
+      "discrete": 2,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "sum": 3,
+      "treeLoss": 9,
+      "globalLoss": 1.8,
+      "discrete": 3,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        1,
+        0,
+        1,
+        1,
+        -1
+      ],
+      "sum": 2,
+      "treeLoss": 4,
+      "globalLoss": 0.8,
+      "discrete": 2,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "sum": 3,
+      "treeLoss": 9,
+      "globalLoss": 1.8000000000000003,
+      "discrete": 3,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "sum": 4,
+      "treeLoss": 16,
+      "globalLoss": 3.2,
+      "discrete": 4,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        1,
+        1,
+        -1,
+        -1,
+        -1
+      ],
+      "sum": -1,
+      "treeLoss": 1,
+      "globalLoss": 0.19999999999999998,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        1,
+        1,
+        -1,
+        -1,
+        0
+      ],
+      "sum": 0,
+      "treeLoss": 0,
+      "globalLoss": 0,
+      "discrete": 0,
+      "compatible": true
+    },
+    {
+      "n": 5,
+      "b": [
+        1,
+        1,
+        -1,
+        -1,
+        1
+      ],
+      "sum": 1,
+      "treeLoss": 1,
+      "globalLoss": 0.19999999999999998,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        1,
+        1,
+        -1,
+        0,
+        -1
+      ],
+      "sum": 0,
+      "treeLoss": 0,
+      "globalLoss": 0,
+      "discrete": 0,
+      "compatible": true
+    },
+    {
+      "n": 5,
+      "b": [
+        1,
+        1,
+        -1,
+        0,
+        0
+      ],
+      "sum": 1,
+      "treeLoss": 1,
+      "globalLoss": 0.19999999999999998,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        1,
+        1,
+        -1,
+        0,
+        1
+      ],
+      "sum": 2,
+      "treeLoss": 4,
+      "globalLoss": 0.7999999999999999,
+      "discrete": 2,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        1,
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "sum": 1,
+      "treeLoss": 1,
+      "globalLoss": 0.19999999999999998,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        1,
+        1,
+        -1,
+        1,
+        0
+      ],
+      "sum": 2,
+      "treeLoss": 4,
+      "globalLoss": 0.7999999999999999,
+      "discrete": 2,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        1,
+        1,
+        -1,
+        1,
+        1
+      ],
+      "sum": 3,
+      "treeLoss": 9,
+      "globalLoss": 1.7999999999999998,
+      "discrete": 3,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        1,
+        1,
+        0,
+        -1,
+        -1
+      ],
+      "sum": 0,
+      "treeLoss": 0,
+      "globalLoss": 0,
+      "discrete": 0,
+      "compatible": true
+    },
+    {
+      "n": 5,
+      "b": [
+        1,
+        1,
+        0,
+        -1,
+        0
+      ],
+      "sum": 1,
+      "treeLoss": 1,
+      "globalLoss": 0.19999999999999996,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        1,
+        1,
+        0,
+        -1,
+        1
+      ],
+      "sum": 2,
+      "treeLoss": 4,
+      "globalLoss": 0.7999999999999999,
+      "discrete": 2,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        1,
+        1,
+        0,
+        0,
+        -1
+      ],
+      "sum": 1,
+      "treeLoss": 1,
+      "globalLoss": 0.19999999999999998,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sum": 2,
+      "treeLoss": 4,
+      "globalLoss": 0.8,
+      "discrete": 2,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "sum": 3,
+      "treeLoss": 9,
+      "globalLoss": 1.7999999999999998,
+      "discrete": 3,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        1,
+        1,
+        0,
+        1,
+        -1
+      ],
+      "sum": 2,
+      "treeLoss": 4,
+      "globalLoss": 0.7999999999999999,
+      "discrete": 2,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "sum": 3,
+      "treeLoss": 9,
+      "globalLoss": 1.7999999999999998,
+      "discrete": 3,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "sum": 4,
+      "treeLoss": 16,
+      "globalLoss": 3.2,
+      "discrete": 4,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        1,
+        1,
+        1,
+        -1,
+        -1
+      ],
+      "sum": 1,
+      "treeLoss": 1,
+      "globalLoss": 0.19999999999999998,
+      "discrete": 1,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        1,
+        1,
+        1,
+        -1,
+        0
+      ],
+      "sum": 2,
+      "treeLoss": 4,
+      "globalLoss": 0.7999999999999998,
+      "discrete": 2,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        1,
+        1,
+        1,
+        -1,
+        1
+      ],
+      "sum": 3,
+      "treeLoss": 9,
+      "globalLoss": 1.8,
+      "discrete": 3,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        1,
+        1,
+        1,
+        0,
+        -1
+      ],
+      "sum": 2,
+      "treeLoss": 4,
+      "globalLoss": 0.7999999999999999,
+      "discrete": 2,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "sum": 3,
+      "treeLoss": 9,
+      "globalLoss": 1.8,
+      "discrete": 3,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      "sum": 4,
+      "treeLoss": 16,
+      "globalLoss": 3.2,
+      "discrete": 4,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        1,
+        1,
+        1,
+        1,
+        -1
+      ],
+      "sum": 3,
+      "treeLoss": 9,
+      "globalLoss": 1.8,
+      "discrete": 3,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "sum": 4,
+      "treeLoss": 16,
+      "globalLoss": 3.2,
+      "discrete": 4,
+      "compatible": false
+    },
+    {
+      "n": 5,
+      "b": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "sum": 5,
+      "treeLoss": 25,
+      "globalLoss": 5,
+      "discrete": 5,
+      "compatible": false
+    }
+  ]
+}
