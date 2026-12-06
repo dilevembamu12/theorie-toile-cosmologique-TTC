@@ -1,0 +1,42 @@
+[
+  {
+    "method": "unconstrained",
+    "cases": 81,
+    "unsafeTrajectories": 72,
+    "unsafeSteps": 2858,
+    "increases": 0,
+    "meanGap": -12.2112272028702,
+    "optimal": 7,
+    "meanTrials": 40
+  },
+  {
+    "method": "projected",
+    "cases": 81,
+    "unsafeTrajectories": 0,
+    "unsafeSteps": 0,
+    "increases": 0,
+    "meanGap": 0.000008833384695995276,
+    "optimal": 77,
+    "meanTrials": 40
+  },
+  {
+    "method": "backtracking",
+    "cases": 81,
+    "unsafeTrajectories": 0,
+    "unsafeSteps": 0,
+    "increases": 0,
+    "meanGap": 0,
+    "optimal": 81,
+    "meanTrials": 40
+  },
+  {
+    "method": "coordinate",
+    "cases": 81,
+    "unsafeTrajectories": 0,
+    "unsafeSteps": 0,
+    "increases": 0,
+    "meanGap": 0.47453703703703703,
+    "optimal": 72,
+    "meanTrials": 0
+  }
+]
