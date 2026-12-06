@@ -1,0 +1,21 @@
+{
+  "counts": {
+    "B_zero": 21,
+    "B_lipschitz": 63,
+    "B_units": 63,
+    "B_antisymmetry": 81,
+    "B_transitivity": 729,
+    "G_split_weight": 45,
+    "F_detection": 300,
+    "I_backtracking_rejects": 1
+  },
+  "total": 1303,
+  "backtracking": {
+    "rejections": 4,
+    "h": 0.0625,
+    "x": 0.75,
+    "y": 0.5,
+    "initial": 0.5,
+    "final": 0
+  }
+}
