@@ -1,0 +1,27 @@
+name: TTC-TIC D0 numerical reference
+on:
+  workflow_dispatch:
+  push:
+    branches: [research/ttc-tic]
+    paths:
+      - 'research/TTC-TIC/d0/**'
+      - '.github/workflows/ttc-tic-d0.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    if: github.ref == 'refs/heads/research/ttc-tic'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: python -m pip install numpy
+      - run: python research/TTC-TIC/d0/check.py > d0-results.json
+      - run: python -c "import json; d=json.load(open('d0-results.json')); assert d['converged_1e_6']==24; print(json.dumps(d,indent=2))"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ttc-tic-d0-results
+          path: d0-results.json
