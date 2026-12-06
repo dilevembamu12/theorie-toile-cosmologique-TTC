@@ -1,0 +1,11 @@
+{
+  "profileCount": 125,
+  "pairs": 7750,
+  "dominated": 3250,
+  "paretoFailures": 0,
+  "dupReversals": 300,
+  "dupChanges": 1361,
+  "balancedDisagree": 432,
+  "robust": 1000,
+  "ambiguous": 6750
+}
