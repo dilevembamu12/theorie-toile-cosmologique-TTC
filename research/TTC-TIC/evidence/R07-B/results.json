@@ -1,0 +1,16 @@
+{
+  "decision": {
+    "cells": 61440,
+    "unsafeNominal": 44800,
+    "strictInfo": 18416,
+    "noRobustAction": 34064
+  },
+  "nonanticipation": {
+    "policies": 256,
+    "causal": 16,
+    "leaky": 240,
+    "causalBest": 4,
+    "leakyBest": 8
+  },
+  "checks": 123136
+}
