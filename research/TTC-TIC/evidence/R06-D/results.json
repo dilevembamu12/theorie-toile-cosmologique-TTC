@@ -1,0 +1,21 @@
+{
+  "path": {
+    "cases": 225,
+    "sat": 207,
+    "acReject": 18
+  },
+  "triangle": {
+    "cases": 3375,
+    "sat": 2397,
+    "acReject": 974,
+    "missed": 4,
+    "musSizes": [
+      0,
+      0,
+      810,
+      268
+    ],
+    "multiMUS": 92
+  },
+  "checks": 5424
+}
