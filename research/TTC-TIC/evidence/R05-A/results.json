@@ -1,0 +1,3537 @@
+{
+  "summary": [
+    {
+      "channel": "fullPhase",
+      "cases": 36,
+      "phaseIdentified": 36,
+      "cycleIdentified": 0,
+      "gateIdentified": 36,
+      "unsafe": 0,
+      "blockedValid": 0
+    },
+    {
+      "channel": "quadrant",
+      "cases": 36,
+      "phaseIdentified": 0,
+      "cycleIdentified": 0,
+      "gateIdentified": 36,
+      "unsafe": 0,
+      "blockedValid": 0
+    },
+    {
+      "channel": "cosineSymmetry",
+      "cases": 36,
+      "phaseIdentified": 6,
+      "cycleIdentified": 0,
+      "gateIdentified": 18,
+      "unsafe": 0,
+      "blockedValid": 9
+    },
+    {
+      "channel": "phaseAndCycle",
+      "cases": 36,
+      "phaseIdentified": 36,
+      "cycleIdentified": 36,
+      "gateIdentified": 36,
+      "unsafe": 0,
+      "blockedValid": 0
+    },
+    {
+      "channel": "constant",
+      "cases": 36,
+      "phaseIdentified": 0,
+      "cycleIdentified": 0,
+      "gateIdentified": 0,
+      "unsafe": 0,
+      "blockedValid": 9
+    }
+  ],
+  "rows": [
+    {
+      "channel": "fullPhase",
+      "t": 0,
+      "phases": [
+        0
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": true,
+      "cycleIdentified": false,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "fullPhase",
+      "t": 1,
+      "phases": [
+        1
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": true,
+      "cycleIdentified": false,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "fullPhase",
+      "t": 2,
+      "phases": [
+        2
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": true,
+      "cycleIdentified": false,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "fullPhase",
+      "t": 3,
+      "phases": [
+        3
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": true,
+      "cycleIdentified": false,
+      "gateIdentified": true,
+      "robustAllow": true,
+      "actualAllow": true
+    },
+    {
+      "channel": "fullPhase",
+      "t": 4,
+      "phases": [
+        4
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": true,
+      "cycleIdentified": false,
+      "gateIdentified": true,
+      "robustAllow": true,
+      "actualAllow": true
+    },
+    {
+      "channel": "fullPhase",
+      "t": 5,
+      "phases": [
+        5
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": true,
+      "cycleIdentified": false,
+      "gateIdentified": true,
+      "robustAllow": true,
+      "actualAllow": true
+    },
+    {
+      "channel": "fullPhase",
+      "t": 6,
+      "phases": [
+        6
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": true,
+      "cycleIdentified": false,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "fullPhase",
+      "t": 7,
+      "phases": [
+        7
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": true,
+      "cycleIdentified": false,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "fullPhase",
+      "t": 8,
+      "phases": [
+        8
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": true,
+      "cycleIdentified": false,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "fullPhase",
+      "t": 9,
+      "phases": [
+        9
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": true,
+      "cycleIdentified": false,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "fullPhase",
+      "t": 10,
+      "phases": [
+        10
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": true,
+      "cycleIdentified": false,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "fullPhase",
+      "t": 11,
+      "phases": [
+        11
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": true,
+      "cycleIdentified": false,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "fullPhase",
+      "t": 12,
+      "phases": [
+        0
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": true,
+      "cycleIdentified": false,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "fullPhase",
+      "t": 13,
+      "phases": [
+        1
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": true,
+      "cycleIdentified": false,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "fullPhase",
+      "t": 14,
+      "phases": [
+        2
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": true,
+      "cycleIdentified": false,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "fullPhase",
+      "t": 15,
+      "phases": [
+        3
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": true,
+      "cycleIdentified": false,
+      "gateIdentified": true,
+      "robustAllow": true,
+      "actualAllow": true
+    },
+    {
+      "channel": "fullPhase",
+      "t": 16,
+      "phases": [
+        4
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": true,
+      "cycleIdentified": false,
+      "gateIdentified": true,
+      "robustAllow": true,
+      "actualAllow": true
+    },
+    {
+      "channel": "fullPhase",
+      "t": 17,
+      "phases": [
+        5
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": true,
+      "cycleIdentified": false,
+      "gateIdentified": true,
+      "robustAllow": true,
+      "actualAllow": true
+    },
+    {
+      "channel": "fullPhase",
+      "t": 18,
+      "phases": [
+        6
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": true,
+      "cycleIdentified": false,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "fullPhase",
+      "t": 19,
+      "phases": [
+        7
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": true,
+      "cycleIdentified": false,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "fullPhase",
+      "t": 20,
+      "phases": [
+        8
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": true,
+      "cycleIdentified": false,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "fullPhase",
+      "t": 21,
+      "phases": [
+        9
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": true,
+      "cycleIdentified": false,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "fullPhase",
+      "t": 22,
+      "phases": [
+        10
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": true,
+      "cycleIdentified": false,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "fullPhase",
+      "t": 23,
+      "phases": [
+        11
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": true,
+      "cycleIdentified": false,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "fullPhase",
+      "t": 24,
+      "phases": [
+        0
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": true,
+      "cycleIdentified": false,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "fullPhase",
+      "t": 25,
+      "phases": [
+        1
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": true,
+      "cycleIdentified": false,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "fullPhase",
+      "t": 26,
+      "phases": [
+        2
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": true,
+      "cycleIdentified": false,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "fullPhase",
+      "t": 27,
+      "phases": [
+        3
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": true,
+      "cycleIdentified": false,
+      "gateIdentified": true,
+      "robustAllow": true,
+      "actualAllow": true
+    },
+    {
+      "channel": "fullPhase",
+      "t": 28,
+      "phases": [
+        4
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": true,
+      "cycleIdentified": false,
+      "gateIdentified": true,
+      "robustAllow": true,
+      "actualAllow": true
+    },
+    {
+      "channel": "fullPhase",
+      "t": 29,
+      "phases": [
+        5
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": true,
+      "cycleIdentified": false,
+      "gateIdentified": true,
+      "robustAllow": true,
+      "actualAllow": true
+    },
+    {
+      "channel": "fullPhase",
+      "t": 30,
+      "phases": [
+        6
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": true,
+      "cycleIdentified": false,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "fullPhase",
+      "t": 31,
+      "phases": [
+        7
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": true,
+      "cycleIdentified": false,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "fullPhase",
+      "t": 32,
+      "phases": [
+        8
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": true,
+      "cycleIdentified": false,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "fullPhase",
+      "t": 33,
+      "phases": [
+        9
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": true,
+      "cycleIdentified": false,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "fullPhase",
+      "t": 34,
+      "phases": [
+        10
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": true,
+      "cycleIdentified": false,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "fullPhase",
+      "t": 35,
+      "phases": [
+        11
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": true,
+      "cycleIdentified": false,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "quadrant",
+      "t": 0,
+      "phases": [
+        0,
+        1,
+        2
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "quadrant",
+      "t": 1,
+      "phases": [
+        0,
+        1,
+        2
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "quadrant",
+      "t": 2,
+      "phases": [
+        0,
+        1,
+        2
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "quadrant",
+      "t": 3,
+      "phases": [
+        3,
+        4,
+        5
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": true,
+      "robustAllow": true,
+      "actualAllow": true
+    },
+    {
+      "channel": "quadrant",
+      "t": 4,
+      "phases": [
+        3,
+        4,
+        5
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": true,
+      "robustAllow": true,
+      "actualAllow": true
+    },
+    {
+      "channel": "quadrant",
+      "t": 5,
+      "phases": [
+        3,
+        4,
+        5
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": true,
+      "robustAllow": true,
+      "actualAllow": true
+    },
+    {
+      "channel": "quadrant",
+      "t": 6,
+      "phases": [
+        6,
+        7,
+        8
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "quadrant",
+      "t": 7,
+      "phases": [
+        6,
+        7,
+        8
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "quadrant",
+      "t": 8,
+      "phases": [
+        6,
+        7,
+        8
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "quadrant",
+      "t": 9,
+      "phases": [
+        9,
+        10,
+        11
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "quadrant",
+      "t": 10,
+      "phases": [
+        9,
+        10,
+        11
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "quadrant",
+      "t": 11,
+      "phases": [
+        9,
+        10,
+        11
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "quadrant",
+      "t": 12,
+      "phases": [
+        0,
+        1,
+        2
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "quadrant",
+      "t": 13,
+      "phases": [
+        0,
+        1,
+        2
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "quadrant",
+      "t": 14,
+      "phases": [
+        0,
+        1,
+        2
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "quadrant",
+      "t": 15,
+      "phases": [
+        3,
+        4,
+        5
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": true,
+      "robustAllow": true,
+      "actualAllow": true
+    },
+    {
+      "channel": "quadrant",
+      "t": 16,
+      "phases": [
+        3,
+        4,
+        5
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": true,
+      "robustAllow": true,
+      "actualAllow": true
+    },
+    {
+      "channel": "quadrant",
+      "t": 17,
+      "phases": [
+        3,
+        4,
+        5
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": true,
+      "robustAllow": true,
+      "actualAllow": true
+    },
+    {
+      "channel": "quadrant",
+      "t": 18,
+      "phases": [
+        6,
+        7,
+        8
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "quadrant",
+      "t": 19,
+      "phases": [
+        6,
+        7,
+        8
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "quadrant",
+      "t": 20,
+      "phases": [
+        6,
+        7,
+        8
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "quadrant",
+      "t": 21,
+      "phases": [
+        9,
+        10,
+        11
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "quadrant",
+      "t": 22,
+      "phases": [
+        9,
+        10,
+        11
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "quadrant",
+      "t": 23,
+      "phases": [
+        9,
+        10,
+        11
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "quadrant",
+      "t": 24,
+      "phases": [
+        0,
+        1,
+        2
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "quadrant",
+      "t": 25,
+      "phases": [
+        0,
+        1,
+        2
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "quadrant",
+      "t": 26,
+      "phases": [
+        0,
+        1,
+        2
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "quadrant",
+      "t": 27,
+      "phases": [
+        3,
+        4,
+        5
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": true,
+      "robustAllow": true,
+      "actualAllow": true
+    },
+    {
+      "channel": "quadrant",
+      "t": 28,
+      "phases": [
+        3,
+        4,
+        5
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": true,
+      "robustAllow": true,
+      "actualAllow": true
+    },
+    {
+      "channel": "quadrant",
+      "t": 29,
+      "phases": [
+        3,
+        4,
+        5
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": true,
+      "robustAllow": true,
+      "actualAllow": true
+    },
+    {
+      "channel": "quadrant",
+      "t": 30,
+      "phases": [
+        6,
+        7,
+        8
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "quadrant",
+      "t": 31,
+      "phases": [
+        6,
+        7,
+        8
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "quadrant",
+      "t": 32,
+      "phases": [
+        6,
+        7,
+        8
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "quadrant",
+      "t": 33,
+      "phases": [
+        9,
+        10,
+        11
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "quadrant",
+      "t": 34,
+      "phases": [
+        9,
+        10,
+        11
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "quadrant",
+      "t": 35,
+      "phases": [
+        9,
+        10,
+        11
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "cosineSymmetry",
+      "t": 0,
+      "phases": [
+        0
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": true,
+      "cycleIdentified": false,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "cosineSymmetry",
+      "t": 1,
+      "phases": [
+        1,
+        11
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "cosineSymmetry",
+      "t": 2,
+      "phases": [
+        2,
+        10
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "cosineSymmetry",
+      "t": 3,
+      "phases": [
+        3,
+        9
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": false,
+      "robustAllow": false,
+      "actualAllow": true
+    },
+    {
+      "channel": "cosineSymmetry",
+      "t": 4,
+      "phases": [
+        4,
+        8
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": false,
+      "robustAllow": false,
+      "actualAllow": true
+    },
+    {
+      "channel": "cosineSymmetry",
+      "t": 5,
+      "phases": [
+        5,
+        7
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": false,
+      "robustAllow": false,
+      "actualAllow": true
+    },
+    {
+      "channel": "cosineSymmetry",
+      "t": 6,
+      "phases": [
+        6
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": true,
+      "cycleIdentified": false,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "cosineSymmetry",
+      "t": 7,
+      "phases": [
+        5,
+        7
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": false,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "cosineSymmetry",
+      "t": 8,
+      "phases": [
+        4,
+        8
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": false,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "cosineSymmetry",
+      "t": 9,
+      "phases": [
+        3,
+        9
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": false,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "cosineSymmetry",
+      "t": 10,
+      "phases": [
+        2,
+        10
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "cosineSymmetry",
+      "t": 11,
+      "phases": [
+        1,
+        11
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "cosineSymmetry",
+      "t": 12,
+      "phases": [
+        0
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": true,
+      "cycleIdentified": false,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "cosineSymmetry",
+      "t": 13,
+      "phases": [
+        1,
+        11
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "cosineSymmetry",
+      "t": 14,
+      "phases": [
+        2,
+        10
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "cosineSymmetry",
+      "t": 15,
+      "phases": [
+        3,
+        9
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": false,
+      "robustAllow": false,
+      "actualAllow": true
+    },
+    {
+      "channel": "cosineSymmetry",
+      "t": 16,
+      "phases": [
+        4,
+        8
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": false,
+      "robustAllow": false,
+      "actualAllow": true
+    },
+    {
+      "channel": "cosineSymmetry",
+      "t": 17,
+      "phases": [
+        5,
+        7
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": false,
+      "robustAllow": false,
+      "actualAllow": true
+    },
+    {
+      "channel": "cosineSymmetry",
+      "t": 18,
+      "phases": [
+        6
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": true,
+      "cycleIdentified": false,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "cosineSymmetry",
+      "t": 19,
+      "phases": [
+        5,
+        7
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": false,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "cosineSymmetry",
+      "t": 20,
+      "phases": [
+        4,
+        8
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": false,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "cosineSymmetry",
+      "t": 21,
+      "phases": [
+        3,
+        9
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": false,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "cosineSymmetry",
+      "t": 22,
+      "phases": [
+        2,
+        10
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "cosineSymmetry",
+      "t": 23,
+      "phases": [
+        1,
+        11
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "cosineSymmetry",
+      "t": 24,
+      "phases": [
+        0
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": true,
+      "cycleIdentified": false,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "cosineSymmetry",
+      "t": 25,
+      "phases": [
+        1,
+        11
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "cosineSymmetry",
+      "t": 26,
+      "phases": [
+        2,
+        10
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "cosineSymmetry",
+      "t": 27,
+      "phases": [
+        3,
+        9
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": false,
+      "robustAllow": false,
+      "actualAllow": true
+    },
+    {
+      "channel": "cosineSymmetry",
+      "t": 28,
+      "phases": [
+        4,
+        8
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": false,
+      "robustAllow": false,
+      "actualAllow": true
+    },
+    {
+      "channel": "cosineSymmetry",
+      "t": 29,
+      "phases": [
+        5,
+        7
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": false,
+      "robustAllow": false,
+      "actualAllow": true
+    },
+    {
+      "channel": "cosineSymmetry",
+      "t": 30,
+      "phases": [
+        6
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": true,
+      "cycleIdentified": false,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "cosineSymmetry",
+      "t": 31,
+      "phases": [
+        5,
+        7
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": false,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "cosineSymmetry",
+      "t": 32,
+      "phases": [
+        4,
+        8
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": false,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "cosineSymmetry",
+      "t": 33,
+      "phases": [
+        3,
+        9
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": false,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "cosineSymmetry",
+      "t": 34,
+      "phases": [
+        2,
+        10
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "cosineSymmetry",
+      "t": 35,
+      "phases": [
+        1,
+        11
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "phaseAndCycle",
+      "t": 0,
+      "phases": [
+        0
+      ],
+      "cycles": [
+        0
+      ],
+      "phaseIdentified": true,
+      "cycleIdentified": true,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "phaseAndCycle",
+      "t": 1,
+      "phases": [
+        1
+      ],
+      "cycles": [
+        0
+      ],
+      "phaseIdentified": true,
+      "cycleIdentified": true,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "phaseAndCycle",
+      "t": 2,
+      "phases": [
+        2
+      ],
+      "cycles": [
+        0
+      ],
+      "phaseIdentified": true,
+      "cycleIdentified": true,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "phaseAndCycle",
+      "t": 3,
+      "phases": [
+        3
+      ],
+      "cycles": [
+        0
+      ],
+      "phaseIdentified": true,
+      "cycleIdentified": true,
+      "gateIdentified": true,
+      "robustAllow": true,
+      "actualAllow": true
+    },
+    {
+      "channel": "phaseAndCycle",
+      "t": 4,
+      "phases": [
+        4
+      ],
+      "cycles": [
+        0
+      ],
+      "phaseIdentified": true,
+      "cycleIdentified": true,
+      "gateIdentified": true,
+      "robustAllow": true,
+      "actualAllow": true
+    },
+    {
+      "channel": "phaseAndCycle",
+      "t": 5,
+      "phases": [
+        5
+      ],
+      "cycles": [
+        0
+      ],
+      "phaseIdentified": true,
+      "cycleIdentified": true,
+      "gateIdentified": true,
+      "robustAllow": true,
+      "actualAllow": true
+    },
+    {
+      "channel": "phaseAndCycle",
+      "t": 6,
+      "phases": [
+        6
+      ],
+      "cycles": [
+        0
+      ],
+      "phaseIdentified": true,
+      "cycleIdentified": true,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "phaseAndCycle",
+      "t": 7,
+      "phases": [
+        7
+      ],
+      "cycles": [
+        0
+      ],
+      "phaseIdentified": true,
+      "cycleIdentified": true,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "phaseAndCycle",
+      "t": 8,
+      "phases": [
+        8
+      ],
+      "cycles": [
+        0
+      ],
+      "phaseIdentified": true,
+      "cycleIdentified": true,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "phaseAndCycle",
+      "t": 9,
+      "phases": [
+        9
+      ],
+      "cycles": [
+        0
+      ],
+      "phaseIdentified": true,
+      "cycleIdentified": true,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "phaseAndCycle",
+      "t": 10,
+      "phases": [
+        10
+      ],
+      "cycles": [
+        0
+      ],
+      "phaseIdentified": true,
+      "cycleIdentified": true,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "phaseAndCycle",
+      "t": 11,
+      "phases": [
+        11
+      ],
+      "cycles": [
+        0
+      ],
+      "phaseIdentified": true,
+      "cycleIdentified": true,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "phaseAndCycle",
+      "t": 12,
+      "phases": [
+        0
+      ],
+      "cycles": [
+        1
+      ],
+      "phaseIdentified": true,
+      "cycleIdentified": true,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "phaseAndCycle",
+      "t": 13,
+      "phases": [
+        1
+      ],
+      "cycles": [
+        1
+      ],
+      "phaseIdentified": true,
+      "cycleIdentified": true,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "phaseAndCycle",
+      "t": 14,
+      "phases": [
+        2
+      ],
+      "cycles": [
+        1
+      ],
+      "phaseIdentified": true,
+      "cycleIdentified": true,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "phaseAndCycle",
+      "t": 15,
+      "phases": [
+        3
+      ],
+      "cycles": [
+        1
+      ],
+      "phaseIdentified": true,
+      "cycleIdentified": true,
+      "gateIdentified": true,
+      "robustAllow": true,
+      "actualAllow": true
+    },
+    {
+      "channel": "phaseAndCycle",
+      "t": 16,
+      "phases": [
+        4
+      ],
+      "cycles": [
+        1
+      ],
+      "phaseIdentified": true,
+      "cycleIdentified": true,
+      "gateIdentified": true,
+      "robustAllow": true,
+      "actualAllow": true
+    },
+    {
+      "channel": "phaseAndCycle",
+      "t": 17,
+      "phases": [
+        5
+      ],
+      "cycles": [
+        1
+      ],
+      "phaseIdentified": true,
+      "cycleIdentified": true,
+      "gateIdentified": true,
+      "robustAllow": true,
+      "actualAllow": true
+    },
+    {
+      "channel": "phaseAndCycle",
+      "t": 18,
+      "phases": [
+        6
+      ],
+      "cycles": [
+        1
+      ],
+      "phaseIdentified": true,
+      "cycleIdentified": true,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "phaseAndCycle",
+      "t": 19,
+      "phases": [
+        7
+      ],
+      "cycles": [
+        1
+      ],
+      "phaseIdentified": true,
+      "cycleIdentified": true,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "phaseAndCycle",
+      "t": 20,
+      "phases": [
+        8
+      ],
+      "cycles": [
+        1
+      ],
+      "phaseIdentified": true,
+      "cycleIdentified": true,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "phaseAndCycle",
+      "t": 21,
+      "phases": [
+        9
+      ],
+      "cycles": [
+        1
+      ],
+      "phaseIdentified": true,
+      "cycleIdentified": true,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "phaseAndCycle",
+      "t": 22,
+      "phases": [
+        10
+      ],
+      "cycles": [
+        1
+      ],
+      "phaseIdentified": true,
+      "cycleIdentified": true,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "phaseAndCycle",
+      "t": 23,
+      "phases": [
+        11
+      ],
+      "cycles": [
+        1
+      ],
+      "phaseIdentified": true,
+      "cycleIdentified": true,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "phaseAndCycle",
+      "t": 24,
+      "phases": [
+        0
+      ],
+      "cycles": [
+        2
+      ],
+      "phaseIdentified": true,
+      "cycleIdentified": true,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "phaseAndCycle",
+      "t": 25,
+      "phases": [
+        1
+      ],
+      "cycles": [
+        2
+      ],
+      "phaseIdentified": true,
+      "cycleIdentified": true,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "phaseAndCycle",
+      "t": 26,
+      "phases": [
+        2
+      ],
+      "cycles": [
+        2
+      ],
+      "phaseIdentified": true,
+      "cycleIdentified": true,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "phaseAndCycle",
+      "t": 27,
+      "phases": [
+        3
+      ],
+      "cycles": [
+        2
+      ],
+      "phaseIdentified": true,
+      "cycleIdentified": true,
+      "gateIdentified": true,
+      "robustAllow": true,
+      "actualAllow": true
+    },
+    {
+      "channel": "phaseAndCycle",
+      "t": 28,
+      "phases": [
+        4
+      ],
+      "cycles": [
+        2
+      ],
+      "phaseIdentified": true,
+      "cycleIdentified": true,
+      "gateIdentified": true,
+      "robustAllow": true,
+      "actualAllow": true
+    },
+    {
+      "channel": "phaseAndCycle",
+      "t": 29,
+      "phases": [
+        5
+      ],
+      "cycles": [
+        2
+      ],
+      "phaseIdentified": true,
+      "cycleIdentified": true,
+      "gateIdentified": true,
+      "robustAllow": true,
+      "actualAllow": true
+    },
+    {
+      "channel": "phaseAndCycle",
+      "t": 30,
+      "phases": [
+        6
+      ],
+      "cycles": [
+        2
+      ],
+      "phaseIdentified": true,
+      "cycleIdentified": true,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "phaseAndCycle",
+      "t": 31,
+      "phases": [
+        7
+      ],
+      "cycles": [
+        2
+      ],
+      "phaseIdentified": true,
+      "cycleIdentified": true,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "phaseAndCycle",
+      "t": 32,
+      "phases": [
+        8
+      ],
+      "cycles": [
+        2
+      ],
+      "phaseIdentified": true,
+      "cycleIdentified": true,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "phaseAndCycle",
+      "t": 33,
+      "phases": [
+        9
+      ],
+      "cycles": [
+        2
+      ],
+      "phaseIdentified": true,
+      "cycleIdentified": true,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "phaseAndCycle",
+      "t": 34,
+      "phases": [
+        10
+      ],
+      "cycles": [
+        2
+      ],
+      "phaseIdentified": true,
+      "cycleIdentified": true,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "phaseAndCycle",
+      "t": 35,
+      "phases": [
+        11
+      ],
+      "cycles": [
+        2
+      ],
+      "phaseIdentified": true,
+      "cycleIdentified": true,
+      "gateIdentified": true,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "constant",
+      "t": 0,
+      "phases": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": false,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "constant",
+      "t": 1,
+      "phases": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": false,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "constant",
+      "t": 2,
+      "phases": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": false,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "constant",
+      "t": 3,
+      "phases": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": false,
+      "robustAllow": false,
+      "actualAllow": true
+    },
+    {
+      "channel": "constant",
+      "t": 4,
+      "phases": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": false,
+      "robustAllow": false,
+      "actualAllow": true
+    },
+    {
+      "channel": "constant",
+      "t": 5,
+      "phases": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": false,
+      "robustAllow": false,
+      "actualAllow": true
+    },
+    {
+      "channel": "constant",
+      "t": 6,
+      "phases": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": false,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "constant",
+      "t": 7,
+      "phases": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": false,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "constant",
+      "t": 8,
+      "phases": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": false,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "constant",
+      "t": 9,
+      "phases": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": false,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "constant",
+      "t": 10,
+      "phases": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": false,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "constant",
+      "t": 11,
+      "phases": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": false,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "constant",
+      "t": 12,
+      "phases": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": false,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "constant",
+      "t": 13,
+      "phases": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": false,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "constant",
+      "t": 14,
+      "phases": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": false,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "constant",
+      "t": 15,
+      "phases": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": false,
+      "robustAllow": false,
+      "actualAllow": true
+    },
+    {
+      "channel": "constant",
+      "t": 16,
+      "phases": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": false,
+      "robustAllow": false,
+      "actualAllow": true
+    },
+    {
+      "channel": "constant",
+      "t": 17,
+      "phases": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": false,
+      "robustAllow": false,
+      "actualAllow": true
+    },
+    {
+      "channel": "constant",
+      "t": 18,
+      "phases": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": false,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "constant",
+      "t": 19,
+      "phases": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": false,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "constant",
+      "t": 20,
+      "phases": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": false,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "constant",
+      "t": 21,
+      "phases": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": false,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "constant",
+      "t": 22,
+      "phases": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": false,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "constant",
+      "t": 23,
+      "phases": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": false,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "constant",
+      "t": 24,
+      "phases": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": false,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "constant",
+      "t": 25,
+      "phases": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": false,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "constant",
+      "t": 26,
+      "phases": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": false,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "constant",
+      "t": 27,
+      "phases": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": false,
+      "robustAllow": false,
+      "actualAllow": true
+    },
+    {
+      "channel": "constant",
+      "t": 28,
+      "phases": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": false,
+      "robustAllow": false,
+      "actualAllow": true
+    },
+    {
+      "channel": "constant",
+      "t": 29,
+      "phases": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": false,
+      "robustAllow": false,
+      "actualAllow": true
+    },
+    {
+      "channel": "constant",
+      "t": 30,
+      "phases": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": false,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "constant",
+      "t": 31,
+      "phases": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": false,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "constant",
+      "t": 32,
+      "phases": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": false,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "constant",
+      "t": 33,
+      "phases": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": false,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "constant",
+      "t": 34,
+      "phases": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": false,
+      "robustAllow": false,
+      "actualAllow": false
+    },
+    {
+      "channel": "constant",
+      "t": 35,
+      "phases": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "cycles": [
+        0,
+        1,
+        2
+      ],
+      "phaseIdentified": false,
+      "cycleIdentified": false,
+      "gateIdentified": false,
+      "robustAllow": false,
+      "actualAllow": false
+    }
+  ]
+}
