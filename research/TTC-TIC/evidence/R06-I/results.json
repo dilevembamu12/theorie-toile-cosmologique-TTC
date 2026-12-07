@@ -1,0 +1,17 @@
+{
+  "repair": {
+    "cases": 32768,
+    "checks": 169071,
+    "impossible": 7057,
+    "feasible": 25711,
+    "greedyWorse": 582,
+    "greedyCost": 29289,
+    "optCost": 28707
+  },
+  "reachability": {
+    "models": 50625,
+    "reachChecks": 101250,
+    "greedyTraps": 56384
+  },
+  "totalChecks": 270321
+}
