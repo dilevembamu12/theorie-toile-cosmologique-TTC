@@ -1,0 +1,82 @@
+{
+  "status": "candidate_not_locked",
+  "source_sha256": "35419d840515fa73d9ea9665f29a3c286924edc12bad2738b800269144629a3a",
+  "output_sha256": "a58d1624ae0c02dd2e7858788e4756bf7fb3b1e52b23dcb379d0cd285c74efe1",
+  "groups": {
+    "development": [
+      "alibaba/fastjson2",
+      "astropy/astropy",
+      "coder/code-server",
+      "element-hq/element-web",
+      "expressjs/express",
+      "facebook/zstd",
+      "fmtlib/fmt",
+      "future-architect/vuls",
+      "google/gson",
+      "googlecontainertools/jib",
+      "huggingface/transformers",
+      "internetarchive/openlibrary",
+      "keras-team/keras",
+      "mwaskom/seaborn",
+      "navidrome/navidrome",
+      "nodebb/nodebb",
+      "pallets/flask",
+      "pylint-dev/pylint",
+      "tokio-rs/bytes"
+    ],
+    "validation": [
+      "ansible/ansible",
+      "anuraghazra/github",
+      "axios/axios",
+      "burntsushi/ripgrep",
+      "elastic/logstash",
+      "flipt-io/flipt",
+      "jqlang/jq",
+      "matplotlib/matplotlib",
+      "pydata/xarray",
+      "pytest-dev/pytest",
+      "serverless/serverless",
+      "sharkdp/bat",
+      "significant-gravitas/autogpt",
+      "simdjson/simdjson",
+      "sphinx-doc/sphinx",
+      "vuejs/core"
+    ],
+    "pilot": [
+      "angular/angular",
+      "catchorg/catch2",
+      "darkreader/darkreader",
+      "gravitational/teleport",
+      "grpc/grpc",
+      "iamkun/dayjs",
+      "langchain-ai/langchain",
+      "mockito/mockito",
+      "nushell/nushell",
+      "prettier/prettier",
+      "psf/requests",
+      "qutebrowser/qutebrowser",
+      "rayon-rs/rayon",
+      "scikit-learn/scikit-learn",
+      "sympy/sympy",
+      "tailwindlabs/tailwindcss",
+      "yt-dlp/yt-dlp",
+      "zeromicro/go"
+    ],
+    "confirmatory": [
+      "clap-rs/clap",
+      "cli/cli",
+      "django/django",
+      "fasterxml/jackson",
+      "mui/material",
+      "nlohmann/json",
+      "ponylang/ponyc",
+      "sveltejs/svelte"
+    ]
+  },
+  "counts": {
+    "development": 237,
+    "validation": 231,
+    "pilot": 160,
+    "confirmatory": 508
+  }
+}
