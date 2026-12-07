@@ -1,0 +1,20 @@
+{
+  "catalogue": 3375,
+  "global": 2397,
+  "pairwise": 2665,
+  "pairwiseButNotGlobal": 268,
+  "minHistogram": [
+    2397,
+    970,
+    8,
+    0
+  ],
+  "checks": 6750,
+  "epistemicChecks": 65536,
+  "counts": {
+    "robust": 6305,
+    "incompatible": 6305,
+    "mixed": 52670,
+    "empty": 256
+  }
+}
