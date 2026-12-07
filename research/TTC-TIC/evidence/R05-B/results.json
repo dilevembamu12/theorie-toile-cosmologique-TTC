@@ -1,0 +1,12 @@
+{
+  "counts": {
+    "common_rotation": 1728,
+    "independent_frame": 20736,
+    "orientation_reversal": 1728,
+    "composition": 1728,
+    "window_covariance": 49140
+  },
+  "total": 75060,
+  "naiveChanges": 17568,
+  "naiveCases": 20736
+}
