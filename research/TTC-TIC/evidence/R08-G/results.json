@@ -1,0 +1,6273 @@
+{
+  "scenarios": 240,
+  "checks": 3084,
+  "means": [
+    {
+      "mode": "fifo",
+      "value": 0.7041666666666667,
+      "cost": 2.995833333333333,
+      "exact": 98
+    },
+    {
+      "mode": "entropy",
+      "value": 0.7166666666666667,
+      "cost": 2.995833333333333,
+      "exact": 104
+    },
+    {
+      "mode": "target",
+      "value": 0.6875,
+      "cost": 0.375,
+      "exact": 90
+    },
+    {
+      "mode": "hybrid",
+      "value": 0.83125,
+      "cost": 2.4833333333333334,
+      "exact": 159
+    }
+  ],
+  "oracle": 0.9458333333333333,
+  "rows": [
+    {
+      "i": 0,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 1,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        }
+      ]
+    },
+    {
+      "i": 2,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        },
+        {
+          "value": 1,
+          "cost": 2,
+          "checks": 2
+        }
+      ]
+    },
+    {
+      "i": 3,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        },
+        {
+          "value": 1,
+          "cost": 2,
+          "checks": 2
+        }
+      ]
+    },
+    {
+      "i": 4,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        }
+      ]
+    },
+    {
+      "i": 5,
+      "opt": 0.5,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 6,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 7,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 8,
+      "opt": 0.5,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 9,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 10,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 11,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 12,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        },
+        {
+          "value": 1,
+          "cost": 2,
+          "checks": 2
+        }
+      ]
+    },
+    {
+      "i": 13,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 1,
+          "cost": 2,
+          "checks": 2
+        }
+      ]
+    },
+    {
+      "i": 14,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        },
+        {
+          "value": 1,
+          "cost": 2,
+          "checks": 2
+        }
+      ]
+    },
+    {
+      "i": 15,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 16,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 17,
+      "opt": 0.5,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 18,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 19,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 20,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 21,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 22,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 23,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        }
+      ]
+    },
+    {
+      "i": 24,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        }
+      ]
+    },
+    {
+      "i": 25,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 26,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 1,
+          "cost": 2,
+          "checks": 2
+        }
+      ]
+    },
+    {
+      "i": 27,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 1,
+          "cost": 2,
+          "checks": 2
+        }
+      ]
+    },
+    {
+      "i": 28,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 1,
+          "cost": 2,
+          "checks": 2
+        }
+      ]
+    },
+    {
+      "i": 29,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        },
+        {
+          "value": 1,
+          "cost": 2,
+          "checks": 2
+        }
+      ]
+    },
+    {
+      "i": 30,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 31,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 32,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 33,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 1,
+          "cost": 2,
+          "checks": 2
+        }
+      ]
+    },
+    {
+      "i": 34,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 1,
+          "cost": 2,
+          "checks": 2
+        }
+      ]
+    },
+    {
+      "i": 35,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 36,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 37,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 38,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        }
+      ]
+    },
+    {
+      "i": 39,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 40,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 41,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        }
+      ]
+    },
+    {
+      "i": 42,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 43,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 44,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 45,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        },
+        {
+          "value": 1,
+          "cost": 2,
+          "checks": 2
+        }
+      ]
+    },
+    {
+      "i": 46,
+      "opt": 0.5,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 47,
+      "opt": 0.5,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 48,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 1,
+          "cost": 2,
+          "checks": 2
+        }
+      ]
+    },
+    {
+      "i": 49,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        }
+      ]
+    },
+    {
+      "i": 50,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 51,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 52,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        }
+      ]
+    },
+    {
+      "i": 53,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 54,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 55,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 56,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 57,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 58,
+      "opt": 0.5,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 59,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        }
+      ]
+    },
+    {
+      "i": 60,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        },
+        {
+          "value": 1,
+          "cost": 2,
+          "checks": 2
+        }
+      ]
+    },
+    {
+      "i": 61,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 62,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        },
+        {
+          "value": 1,
+          "cost": 2,
+          "checks": 2
+        }
+      ]
+    },
+    {
+      "i": 63,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 1,
+          "cost": 2,
+          "checks": 2
+        }
+      ]
+    },
+    {
+      "i": 64,
+      "opt": 0.5,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 65,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 1,
+          "cost": 2,
+          "checks": 2
+        }
+      ]
+    },
+    {
+      "i": 66,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        }
+      ]
+    },
+    {
+      "i": 67,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 68,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 69,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 1,
+          "cost": 2,
+          "checks": 2
+        }
+      ]
+    },
+    {
+      "i": 70,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        },
+        {
+          "value": 1,
+          "cost": 2,
+          "checks": 2
+        }
+      ]
+    },
+    {
+      "i": 71,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 72,
+      "opt": 0.5,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 73,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 74,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 75,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 76,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 77,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 78,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 79,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        },
+        {
+          "value": 1,
+          "cost": 2,
+          "checks": 2
+        }
+      ]
+    },
+    {
+      "i": 80,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 81,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 82,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        },
+        {
+          "value": 1,
+          "cost": 2,
+          "checks": 2
+        }
+      ]
+    },
+    {
+      "i": 83,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        },
+        {
+          "value": 1,
+          "cost": 2,
+          "checks": 2
+        }
+      ]
+    },
+    {
+      "i": 84,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 85,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 86,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        },
+        {
+          "value": 1,
+          "cost": 2,
+          "checks": 2
+        }
+      ]
+    },
+    {
+      "i": 87,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 88,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 89,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        },
+        {
+          "value": 1,
+          "cost": 2,
+          "checks": 2
+        }
+      ]
+    },
+    {
+      "i": 90,
+      "opt": 0.5,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 91,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 92,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 93,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 94,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 95,
+      "opt": 0.5,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 96,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 97,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        }
+      ]
+    },
+    {
+      "i": 98,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 1,
+          "cost": 2,
+          "checks": 2
+        }
+      ]
+    },
+    {
+      "i": 99,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 100,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        },
+        {
+          "value": 1,
+          "cost": 2,
+          "checks": 2
+        }
+      ]
+    },
+    {
+      "i": 101,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 102,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 1,
+          "cost": 2,
+          "checks": 2
+        }
+      ]
+    },
+    {
+      "i": 103,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 2,
+          "checks": 2
+        },
+        {
+          "value": 0.5,
+          "cost": 2,
+          "checks": 2
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        }
+      ]
+    },
+    {
+      "i": 104,
+      "opt": 0.5,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 105,
+      "opt": 0.5,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 106,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        },
+        {
+          "value": 1,
+          "cost": 2,
+          "checks": 2
+        }
+      ]
+    },
+    {
+      "i": 107,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 108,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 109,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 110,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        },
+        {
+          "value": 1,
+          "cost": 2,
+          "checks": 2
+        }
+      ]
+    },
+    {
+      "i": 111,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 112,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 113,
+      "opt": 0.5,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 114,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 115,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        },
+        {
+          "value": 1,
+          "cost": 2,
+          "checks": 2
+        }
+      ]
+    },
+    {
+      "i": 116,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        },
+        {
+          "value": 1,
+          "cost": 2,
+          "checks": 2
+        }
+      ]
+    },
+    {
+      "i": 117,
+      "opt": 0.5,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 118,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        }
+      ]
+    },
+    {
+      "i": 119,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 120,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 121,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 122,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        }
+      ]
+    },
+    {
+      "i": 123,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 124,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        }
+      ]
+    },
+    {
+      "i": 125,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        }
+      ]
+    },
+    {
+      "i": 126,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 127,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 128,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        }
+      ]
+    },
+    {
+      "i": 129,
+      "opt": 0.5,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 130,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        }
+      ]
+    },
+    {
+      "i": 131,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 1,
+          "cost": 2,
+          "checks": 2
+        }
+      ]
+    },
+    {
+      "i": 132,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 133,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        },
+        {
+          "value": 1,
+          "cost": 2,
+          "checks": 2
+        }
+      ]
+    },
+    {
+      "i": 134,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        },
+        {
+          "value": 1,
+          "cost": 2,
+          "checks": 2
+        }
+      ]
+    },
+    {
+      "i": 135,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        },
+        {
+          "value": 1,
+          "cost": 2,
+          "checks": 2
+        }
+      ]
+    },
+    {
+      "i": 136,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        }
+      ]
+    },
+    {
+      "i": 137,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 138,
+      "opt": 0.5,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 139,
+      "opt": 0.5,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 140,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 141,
+      "opt": 0.5,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 142,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 143,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        }
+      ]
+    },
+    {
+      "i": 144,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 145,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        }
+      ]
+    },
+    {
+      "i": 146,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 147,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 148,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 149,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 1,
+          "cost": 2,
+          "checks": 2
+        }
+      ]
+    },
+    {
+      "i": 150,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        }
+      ]
+    },
+    {
+      "i": 151,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 152,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 153,
+      "opt": 0.5,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 154,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 155,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        },
+        {
+          "value": 1,
+          "cost": 2,
+          "checks": 2
+        }
+      ]
+    },
+    {
+      "i": 156,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        }
+      ]
+    },
+    {
+      "i": 157,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 158,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 159,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 160,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        }
+      ]
+    },
+    {
+      "i": 161,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 162,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 163,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 164,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 165,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 166,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 167,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        },
+        {
+          "value": 1,
+          "cost": 2,
+          "checks": 2
+        }
+      ]
+    },
+    {
+      "i": 168,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        },
+        {
+          "value": 1,
+          "cost": 2,
+          "checks": 2
+        }
+      ]
+    },
+    {
+      "i": 169,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        }
+      ]
+    },
+    {
+      "i": 170,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        },
+        {
+          "value": 1,
+          "cost": 2,
+          "checks": 2
+        }
+      ]
+    },
+    {
+      "i": 171,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        },
+        {
+          "value": 1,
+          "cost": 2,
+          "checks": 2
+        }
+      ]
+    },
+    {
+      "i": 172,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 1,
+          "cost": 2,
+          "checks": 2
+        }
+      ]
+    },
+    {
+      "i": 173,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 1,
+          "cost": 2,
+          "checks": 2
+        }
+      ]
+    },
+    {
+      "i": 174,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 175,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 176,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 177,
+      "opt": 0.5,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 178,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 179,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 180,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 181,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 182,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        },
+        {
+          "value": 1,
+          "cost": 2,
+          "checks": 2
+        }
+      ]
+    },
+    {
+      "i": 183,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 184,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        }
+      ]
+    },
+    {
+      "i": 185,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 186,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 187,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 188,
+      "opt": 0.5,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 189,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 190,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        }
+      ]
+    },
+    {
+      "i": 191,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        }
+      ]
+    },
+    {
+      "i": 192,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 193,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 194,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 1,
+          "cost": 2,
+          "checks": 2
+        }
+      ]
+    },
+    {
+      "i": 195,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        }
+      ]
+    },
+    {
+      "i": 196,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 197,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 198,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 199,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        },
+        {
+          "value": 1,
+          "cost": 2,
+          "checks": 2
+        }
+      ]
+    },
+    {
+      "i": 200,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 1,
+          "cost": 2,
+          "checks": 2
+        }
+      ]
+    },
+    {
+      "i": 201,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 202,
+      "opt": 0.5,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 203,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 204,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 205,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 206,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        },
+        {
+          "value": 1,
+          "cost": 2,
+          "checks": 2
+        }
+      ]
+    },
+    {
+      "i": 207,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        }
+      ]
+    },
+    {
+      "i": 208,
+      "opt": 0.5,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 209,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        }
+      ]
+    },
+    {
+      "i": 210,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        }
+      ]
+    },
+    {
+      "i": 211,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 212,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 1,
+          "cost": 2,
+          "checks": 2
+        }
+      ]
+    },
+    {
+      "i": 213,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        },
+        {
+          "value": 1,
+          "cost": 2,
+          "checks": 2
+        }
+      ]
+    },
+    {
+      "i": 214,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 215,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        },
+        {
+          "value": 1,
+          "cost": 2,
+          "checks": 2
+        }
+      ]
+    },
+    {
+      "i": 216,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 217,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        },
+        {
+          "value": 1,
+          "cost": 2,
+          "checks": 2
+        }
+      ]
+    },
+    {
+      "i": 218,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 219,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 220,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        },
+        {
+          "value": 1,
+          "cost": 2,
+          "checks": 2
+        }
+      ]
+    },
+    {
+      "i": 221,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 222,
+      "opt": 0.5,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 223,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 224,
+      "opt": 0.5,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 225,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 226,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        },
+        {
+          "value": 1,
+          "cost": 2,
+          "checks": 2
+        }
+      ]
+    },
+    {
+      "i": 227,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 228,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 229,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        }
+      ]
+    },
+    {
+      "i": 230,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 231,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 232,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        },
+        {
+          "value": 1,
+          "cost": 2,
+          "checks": 2
+        }
+      ]
+    },
+    {
+      "i": 233,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 234,
+      "opt": 0.5,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 235,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 236,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    },
+    {
+      "i": 237,
+      "opt": 1,
+      "r": [
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 0.5,
+          "cost": 0,
+          "checks": 0
+        },
+        {
+          "value": 1,
+          "cost": 2,
+          "checks": 2
+        }
+      ]
+    },
+    {
+      "i": 238,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        }
+      ]
+    },
+    {
+      "i": 239,
+      "opt": 1,
+      "r": [
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        },
+        {
+          "value": 1,
+          "cost": 1,
+          "checks": 1
+        },
+        {
+          "value": 1,
+          "cost": 3,
+          "checks": 3
+        }
+      ]
+    }
+  ]
+}
