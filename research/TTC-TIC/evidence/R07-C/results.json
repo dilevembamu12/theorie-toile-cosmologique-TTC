@@ -1,0 +1,8 @@
+{
+  "cases": 65536,
+  "checks": 131072,
+  "greedyLoss": 3552,
+  "complementarity": 11328,
+  "exactBetter": 15936,
+  "adaptiveBetter": 1152
+}
