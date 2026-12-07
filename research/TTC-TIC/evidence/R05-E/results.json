@@ -1,0 +1,25 @@
+{
+  "summary": [
+    {
+      "n": 3,
+      "cases": 1728,
+      "compatible": 144,
+      "improved": 1296,
+      "evals": 248832,
+      "meanMin": 4.5,
+      "meanTree": 12.166666666666666
+    },
+    {
+      "n": 4,
+      "cases": 20736,
+      "compatible": 1728,
+      "improved": 15552,
+      "evals": 35831808,
+      "meanMin": 3.6666666666666665,
+      "meanTree": 12.166666666666666
+    }
+  ],
+  "checks": 22464,
+  "holonomyCases": 576,
+  "holonomyChecks": 576
+}
