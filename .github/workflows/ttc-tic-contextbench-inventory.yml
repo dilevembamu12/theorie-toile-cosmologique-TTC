@@ -5,6 +5,8 @@ on:
     branches: [research/ttc-tic]
     paths:
       - '.github/workflows/ttc-tic-contextbench-inventory.yml'
+      - 'research/TTC-TIC/contextbench_inventory.py'
+      - 'research/TTC-TIC/test_contextbench_inventory.py'
 permissions:
   contents: read
 jobs:
