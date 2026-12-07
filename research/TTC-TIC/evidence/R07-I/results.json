@@ -1,0 +1,3792 @@
+{
+  "scenarios": 60,
+  "checks": 540,
+  "means": [
+    {
+      "mode": 0,
+      "served": 18,
+      "utility": 44.43333333333333,
+      "conflicts": 5.633333333333334,
+      "phase": 17.783333333333335,
+      "net": 15.383333333333333
+    },
+    {
+      "mode": 1,
+      "served": 18,
+      "utility": 56.53333333333333,
+      "conflicts": 5.55,
+      "phase": 17.933333333333334,
+      "net": 27.5
+    },
+    {
+      "mode": 2,
+      "served": 18,
+      "utility": 45.05,
+      "conflicts": 5.683333333333334,
+      "phase": 0.9083333333333332,
+      "net": 32.775
+    },
+    {
+      "mode": 3,
+      "served": 18,
+      "utility": 55.95,
+      "conflicts": 5.633333333333334,
+      "phase": 7.783333333333332,
+      "net": 36.9
+    },
+    {
+      "mode": 4,
+      "served": 18,
+      "utility": 44.36666666666667,
+      "conflicts": 2.0833333333333335,
+      "phase": 18.541666666666668,
+      "net": 21.658333333333335
+    },
+    {
+      "mode": 5,
+      "served": 18,
+      "utility": 55.88333333333333,
+      "conflicts": 2.15,
+      "phase": 18.558333333333334,
+      "net": 33.025
+    },
+    {
+      "mode": 6,
+      "served": 18,
+      "utility": 45.1,
+      "conflicts": 2.1,
+      "phase": 2.1833333333333327,
+      "net": 38.71666666666667
+    },
+    {
+      "mode": 7,
+      "served": 18,
+      "utility": 55.333333333333336,
+      "conflicts": 2.216666666666667,
+      "phase": 7.9833333333333325,
+      "net": 42.916666666666664
+    }
+  ],
+  "rows": [
+    {
+      "seed": 0,
+      "capacity": 2,
+      "r": [
+        {
+          "served": 12,
+          "utility": 28,
+          "conflicts": 4,
+          "phase": 13.5,
+          "net": 6.5
+        },
+        {
+          "served": 12,
+          "utility": 45,
+          "conflicts": 5,
+          "phase": 10,
+          "net": 25
+        },
+        {
+          "served": 12,
+          "utility": 29,
+          "conflicts": 0,
+          "phase": 0.4999999999999999,
+          "net": 28.5
+        },
+        {
+          "served": 12,
+          "utility": 45,
+          "conflicts": 3,
+          "phase": 3.4999999999999996,
+          "net": 35.5
+        },
+        {
+          "served": 12,
+          "utility": 30,
+          "conflicts": 0,
+          "phase": 15.5,
+          "net": 14.5
+        },
+        {
+          "served": 12,
+          "utility": 45,
+          "conflicts": 0,
+          "phase": 14,
+          "net": 31
+        },
+        {
+          "served": 12,
+          "utility": 29,
+          "conflicts": 0,
+          "phase": 0.4999999999999999,
+          "net": 28.5
+        },
+        {
+          "served": 12,
+          "utility": 45,
+          "conflicts": 0,
+          "phase": 3.4999999999999996,
+          "net": 41.5
+        }
+      ]
+    },
+    {
+      "seed": 1,
+      "capacity": 3,
+      "r": [
+        {
+          "served": 18,
+          "utility": 45,
+          "conflicts": 4,
+          "phase": 15.5,
+          "net": 21.5
+        },
+        {
+          "served": 18,
+          "utility": 59,
+          "conflicts": 6,
+          "phase": 20,
+          "net": 27
+        },
+        {
+          "served": 18,
+          "utility": 44,
+          "conflicts": 5,
+          "phase": 0,
+          "net": 34
+        },
+        {
+          "served": 18,
+          "utility": 59,
+          "conflicts": 7,
+          "phase": 9.999999999999998,
+          "net": 35
+        },
+        {
+          "served": 18,
+          "utility": 48,
+          "conflicts": 0,
+          "phase": 17.5,
+          "net": 30.5
+        },
+        {
+          "served": 18,
+          "utility": 58,
+          "conflicts": 0,
+          "phase": 21.5,
+          "net": 36.5
+        },
+        {
+          "served": 18,
+          "utility": 44,
+          "conflicts": 0,
+          "phase": 0,
+          "net": 44
+        },
+        {
+          "served": 18,
+          "utility": 56,
+          "conflicts": 0,
+          "phase": 6.499999999999999,
+          "net": 49.5
+        }
+      ]
+    },
+    {
+      "seed": 2,
+      "capacity": 4,
+      "r": [
+        {
+          "served": 24,
+          "utility": 58,
+          "conflicts": 10,
+          "phase": 28,
+          "net": 10
+        },
+        {
+          "served": 24,
+          "utility": 66,
+          "conflicts": 7,
+          "phase": 26,
+          "net": 26
+        },
+        {
+          "served": 24,
+          "utility": 56,
+          "conflicts": 8,
+          "phase": 0.4999999999999999,
+          "net": 39.5
+        },
+        {
+          "served": 24,
+          "utility": 63,
+          "conflicts": 8,
+          "phase": 8.499999999999998,
+          "net": 38.5
+        },
+        {
+          "served": 24,
+          "utility": 56,
+          "conflicts": 6,
+          "phase": 30,
+          "net": 14
+        },
+        {
+          "served": 24,
+          "utility": 66,
+          "conflicts": 6,
+          "phase": 26,
+          "net": 28
+        },
+        {
+          "served": 24,
+          "utility": 59,
+          "conflicts": 6,
+          "phase": 3.9999999999999996,
+          "net": 43
+        },
+        {
+          "served": 24,
+          "utility": 64,
+          "conflicts": 6,
+          "phase": 10.499999999999998,
+          "net": 41.5
+        }
+      ]
+    },
+    {
+      "seed": 3,
+      "capacity": 2,
+      "r": [
+        {
+          "served": 12,
+          "utility": 26,
+          "conflicts": 4,
+          "phase": 8,
+          "net": 10
+        },
+        {
+          "served": 12,
+          "utility": 41,
+          "conflicts": 1,
+          "phase": 7,
+          "net": 32
+        },
+        {
+          "served": 12,
+          "utility": 22,
+          "conflicts": 3,
+          "phase": 0,
+          "net": 16
+        },
+        {
+          "served": 12,
+          "utility": 41,
+          "conflicts": 3,
+          "phase": 3.9999999999999996,
+          "net": 31
+        },
+        {
+          "served": 12,
+          "utility": 28,
+          "conflicts": 0,
+          "phase": 15,
+          "net": 13
+        },
+        {
+          "served": 12,
+          "utility": 41,
+          "conflicts": 0,
+          "phase": 8,
+          "net": 33
+        },
+        {
+          "served": 12,
+          "utility": 27,
+          "conflicts": 0,
+          "phase": 0,
+          "net": 27
+        },
+        {
+          "served": 12,
+          "utility": 41,
+          "conflicts": 0,
+          "phase": 2.4999999999999996,
+          "net": 38.5
+        }
+      ]
+    },
+    {
+      "seed": 4,
+      "capacity": 3,
+      "r": [
+        {
+          "served": 18,
+          "utility": 44,
+          "conflicts": 7,
+          "phase": 18,
+          "net": 12
+        },
+        {
+          "served": 18,
+          "utility": 55,
+          "conflicts": 4,
+          "phase": 16.5,
+          "net": 30.5
+        },
+        {
+          "served": 18,
+          "utility": 46,
+          "conflicts": 5,
+          "phase": 1.4999999999999996,
+          "net": 34.5
+        },
+        {
+          "served": 18,
+          "utility": 54,
+          "conflicts": 5,
+          "phase": 5.999999999999999,
+          "net": 38
+        },
+        {
+          "served": 18,
+          "utility": 43,
+          "conflicts": 0,
+          "phase": 19,
+          "net": 24
+        },
+        {
+          "served": 18,
+          "utility": 52,
+          "conflicts": 1,
+          "phase": 19.5,
+          "net": 30.5
+        },
+        {
+          "served": 18,
+          "utility": 39,
+          "conflicts": 0,
+          "phase": 3.999999999999999,
+          "net": 35
+        },
+        {
+          "served": 18,
+          "utility": 50,
+          "conflicts": 0,
+          "phase": 9,
+          "net": 41
+        }
+      ]
+    },
+    {
+      "seed": 5,
+      "capacity": 4,
+      "r": [
+        {
+          "served": 24,
+          "utility": 58,
+          "conflicts": 10,
+          "phase": 22.5,
+          "net": 15.5
+        },
+        {
+          "served": 24,
+          "utility": 68,
+          "conflicts": 9,
+          "phase": 27,
+          "net": 23
+        },
+        {
+          "served": 24,
+          "utility": 59,
+          "conflicts": 9,
+          "phase": 3.4999999999999996,
+          "net": 37.5
+        },
+        {
+          "served": 24,
+          "utility": 67,
+          "conflicts": 10,
+          "phase": 14.999999999999998,
+          "net": 32
+        },
+        {
+          "served": 24,
+          "utility": 57,
+          "conflicts": 6,
+          "phase": 23.5,
+          "net": 21.5
+        },
+        {
+          "served": 24,
+          "utility": 68,
+          "conflicts": 6,
+          "phase": 29.5,
+          "net": 26.5
+        },
+        {
+          "served": 24,
+          "utility": 61,
+          "conflicts": 6,
+          "phase": 3.4999999999999996,
+          "net": 45.5
+        },
+        {
+          "served": 24,
+          "utility": 67,
+          "conflicts": 6,
+          "phase": 7.999999999999999,
+          "net": 47
+        }
+      ]
+    },
+    {
+      "seed": 6,
+      "capacity": 2,
+      "r": [
+        {
+          "served": 12,
+          "utility": 30,
+          "conflicts": 2,
+          "phase": 10,
+          "net": 16
+        },
+        {
+          "served": 12,
+          "utility": 46,
+          "conflicts": 5,
+          "phase": 10.5,
+          "net": 25.5
+        },
+        {
+          "served": 12,
+          "utility": 37,
+          "conflicts": 1,
+          "phase": 0,
+          "net": 35
+        },
+        {
+          "served": 12,
+          "utility": 46,
+          "conflicts": 3,
+          "phase": 4.499999999999999,
+          "net": 35.5
+        },
+        {
+          "served": 12,
+          "utility": 30,
+          "conflicts": 0,
+          "phase": 9.5,
+          "net": 20.5
+        },
+        {
+          "served": 12,
+          "utility": 46,
+          "conflicts": 0,
+          "phase": 15,
+          "net": 31
+        },
+        {
+          "served": 12,
+          "utility": 36,
+          "conflicts": 0,
+          "phase": 0,
+          "net": 36
+        },
+        {
+          "served": 12,
+          "utility": 44,
+          "conflicts": 0,
+          "phase": 4.499999999999999,
+          "net": 39.5
+        }
+      ]
+    },
+    {
+      "seed": 7,
+      "capacity": 3,
+      "r": [
+        {
+          "served": 18,
+          "utility": 46,
+          "conflicts": 6,
+          "phase": 17,
+          "net": 17
+        },
+        {
+          "served": 18,
+          "utility": 55,
+          "conflicts": 5,
+          "phase": 19,
+          "net": 26
+        },
+        {
+          "served": 18,
+          "utility": 47,
+          "conflicts": 5,
+          "phase": 1.4999999999999996,
+          "net": 35.5
+        },
+        {
+          "served": 18,
+          "utility": 55,
+          "conflicts": 5,
+          "phase": 12.499999999999998,
+          "net": 32.5
+        },
+        {
+          "served": 18,
+          "utility": 45,
+          "conflicts": 0,
+          "phase": 18.5,
+          "net": 26.5
+        },
+        {
+          "served": 18,
+          "utility": 55,
+          "conflicts": 0,
+          "phase": 19.5,
+          "net": 35.5
+        },
+        {
+          "served": 18,
+          "utility": 47,
+          "conflicts": 0,
+          "phase": 4.999999999999999,
+          "net": 42
+        },
+        {
+          "served": 18,
+          "utility": 55,
+          "conflicts": 0,
+          "phase": 11.5,
+          "net": 43.5
+        }
+      ]
+    },
+    {
+      "seed": 8,
+      "capacity": 4,
+      "r": [
+        {
+          "served": 24,
+          "utility": 67,
+          "conflicts": 8,
+          "phase": 20.5,
+          "net": 30.5
+        },
+        {
+          "served": 24,
+          "utility": 72,
+          "conflicts": 9,
+          "phase": 26.5,
+          "net": 27.5
+        },
+        {
+          "served": 24,
+          "utility": 63,
+          "conflicts": 10,
+          "phase": 1.9999999999999996,
+          "net": 41
+        },
+        {
+          "served": 24,
+          "utility": 70,
+          "conflicts": 9,
+          "phase": 12.499999999999998,
+          "net": 39.5
+        },
+        {
+          "served": 24,
+          "utility": 64,
+          "conflicts": 6,
+          "phase": 23.5,
+          "net": 28.5
+        },
+        {
+          "served": 24,
+          "utility": 70,
+          "conflicts": 6,
+          "phase": 29,
+          "net": 29
+        },
+        {
+          "served": 24,
+          "utility": 67,
+          "conflicts": 6,
+          "phase": 3.4999999999999996,
+          "net": 51.5
+        },
+        {
+          "served": 24,
+          "utility": 70,
+          "conflicts": 6,
+          "phase": 12.999999999999998,
+          "net": 45
+        }
+      ]
+    },
+    {
+      "seed": 9,
+      "capacity": 2,
+      "r": [
+        {
+          "served": 12,
+          "utility": 28,
+          "conflicts": 1,
+          "phase": 12.5,
+          "net": 13.5
+        },
+        {
+          "served": 12,
+          "utility": 39,
+          "conflicts": 0,
+          "phase": 13.5,
+          "net": 25.5
+        },
+        {
+          "served": 12,
+          "utility": 28,
+          "conflicts": 3,
+          "phase": 0.4999999999999999,
+          "net": 21.5
+        },
+        {
+          "served": 12,
+          "utility": 37,
+          "conflicts": 3,
+          "phase": 3.4999999999999996,
+          "net": 27.5
+        },
+        {
+          "served": 12,
+          "utility": 28,
+          "conflicts": 0,
+          "phase": 14.499999999999998,
+          "net": 13.500000000000002
+        },
+        {
+          "served": 12,
+          "utility": 39,
+          "conflicts": 0,
+          "phase": 13.5,
+          "net": 25.5
+        },
+        {
+          "served": 12,
+          "utility": 23,
+          "conflicts": 0,
+          "phase": 0.4999999999999999,
+          "net": 22.5
+        },
+        {
+          "served": 12,
+          "utility": 38,
+          "conflicts": 0,
+          "phase": 5,
+          "net": 33
+        }
+      ]
+    },
+    {
+      "seed": 10,
+      "capacity": 3,
+      "r": [
+        {
+          "served": 18,
+          "utility": 43,
+          "conflicts": 7,
+          "phase": 17.499999999999996,
+          "net": 11.500000000000004
+        },
+        {
+          "served": 18,
+          "utility": 54,
+          "conflicts": 7,
+          "phase": 16.5,
+          "net": 23.5
+        },
+        {
+          "served": 18,
+          "utility": 41,
+          "conflicts": 7,
+          "phase": 1.4999999999999996,
+          "net": 25.5
+        },
+        {
+          "served": 18,
+          "utility": 54,
+          "conflicts": 5,
+          "phase": 9.499999999999998,
+          "net": 34.5
+        },
+        {
+          "served": 18,
+          "utility": 41,
+          "conflicts": 0,
+          "phase": 16,
+          "net": 25
+        },
+        {
+          "served": 18,
+          "utility": 54,
+          "conflicts": 0,
+          "phase": 20.5,
+          "net": 33.5
+        },
+        {
+          "served": 18,
+          "utility": 41,
+          "conflicts": 0,
+          "phase": 2.4999999999999996,
+          "net": 38.5
+        },
+        {
+          "served": 18,
+          "utility": 54,
+          "conflicts": 0,
+          "phase": 9,
+          "net": 45
+        }
+      ]
+    },
+    {
+      "seed": 11,
+      "capacity": 4,
+      "r": [
+        {
+          "served": 24,
+          "utility": 62,
+          "conflicts": 7,
+          "phase": 22,
+          "net": 26
+        },
+        {
+          "served": 24,
+          "utility": 73,
+          "conflicts": 10,
+          "phase": 24.5,
+          "net": 28.5
+        },
+        {
+          "served": 24,
+          "utility": 64,
+          "conflicts": 10,
+          "phase": 0.4999999999999999,
+          "net": 43.5
+        },
+        {
+          "served": 24,
+          "utility": 71,
+          "conflicts": 8,
+          "phase": 11,
+          "net": 44
+        },
+        {
+          "served": 24,
+          "utility": 62,
+          "conflicts": 6,
+          "phase": 22.5,
+          "net": 27.5
+        },
+        {
+          "served": 24,
+          "utility": 73,
+          "conflicts": 6,
+          "phase": 24,
+          "net": 37
+        },
+        {
+          "served": 24,
+          "utility": 63,
+          "conflicts": 6,
+          "phase": 5.5,
+          "net": 45.5
+        },
+        {
+          "served": 24,
+          "utility": 71,
+          "conflicts": 6,
+          "phase": 13.999999999999998,
+          "net": 45
+        }
+      ]
+    },
+    {
+      "seed": 12,
+      "capacity": 2,
+      "r": [
+        {
+          "served": 12,
+          "utility": 23,
+          "conflicts": 0,
+          "phase": 8.5,
+          "net": 14.5
+        },
+        {
+          "served": 12,
+          "utility": 43,
+          "conflicts": 3,
+          "phase": 18.5,
+          "net": 18.5
+        },
+        {
+          "served": 12,
+          "utility": 27,
+          "conflicts": 2,
+          "phase": 0,
+          "net": 23
+        },
+        {
+          "served": 12,
+          "utility": 43,
+          "conflicts": 0,
+          "phase": 3.4999999999999996,
+          "net": 39.5
+        },
+        {
+          "served": 12,
+          "utility": 23,
+          "conflicts": 0,
+          "phase": 8.5,
+          "net": 14.5
+        },
+        {
+          "served": 12,
+          "utility": 43,
+          "conflicts": 0,
+          "phase": 17,
+          "net": 26
+        },
+        {
+          "served": 12,
+          "utility": 28,
+          "conflicts": 0,
+          "phase": 0,
+          "net": 28
+        },
+        {
+          "served": 12,
+          "utility": 43,
+          "conflicts": 0,
+          "phase": 3.4999999999999996,
+          "net": 39.5
+        }
+      ]
+    },
+    {
+      "seed": 13,
+      "capacity": 3,
+      "r": [
+        {
+          "served": 18,
+          "utility": 45,
+          "conflicts": 7,
+          "phase": 12.999999999999998,
+          "net": 18
+        },
+        {
+          "served": 18,
+          "utility": 55,
+          "conflicts": 5,
+          "phase": 20,
+          "net": 25
+        },
+        {
+          "served": 18,
+          "utility": 43,
+          "conflicts": 6,
+          "phase": 1.9999999999999996,
+          "net": 29
+        },
+        {
+          "served": 18,
+          "utility": 54,
+          "conflicts": 6,
+          "phase": 7.5,
+          "net": 34.5
+        },
+        {
+          "served": 18,
+          "utility": 46,
+          "conflicts": 0,
+          "phase": 17.5,
+          "net": 28.5
+        },
+        {
+          "served": 18,
+          "utility": 53,
+          "conflicts": 0,
+          "phase": 16,
+          "net": 37
+        },
+        {
+          "served": 18,
+          "utility": 42,
+          "conflicts": 0,
+          "phase": 4.499999999999999,
+          "net": 37.5
+        },
+        {
+          "served": 18,
+          "utility": 53,
+          "conflicts": 0,
+          "phase": 6.499999999999999,
+          "net": 46.5
+        }
+      ]
+    },
+    {
+      "seed": 14,
+      "capacity": 4,
+      "r": [
+        {
+          "served": 24,
+          "utility": 59,
+          "conflicts": 10,
+          "phase": 23.5,
+          "net": 15.5
+        },
+        {
+          "served": 24,
+          "utility": 68,
+          "conflicts": 7,
+          "phase": 21.5,
+          "net": 32.5
+        },
+        {
+          "served": 24,
+          "utility": 59,
+          "conflicts": 8,
+          "phase": 0.4999999999999999,
+          "net": 42.5
+        },
+        {
+          "served": 24,
+          "utility": 67,
+          "conflicts": 10,
+          "phase": 11.999999999999998,
+          "net": 35
+        },
+        {
+          "served": 24,
+          "utility": 59,
+          "conflicts": 6,
+          "phase": 24.5,
+          "net": 22.5
+        },
+        {
+          "served": 24,
+          "utility": 68,
+          "conflicts": 6,
+          "phase": 21,
+          "net": 35
+        },
+        {
+          "served": 24,
+          "utility": 56,
+          "conflicts": 6,
+          "phase": 1.4999999999999996,
+          "net": 42.5
+        },
+        {
+          "served": 24,
+          "utility": 68,
+          "conflicts": 6,
+          "phase": 11.499999999999998,
+          "net": 44.5
+        }
+      ]
+    },
+    {
+      "seed": 15,
+      "capacity": 2,
+      "r": [
+        {
+          "served": 12,
+          "utility": 23,
+          "conflicts": 2,
+          "phase": 9,
+          "net": 10
+        },
+        {
+          "served": 12,
+          "utility": 42,
+          "conflicts": 2,
+          "phase": 8.499999999999998,
+          "net": 29.5
+        },
+        {
+          "served": 12,
+          "utility": 25,
+          "conflicts": 4,
+          "phase": 0.4999999999999999,
+          "net": 16.5
+        },
+        {
+          "served": 12,
+          "utility": 42,
+          "conflicts": 2,
+          "phase": 3.4999999999999996,
+          "net": 34.5
+        },
+        {
+          "served": 12,
+          "utility": 26,
+          "conflicts": 0,
+          "phase": 12,
+          "net": 14
+        },
+        {
+          "served": 12,
+          "utility": 41,
+          "conflicts": 0,
+          "phase": 13.499999999999998,
+          "net": 27.5
+        },
+        {
+          "served": 12,
+          "utility": 27,
+          "conflicts": 0,
+          "phase": 0.4999999999999999,
+          "net": 26.5
+        },
+        {
+          "served": 12,
+          "utility": 40,
+          "conflicts": 0,
+          "phase": 3.999999999999999,
+          "net": 36
+        }
+      ]
+    },
+    {
+      "seed": 16,
+      "capacity": 3,
+      "r": [
+        {
+          "served": 18,
+          "utility": 49,
+          "conflicts": 4,
+          "phase": 17.5,
+          "net": 23.5
+        },
+        {
+          "served": 18,
+          "utility": 62,
+          "conflicts": 4,
+          "phase": 15.5,
+          "net": 38.5
+        },
+        {
+          "served": 18,
+          "utility": 51,
+          "conflicts": 5,
+          "phase": 0.9999999999999998,
+          "net": 40
+        },
+        {
+          "served": 18,
+          "utility": 61,
+          "conflicts": 5,
+          "phase": 5.499999999999999,
+          "net": 45.5
+        },
+        {
+          "served": 18,
+          "utility": 49,
+          "conflicts": 0,
+          "phase": 16.5,
+          "net": 32.5
+        },
+        {
+          "served": 18,
+          "utility": 62,
+          "conflicts": 0,
+          "phase": 15.5,
+          "net": 46.5
+        },
+        {
+          "served": 18,
+          "utility": 52,
+          "conflicts": 0,
+          "phase": 2.999999999999999,
+          "net": 49
+        },
+        {
+          "served": 18,
+          "utility": 62,
+          "conflicts": 0,
+          "phase": 4.5,
+          "net": 57.5
+        }
+      ]
+    },
+    {
+      "seed": 17,
+      "capacity": 4,
+      "r": [
+        {
+          "served": 24,
+          "utility": 63,
+          "conflicts": 11,
+          "phase": 28.5,
+          "net": 12.5
+        },
+        {
+          "served": 24,
+          "utility": 72,
+          "conflicts": 9,
+          "phase": 26,
+          "net": 28
+        },
+        {
+          "served": 24,
+          "utility": 62,
+          "conflicts": 12,
+          "phase": 0.4999999999999999,
+          "net": 37.5
+        },
+        {
+          "served": 24,
+          "utility": 70,
+          "conflicts": 10,
+          "phase": 15.499999999999998,
+          "net": 34.5
+        },
+        {
+          "served": 24,
+          "utility": 61,
+          "conflicts": 6,
+          "phase": 22.5,
+          "net": 26.5
+        },
+        {
+          "served": 24,
+          "utility": 72,
+          "conflicts": 6,
+          "phase": 28.5,
+          "net": 31.5
+        },
+        {
+          "served": 24,
+          "utility": 62,
+          "conflicts": 7,
+          "phase": 5.999999999999999,
+          "net": 42
+        },
+        {
+          "served": 24,
+          "utility": 71,
+          "conflicts": 6,
+          "phase": 13.999999999999998,
+          "net": 45
+        }
+      ]
+    },
+    {
+      "seed": 18,
+      "capacity": 2,
+      "r": [
+        {
+          "served": 12,
+          "utility": 29,
+          "conflicts": 3,
+          "phase": 14.999999999999998,
+          "net": 8.000000000000002
+        },
+        {
+          "served": 12,
+          "utility": 45,
+          "conflicts": 2,
+          "phase": 11.5,
+          "net": 29.5
+        },
+        {
+          "served": 12,
+          "utility": 32,
+          "conflicts": 2,
+          "phase": 0,
+          "net": 28
+        },
+        {
+          "served": 12,
+          "utility": 44,
+          "conflicts": 4,
+          "phase": 2.4999999999999996,
+          "net": 33.5
+        },
+        {
+          "served": 12,
+          "utility": 29,
+          "conflicts": 0,
+          "phase": 12,
+          "net": 17
+        },
+        {
+          "served": 12,
+          "utility": 44,
+          "conflicts": 0,
+          "phase": 10.5,
+          "net": 33.5
+        },
+        {
+          "served": 12,
+          "utility": 28,
+          "conflicts": 0,
+          "phase": 0,
+          "net": 28
+        },
+        {
+          "served": 12,
+          "utility": 44,
+          "conflicts": 0,
+          "phase": 4.999999999999999,
+          "net": 39
+        }
+      ]
+    },
+    {
+      "seed": 19,
+      "capacity": 3,
+      "r": [
+        {
+          "served": 18,
+          "utility": 54,
+          "conflicts": 7,
+          "phase": 17,
+          "net": 23
+        },
+        {
+          "served": 18,
+          "utility": 65,
+          "conflicts": 4,
+          "phase": 19.5,
+          "net": 37.5
+        },
+        {
+          "served": 18,
+          "utility": 50,
+          "conflicts": 6,
+          "phase": 0,
+          "net": 38
+        },
+        {
+          "served": 18,
+          "utility": 64,
+          "conflicts": 3,
+          "phase": 5.999999999999999,
+          "net": 52
+        },
+        {
+          "served": 18,
+          "utility": 53,
+          "conflicts": 0,
+          "phase": 22,
+          "net": 31
+        },
+        {
+          "served": 18,
+          "utility": 64,
+          "conflicts": 0,
+          "phase": 18,
+          "net": 46
+        },
+        {
+          "served": 18,
+          "utility": 55,
+          "conflicts": 0,
+          "phase": 1.4999999999999996,
+          "net": 53.5
+        },
+        {
+          "served": 18,
+          "utility": 64,
+          "conflicts": 0,
+          "phase": 6.999999999999999,
+          "net": 57
+        }
+      ]
+    },
+    {
+      "seed": 20,
+      "capacity": 4,
+      "r": [
+        {
+          "served": 24,
+          "utility": 63,
+          "conflicts": 11,
+          "phase": 22.5,
+          "net": 18.5
+        },
+        {
+          "served": 24,
+          "utility": 68,
+          "conflicts": 10,
+          "phase": 16.499999999999996,
+          "net": 31.500000000000004
+        },
+        {
+          "served": 24,
+          "utility": 62,
+          "conflicts": 10,
+          "phase": 1.9999999999999996,
+          "net": 40
+        },
+        {
+          "served": 24,
+          "utility": 68,
+          "conflicts": 10,
+          "phase": 6.999999999999999,
+          "net": 41
+        },
+        {
+          "served": 24,
+          "utility": 60,
+          "conflicts": 7,
+          "phase": 21.5,
+          "net": 24.5
+        },
+        {
+          "served": 24,
+          "utility": 67,
+          "conflicts": 7,
+          "phase": 20.499999999999996,
+          "net": 32.5
+        },
+        {
+          "served": 24,
+          "utility": 59,
+          "conflicts": 7,
+          "phase": 1.9999999999999996,
+          "net": 43
+        },
+        {
+          "served": 24,
+          "utility": 66,
+          "conflicts": 7,
+          "phase": 8.499999999999998,
+          "net": 43.5
+        }
+      ]
+    },
+    {
+      "seed": 21,
+      "capacity": 2,
+      "r": [
+        {
+          "served": 12,
+          "utility": 29,
+          "conflicts": 2,
+          "phase": 15.5,
+          "net": 9.5
+        },
+        {
+          "served": 12,
+          "utility": 44,
+          "conflicts": 4,
+          "phase": 12.5,
+          "net": 23.5
+        },
+        {
+          "served": 12,
+          "utility": 31,
+          "conflicts": 1,
+          "phase": 0,
+          "net": 29
+        },
+        {
+          "served": 12,
+          "utility": 44,
+          "conflicts": 3,
+          "phase": 3.499999999999999,
+          "net": 34.5
+        },
+        {
+          "served": 12,
+          "utility": 28,
+          "conflicts": 0,
+          "phase": 14.499999999999998,
+          "net": 13.500000000000002
+        },
+        {
+          "served": 12,
+          "utility": 44,
+          "conflicts": 0,
+          "phase": 11.5,
+          "net": 32.5
+        },
+        {
+          "served": 12,
+          "utility": 31,
+          "conflicts": 0,
+          "phase": 0,
+          "net": 31
+        },
+        {
+          "served": 12,
+          "utility": 44,
+          "conflicts": 0,
+          "phase": 5.999999999999999,
+          "net": 38
+        }
+      ]
+    },
+    {
+      "seed": 22,
+      "capacity": 3,
+      "r": [
+        {
+          "served": 18,
+          "utility": 36,
+          "conflicts": 5,
+          "phase": 16.5,
+          "net": 9.5
+        },
+        {
+          "served": 18,
+          "utility": 51,
+          "conflicts": 3,
+          "phase": 15,
+          "net": 30
+        },
+        {
+          "served": 18,
+          "utility": 37,
+          "conflicts": 6,
+          "phase": 0.9999999999999998,
+          "net": 24
+        },
+        {
+          "served": 18,
+          "utility": 49,
+          "conflicts": 7,
+          "phase": 8,
+          "net": 27
+        },
+        {
+          "served": 18,
+          "utility": 37,
+          "conflicts": 0,
+          "phase": 18,
+          "net": 19
+        },
+        {
+          "served": 18,
+          "utility": 49,
+          "conflicts": 0,
+          "phase": 18,
+          "net": 31
+        },
+        {
+          "served": 18,
+          "utility": 39,
+          "conflicts": 0,
+          "phase": 3.4999999999999996,
+          "net": 35.5
+        },
+        {
+          "served": 18,
+          "utility": 49,
+          "conflicts": 1,
+          "phase": 9,
+          "net": 38
+        }
+      ]
+    },
+    {
+      "seed": 23,
+      "capacity": 4,
+      "r": [
+        {
+          "served": 24,
+          "utility": 63,
+          "conflicts": 9,
+          "phase": 30,
+          "net": 15
+        },
+        {
+          "served": 24,
+          "utility": 69,
+          "conflicts": 8,
+          "phase": 25,
+          "net": 28
+        },
+        {
+          "served": 24,
+          "utility": 61,
+          "conflicts": 9,
+          "phase": 1.4999999999999996,
+          "net": 41.5
+        },
+        {
+          "served": 24,
+          "utility": 68,
+          "conflicts": 9,
+          "phase": 12.499999999999998,
+          "net": 37.5
+        },
+        {
+          "served": 24,
+          "utility": 61,
+          "conflicts": 6,
+          "phase": 28,
+          "net": 21
+        },
+        {
+          "served": 24,
+          "utility": 69,
+          "conflicts": 6,
+          "phase": 25,
+          "net": 32
+        },
+        {
+          "served": 24,
+          "utility": 61,
+          "conflicts": 6,
+          "phase": 2.4999999999999996,
+          "net": 46.5
+        },
+        {
+          "served": 24,
+          "utility": 68,
+          "conflicts": 6,
+          "phase": 13.999999999999998,
+          "net": 42
+        }
+      ]
+    },
+    {
+      "seed": 24,
+      "capacity": 2,
+      "r": [
+        {
+          "served": 12,
+          "utility": 32,
+          "conflicts": 1,
+          "phase": 9.5,
+          "net": 20.5
+        },
+        {
+          "served": 12,
+          "utility": 42,
+          "conflicts": 3,
+          "phase": 13,
+          "net": 23
+        },
+        {
+          "served": 12,
+          "utility": 30,
+          "conflicts": 3,
+          "phase": 0,
+          "net": 24
+        },
+        {
+          "served": 12,
+          "utility": 42,
+          "conflicts": 1,
+          "phase": 2.4999999999999996,
+          "net": 37.5
+        },
+        {
+          "served": 12,
+          "utility": 31,
+          "conflicts": 0,
+          "phase": 10,
+          "net": 21
+        },
+        {
+          "served": 12,
+          "utility": 42,
+          "conflicts": 0,
+          "phase": 13.5,
+          "net": 28.5
+        },
+        {
+          "served": 12,
+          "utility": 35,
+          "conflicts": 0,
+          "phase": 0,
+          "net": 35
+        },
+        {
+          "served": 12,
+          "utility": 42,
+          "conflicts": 0,
+          "phase": 2.4999999999999996,
+          "net": 39.5
+        }
+      ]
+    },
+    {
+      "seed": 25,
+      "capacity": 3,
+      "r": [
+        {
+          "served": 18,
+          "utility": 47,
+          "conflicts": 4,
+          "phase": 18.5,
+          "net": 20.5
+        },
+        {
+          "served": 18,
+          "utility": 59,
+          "conflicts": 6,
+          "phase": 17,
+          "net": 30
+        },
+        {
+          "served": 18,
+          "utility": 54,
+          "conflicts": 6,
+          "phase": 1.4999999999999996,
+          "net": 40.5
+        },
+        {
+          "served": 18,
+          "utility": 58,
+          "conflicts": 6,
+          "phase": 5.499999999999999,
+          "net": 40.5
+        },
+        {
+          "served": 18,
+          "utility": 48,
+          "conflicts": 0,
+          "phase": 18.5,
+          "net": 29.5
+        },
+        {
+          "served": 18,
+          "utility": 57,
+          "conflicts": 0,
+          "phase": 12,
+          "net": 45
+        },
+        {
+          "served": 18,
+          "utility": 48,
+          "conflicts": 0,
+          "phase": 2.9999999999999996,
+          "net": 45
+        },
+        {
+          "served": 18,
+          "utility": 56,
+          "conflicts": 0,
+          "phase": 6.499999999999999,
+          "net": 49.5
+        }
+      ]
+    },
+    {
+      "seed": 26,
+      "capacity": 4,
+      "r": [
+        {
+          "served": 24,
+          "utility": 59,
+          "conflicts": 10,
+          "phase": 22,
+          "net": 17
+        },
+        {
+          "served": 24,
+          "utility": 68,
+          "conflicts": 7,
+          "phase": 19.5,
+          "net": 34.5
+        },
+        {
+          "served": 24,
+          "utility": 59,
+          "conflicts": 9,
+          "phase": 0.4999999999999999,
+          "net": 40.5
+        },
+        {
+          "served": 24,
+          "utility": 68,
+          "conflicts": 7,
+          "phase": 12.499999999999998,
+          "net": 41.5
+        },
+        {
+          "served": 24,
+          "utility": 56,
+          "conflicts": 6,
+          "phase": 27.5,
+          "net": 16.5
+        },
+        {
+          "served": 24,
+          "utility": 68,
+          "conflicts": 6,
+          "phase": 19.5,
+          "net": 36.5
+        },
+        {
+          "served": 24,
+          "utility": 57,
+          "conflicts": 6,
+          "phase": 0.9999999999999998,
+          "net": 44
+        },
+        {
+          "served": 24,
+          "utility": 67,
+          "conflicts": 6,
+          "phase": 8.999999999999998,
+          "net": 46
+        }
+      ]
+    },
+    {
+      "seed": 27,
+      "capacity": 2,
+      "r": [
+        {
+          "served": 12,
+          "utility": 27,
+          "conflicts": 2,
+          "phase": 13,
+          "net": 10
+        },
+        {
+          "served": 12,
+          "utility": 42,
+          "conflicts": 2,
+          "phase": 15,
+          "net": 23
+        },
+        {
+          "served": 12,
+          "utility": 26,
+          "conflicts": 1,
+          "phase": 0,
+          "net": 24
+        },
+        {
+          "served": 12,
+          "utility": 42,
+          "conflicts": 3,
+          "phase": 3.4999999999999996,
+          "net": 32.5
+        },
+        {
+          "served": 12,
+          "utility": 27,
+          "conflicts": 0,
+          "phase": 10.500000000000002,
+          "net": 16.5
+        },
+        {
+          "served": 12,
+          "utility": 42,
+          "conflicts": 0,
+          "phase": 15.5,
+          "net": 26.5
+        },
+        {
+          "served": 12,
+          "utility": 24,
+          "conflicts": 0,
+          "phase": 0,
+          "net": 24
+        },
+        {
+          "served": 12,
+          "utility": 41,
+          "conflicts": 0,
+          "phase": 4.999999999999999,
+          "net": 36
+        }
+      ]
+    },
+    {
+      "seed": 28,
+      "capacity": 3,
+      "r": [
+        {
+          "served": 18,
+          "utility": 48,
+          "conflicts": 5,
+          "phase": 14,
+          "net": 24
+        },
+        {
+          "served": 18,
+          "utility": 64,
+          "conflicts": 3,
+          "phase": 20,
+          "net": 38
+        },
+        {
+          "served": 18,
+          "utility": 43,
+          "conflicts": 6,
+          "phase": 0.9999999999999998,
+          "net": 30
+        },
+        {
+          "served": 18,
+          "utility": 64,
+          "conflicts": 7,
+          "phase": 11.999999999999998,
+          "net": 38
+        },
+        {
+          "served": 18,
+          "utility": 48,
+          "conflicts": 0,
+          "phase": 21.5,
+          "net": 26.5
+        },
+        {
+          "served": 18,
+          "utility": 62,
+          "conflicts": 0,
+          "phase": 20,
+          "net": 42
+        },
+        {
+          "served": 18,
+          "utility": 43,
+          "conflicts": 0,
+          "phase": 2.9999999999999996,
+          "net": 40
+        },
+        {
+          "served": 18,
+          "utility": 61,
+          "conflicts": 0,
+          "phase": 8.499999999999998,
+          "net": 52.5
+        }
+      ]
+    },
+    {
+      "seed": 29,
+      "capacity": 4,
+      "r": [
+        {
+          "served": 24,
+          "utility": 55,
+          "conflicts": 9,
+          "phase": 23,
+          "net": 14
+        },
+        {
+          "served": 24,
+          "utility": 66,
+          "conflicts": 9,
+          "phase": 23,
+          "net": 25
+        },
+        {
+          "served": 24,
+          "utility": 62,
+          "conflicts": 7,
+          "phase": 0,
+          "net": 48
+        },
+        {
+          "served": 24,
+          "utility": 65,
+          "conflicts": 11,
+          "phase": 12.999999999999998,
+          "net": 30
+        },
+        {
+          "served": 24,
+          "utility": 56,
+          "conflicts": 6,
+          "phase": 21.5,
+          "net": 22.5
+        },
+        {
+          "served": 24,
+          "utility": 66,
+          "conflicts": 7,
+          "phase": 24.5,
+          "net": 27.5
+        },
+        {
+          "served": 24,
+          "utility": 62,
+          "conflicts": 6,
+          "phase": 0,
+          "net": 50
+        },
+        {
+          "served": 24,
+          "utility": 65,
+          "conflicts": 7,
+          "phase": 14.5,
+          "net": 36.5
+        }
+      ]
+    },
+    {
+      "seed": 30,
+      "capacity": 2,
+      "r": [
+        {
+          "served": 12,
+          "utility": 26,
+          "conflicts": 1,
+          "phase": 15,
+          "net": 9
+        },
+        {
+          "served": 12,
+          "utility": 44,
+          "conflicts": 0,
+          "phase": 14.5,
+          "net": 29.5
+        },
+        {
+          "served": 12,
+          "utility": 28,
+          "conflicts": 1,
+          "phase": 0,
+          "net": 26
+        },
+        {
+          "served": 12,
+          "utility": 44,
+          "conflicts": 3,
+          "phase": 3.4999999999999996,
+          "net": 34.5
+        },
+        {
+          "served": 12,
+          "utility": 27,
+          "conflicts": 0,
+          "phase": 14,
+          "net": 13
+        },
+        {
+          "served": 12,
+          "utility": 44,
+          "conflicts": 0,
+          "phase": 14.5,
+          "net": 29.5
+        },
+        {
+          "served": 12,
+          "utility": 29,
+          "conflicts": 0,
+          "phase": 0,
+          "net": 29
+        },
+        {
+          "served": 12,
+          "utility": 43,
+          "conflicts": 0,
+          "phase": 1.9999999999999996,
+          "net": 41
+        }
+      ]
+    },
+    {
+      "seed": 31,
+      "capacity": 3,
+      "r": [
+        {
+          "served": 18,
+          "utility": 50,
+          "conflicts": 5,
+          "phase": 17.5,
+          "net": 22.5
+        },
+        {
+          "served": 18,
+          "utility": 63,
+          "conflicts": 5,
+          "phase": 15,
+          "net": 38
+        },
+        {
+          "served": 18,
+          "utility": 52,
+          "conflicts": 5,
+          "phase": 0,
+          "net": 42
+        },
+        {
+          "served": 18,
+          "utility": 62,
+          "conflicts": 4,
+          "phase": 4.999999999999999,
+          "net": 49
+        },
+        {
+          "served": 18,
+          "utility": 48,
+          "conflicts": 0,
+          "phase": 19,
+          "net": 29
+        },
+        {
+          "served": 18,
+          "utility": 59,
+          "conflicts": 0,
+          "phase": 18.5,
+          "net": 40.5
+        },
+        {
+          "served": 18,
+          "utility": 52,
+          "conflicts": 0,
+          "phase": 0.9999999999999998,
+          "net": 51
+        },
+        {
+          "served": 18,
+          "utility": 60,
+          "conflicts": 1,
+          "phase": 3.9999999999999996,
+          "net": 54
+        }
+      ]
+    },
+    {
+      "seed": 32,
+      "capacity": 4,
+      "r": [
+        {
+          "served": 24,
+          "utility": 50,
+          "conflicts": 8,
+          "phase": 31,
+          "net": 3
+        },
+        {
+          "served": 24,
+          "utility": 56,
+          "conflicts": 8,
+          "phase": 23.5,
+          "net": 16.5
+        },
+        {
+          "served": 24,
+          "utility": 52,
+          "conflicts": 7,
+          "phase": 1.9999999999999996,
+          "net": 36
+        },
+        {
+          "served": 24,
+          "utility": 56,
+          "conflicts": 8,
+          "phase": 10.999999999999998,
+          "net": 29
+        },
+        {
+          "served": 24,
+          "utility": 51,
+          "conflicts": 6,
+          "phase": 28,
+          "net": 11
+        },
+        {
+          "served": 24,
+          "utility": 56,
+          "conflicts": 6,
+          "phase": 26.5,
+          "net": 17.5
+        },
+        {
+          "served": 24,
+          "utility": 51,
+          "conflicts": 6,
+          "phase": 3.4999999999999996,
+          "net": 35.5
+        },
+        {
+          "served": 24,
+          "utility": 56,
+          "conflicts": 6,
+          "phase": 11.499999999999998,
+          "net": 32.5
+        }
+      ]
+    },
+    {
+      "seed": 33,
+      "capacity": 2,
+      "r": [
+        {
+          "served": 12,
+          "utility": 29,
+          "conflicts": 2,
+          "phase": 9,
+          "net": 16
+        },
+        {
+          "served": 12,
+          "utility": 44,
+          "conflicts": 3,
+          "phase": 12.499999999999998,
+          "net": 25.5
+        },
+        {
+          "served": 12,
+          "utility": 28,
+          "conflicts": 5,
+          "phase": 0,
+          "net": 18
+        },
+        {
+          "served": 12,
+          "utility": 44,
+          "conflicts": 1,
+          "phase": 1.9999999999999996,
+          "net": 40
+        },
+        {
+          "served": 12,
+          "utility": 29,
+          "conflicts": 0,
+          "phase": 8.5,
+          "net": 20.5
+        },
+        {
+          "served": 12,
+          "utility": 44,
+          "conflicts": 0,
+          "phase": 15.5,
+          "net": 28.5
+        },
+        {
+          "served": 12,
+          "utility": 33,
+          "conflicts": 0,
+          "phase": 0,
+          "net": 33
+        },
+        {
+          "served": 12,
+          "utility": 44,
+          "conflicts": 0,
+          "phase": 2.9999999999999996,
+          "net": 41
+        }
+      ]
+    },
+    {
+      "seed": 34,
+      "capacity": 3,
+      "r": [
+        {
+          "served": 18,
+          "utility": 54,
+          "conflicts": 8,
+          "phase": 19,
+          "net": 19
+        },
+        {
+          "served": 18,
+          "utility": 65,
+          "conflicts": 7,
+          "phase": 23.499999999999996,
+          "net": 27.500000000000004
+        },
+        {
+          "served": 18,
+          "utility": 52,
+          "conflicts": 6,
+          "phase": 0.4999999999999999,
+          "net": 39.5
+        },
+        {
+          "served": 18,
+          "utility": 64,
+          "conflicts": 5,
+          "phase": 5.499999999999999,
+          "net": 48.5
+        },
+        {
+          "served": 18,
+          "utility": 51,
+          "conflicts": 2,
+          "phase": 17.5,
+          "net": 29.5
+        },
+        {
+          "served": 18,
+          "utility": 64,
+          "conflicts": 2,
+          "phase": 15,
+          "net": 45
+        },
+        {
+          "served": 18,
+          "utility": 52,
+          "conflicts": 2,
+          "phase": 2.999999999999999,
+          "net": 45
+        },
+        {
+          "served": 18,
+          "utility": 64,
+          "conflicts": 2,
+          "phase": 5.999999999999999,
+          "net": 54
+        }
+      ]
+    },
+    {
+      "seed": 35,
+      "capacity": 4,
+      "r": [
+        {
+          "served": 24,
+          "utility": 54,
+          "conflicts": 8,
+          "phase": 23,
+          "net": 15
+        },
+        {
+          "served": 24,
+          "utility": 64,
+          "conflicts": 11,
+          "phase": 30.5,
+          "net": 11.5
+        },
+        {
+          "served": 24,
+          "utility": 56,
+          "conflicts": 11,
+          "phase": 3.9999999999999996,
+          "net": 30
+        },
+        {
+          "served": 24,
+          "utility": 63,
+          "conflicts": 12,
+          "phase": 11.999999999999998,
+          "net": 27
+        },
+        {
+          "served": 24,
+          "utility": 56,
+          "conflicts": 6,
+          "phase": 22.5,
+          "net": 21.5
+        },
+        {
+          "served": 24,
+          "utility": 63,
+          "conflicts": 6,
+          "phase": 27.5,
+          "net": 23.5
+        },
+        {
+          "served": 24,
+          "utility": 56,
+          "conflicts": 6,
+          "phase": 7,
+          "net": 37
+        },
+        {
+          "served": 24,
+          "utility": 63,
+          "conflicts": 6,
+          "phase": 13,
+          "net": 38
+        }
+      ]
+    },
+    {
+      "seed": 36,
+      "capacity": 2,
+      "r": [
+        {
+          "served": 12,
+          "utility": 28,
+          "conflicts": 2,
+          "phase": 9.5,
+          "net": 14.5
+        },
+        {
+          "served": 12,
+          "utility": 41,
+          "conflicts": 3,
+          "phase": 9,
+          "net": 26
+        },
+        {
+          "served": 12,
+          "utility": 27,
+          "conflicts": 3,
+          "phase": 0.9999999999999998,
+          "net": 20
+        },
+        {
+          "served": 12,
+          "utility": 41,
+          "conflicts": 2,
+          "phase": 3.9999999999999996,
+          "net": 33
+        },
+        {
+          "served": 12,
+          "utility": 26,
+          "conflicts": 0,
+          "phase": 12,
+          "net": 14
+        },
+        {
+          "served": 12,
+          "utility": 40,
+          "conflicts": 0,
+          "phase": 10,
+          "net": 30
+        },
+        {
+          "served": 12,
+          "utility": 27,
+          "conflicts": 0,
+          "phase": 1.4999999999999996,
+          "net": 25.5
+        },
+        {
+          "served": 12,
+          "utility": 39,
+          "conflicts": 0,
+          "phase": 4.5,
+          "net": 34.5
+        }
+      ]
+    },
+    {
+      "seed": 37,
+      "capacity": 3,
+      "r": [
+        {
+          "served": 18,
+          "utility": 42,
+          "conflicts": 8,
+          "phase": 17,
+          "net": 9
+        },
+        {
+          "served": 18,
+          "utility": 55,
+          "conflicts": 6,
+          "phase": 17.5,
+          "net": 25.5
+        },
+        {
+          "served": 18,
+          "utility": 42,
+          "conflicts": 8,
+          "phase": 0,
+          "net": 26
+        },
+        {
+          "served": 18,
+          "utility": 55,
+          "conflicts": 5,
+          "phase": 6.499999999999999,
+          "net": 38.5
+        },
+        {
+          "served": 18,
+          "utility": 43,
+          "conflicts": 0,
+          "phase": 16.5,
+          "net": 26.5
+        },
+        {
+          "served": 18,
+          "utility": 53,
+          "conflicts": 0,
+          "phase": 17.5,
+          "net": 35.5
+        },
+        {
+          "served": 18,
+          "utility": 44,
+          "conflicts": 0,
+          "phase": 3.4999999999999996,
+          "net": 40.5
+        },
+        {
+          "served": 18,
+          "utility": 52,
+          "conflicts": 0,
+          "phase": 10.499999999999998,
+          "net": 41.5
+        }
+      ]
+    },
+    {
+      "seed": 38,
+      "capacity": 4,
+      "r": [
+        {
+          "served": 24,
+          "utility": 56,
+          "conflicts": 7,
+          "phase": 25,
+          "net": 17
+        },
+        {
+          "served": 24,
+          "utility": 61,
+          "conflicts": 10,
+          "phase": 24,
+          "net": 17
+        },
+        {
+          "served": 24,
+          "utility": 54,
+          "conflicts": 11,
+          "phase": 0.4999999999999999,
+          "net": 31.5
+        },
+        {
+          "served": 24,
+          "utility": 60,
+          "conflicts": 11,
+          "phase": 12.999999999999998,
+          "net": 25
+        },
+        {
+          "served": 24,
+          "utility": 56,
+          "conflicts": 7,
+          "phase": 29,
+          "net": 13
+        },
+        {
+          "served": 24,
+          "utility": 61,
+          "conflicts": 7,
+          "phase": 18.5,
+          "net": 28.5
+        },
+        {
+          "served": 24,
+          "utility": 55,
+          "conflicts": 7,
+          "phase": 2.4999999999999996,
+          "net": 38.5
+        },
+        {
+          "served": 24,
+          "utility": 60,
+          "conflicts": 7,
+          "phase": 13.5,
+          "net": 32.5
+        }
+      ]
+    },
+    {
+      "seed": 39,
+      "capacity": 2,
+      "r": [
+        {
+          "served": 12,
+          "utility": 34,
+          "conflicts": 2,
+          "phase": 13.5,
+          "net": 16.5
+        },
+        {
+          "served": 12,
+          "utility": 48,
+          "conflicts": 2,
+          "phase": 11.5,
+          "net": 32.5
+        },
+        {
+          "served": 12,
+          "utility": 36,
+          "conflicts": 1,
+          "phase": 0,
+          "net": 34
+        },
+        {
+          "served": 12,
+          "utility": 48,
+          "conflicts": 1,
+          "phase": 0,
+          "net": 46
+        },
+        {
+          "served": 12,
+          "utility": 34,
+          "conflicts": 0,
+          "phase": 13.5,
+          "net": 20.5
+        },
+        {
+          "served": 12,
+          "utility": 48,
+          "conflicts": 0,
+          "phase": 12,
+          "net": 36
+        },
+        {
+          "served": 12,
+          "utility": 39,
+          "conflicts": 0,
+          "phase": 0,
+          "net": 39
+        },
+        {
+          "served": 12,
+          "utility": 48,
+          "conflicts": 0,
+          "phase": 3.4999999999999996,
+          "net": 44.5
+        }
+      ]
+    },
+    {
+      "seed": 40,
+      "capacity": 3,
+      "r": [
+        {
+          "served": 18,
+          "utility": 48,
+          "conflicts": 3,
+          "phase": 17,
+          "net": 25
+        },
+        {
+          "served": 18,
+          "utility": 60,
+          "conflicts": 4,
+          "phase": 18.5,
+          "net": 33.5
+        },
+        {
+          "served": 18,
+          "utility": 51,
+          "conflicts": 4,
+          "phase": 1.4999999999999996,
+          "net": 41.5
+        },
+        {
+          "served": 18,
+          "utility": 60,
+          "conflicts": 4,
+          "phase": 7.999999999999999,
+          "net": 44
+        },
+        {
+          "served": 18,
+          "utility": 51,
+          "conflicts": 0,
+          "phase": 17.5,
+          "net": 33.5
+        },
+        {
+          "served": 18,
+          "utility": 60,
+          "conflicts": 0,
+          "phase": 19.5,
+          "net": 40.5
+        },
+        {
+          "served": 18,
+          "utility": 54,
+          "conflicts": 0,
+          "phase": 1.9999999999999996,
+          "net": 52
+        },
+        {
+          "served": 18,
+          "utility": 60,
+          "conflicts": 0,
+          "phase": 8.999999999999998,
+          "net": 51
+        }
+      ]
+    },
+    {
+      "seed": 41,
+      "capacity": 4,
+      "r": [
+        {
+          "served": 24,
+          "utility": 61,
+          "conflicts": 7,
+          "phase": 27.5,
+          "net": 19.5
+        },
+        {
+          "served": 24,
+          "utility": 68,
+          "conflicts": 10,
+          "phase": 20.5,
+          "net": 27.5
+        },
+        {
+          "served": 24,
+          "utility": 61,
+          "conflicts": 10,
+          "phase": 0.4999999999999999,
+          "net": 40.5
+        },
+        {
+          "served": 24,
+          "utility": 67,
+          "conflicts": 10,
+          "phase": 12.5,
+          "net": 34.5
+        },
+        {
+          "served": 24,
+          "utility": 61,
+          "conflicts": 6,
+          "phase": 27.5,
+          "net": 21.5
+        },
+        {
+          "served": 24,
+          "utility": 68,
+          "conflicts": 6,
+          "phase": 23,
+          "net": 33
+        },
+        {
+          "served": 24,
+          "utility": 60,
+          "conflicts": 6,
+          "phase": 2.4999999999999996,
+          "net": 45.5
+        },
+        {
+          "served": 24,
+          "utility": 68,
+          "conflicts": 6,
+          "phase": 9.5,
+          "net": 46.5
+        }
+      ]
+    },
+    {
+      "seed": 42,
+      "capacity": 2,
+      "r": [
+        {
+          "served": 12,
+          "utility": 24,
+          "conflicts": 3,
+          "phase": 11.5,
+          "net": 6.5
+        },
+        {
+          "served": 12,
+          "utility": 43,
+          "conflicts": 2,
+          "phase": 11.5,
+          "net": 27.5
+        },
+        {
+          "served": 12,
+          "utility": 22,
+          "conflicts": 3,
+          "phase": 0,
+          "net": 16
+        },
+        {
+          "served": 12,
+          "utility": 43,
+          "conflicts": 2,
+          "phase": 3.4999999999999996,
+          "net": 35.5
+        },
+        {
+          "served": 12,
+          "utility": 24,
+          "conflicts": 0,
+          "phase": 11,
+          "net": 13
+        },
+        {
+          "served": 12,
+          "utility": 42,
+          "conflicts": 0,
+          "phase": 12.5,
+          "net": 29.5
+        },
+        {
+          "served": 12,
+          "utility": 24,
+          "conflicts": 0,
+          "phase": 0,
+          "net": 24
+        },
+        {
+          "served": 12,
+          "utility": 43,
+          "conflicts": 0,
+          "phase": 3.4999999999999996,
+          "net": 39.5
+        }
+      ]
+    },
+    {
+      "seed": 43,
+      "capacity": 3,
+      "r": [
+        {
+          "served": 18,
+          "utility": 47,
+          "conflicts": 5,
+          "phase": 17.5,
+          "net": 19.5
+        },
+        {
+          "served": 18,
+          "utility": 60,
+          "conflicts": 5,
+          "phase": 14,
+          "net": 36
+        },
+        {
+          "served": 18,
+          "utility": 45,
+          "conflicts": 5,
+          "phase": 1.4999999999999996,
+          "net": 33.5
+        },
+        {
+          "served": 18,
+          "utility": 59,
+          "conflicts": 5,
+          "phase": 6.499999999999999,
+          "net": 42.5
+        },
+        {
+          "served": 18,
+          "utility": 48,
+          "conflicts": 0,
+          "phase": 21.5,
+          "net": 26.5
+        },
+        {
+          "served": 18,
+          "utility": 60,
+          "conflicts": 0,
+          "phase": 16,
+          "net": 44
+        },
+        {
+          "served": 18,
+          "utility": 51,
+          "conflicts": 0,
+          "phase": 4,
+          "net": 47
+        },
+        {
+          "served": 18,
+          "utility": 60,
+          "conflicts": 0,
+          "phase": 8,
+          "net": 52
+        }
+      ]
+    },
+    {
+      "seed": 44,
+      "capacity": 4,
+      "r": [
+        {
+          "served": 24,
+          "utility": 56,
+          "conflicts": 10,
+          "phase": 26,
+          "net": 10
+        },
+        {
+          "served": 24,
+          "utility": 63,
+          "conflicts": 6,
+          "phase": 19.5,
+          "net": 31.5
+        },
+        {
+          "served": 24,
+          "utility": 62,
+          "conflicts": 9,
+          "phase": 0.4999999999999999,
+          "net": 43.5
+        },
+        {
+          "served": 24,
+          "utility": 63,
+          "conflicts": 7,
+          "phase": 15.499999999999998,
+          "net": 33.5
+        },
+        {
+          "served": 24,
+          "utility": 56,
+          "conflicts": 6,
+          "phase": 26.5,
+          "net": 17.5
+        },
+        {
+          "served": 24,
+          "utility": 63,
+          "conflicts": 6,
+          "phase": 19.5,
+          "net": 31.5
+        },
+        {
+          "served": 24,
+          "utility": 56,
+          "conflicts": 6,
+          "phase": 1.4999999999999996,
+          "net": 42.5
+        },
+        {
+          "served": 24,
+          "utility": 62,
+          "conflicts": 6,
+          "phase": 13.499999999999998,
+          "net": 36.5
+        }
+      ]
+    },
+    {
+      "seed": 45,
+      "capacity": 2,
+      "r": [
+        {
+          "served": 12,
+          "utility": 29,
+          "conflicts": 2,
+          "phase": 12.5,
+          "net": 12.5
+        },
+        {
+          "served": 12,
+          "utility": 44,
+          "conflicts": 2,
+          "phase": 11.5,
+          "net": 28.5
+        },
+        {
+          "served": 12,
+          "utility": 30,
+          "conflicts": 1,
+          "phase": 0,
+          "net": 28
+        },
+        {
+          "served": 12,
+          "utility": 44,
+          "conflicts": 2,
+          "phase": 1.9999999999999996,
+          "net": 38
+        },
+        {
+          "served": 12,
+          "utility": 29,
+          "conflicts": 0,
+          "phase": 11,
+          "net": 18
+        },
+        {
+          "served": 12,
+          "utility": 44,
+          "conflicts": 0,
+          "phase": 13,
+          "net": 31
+        },
+        {
+          "served": 12,
+          "utility": 28,
+          "conflicts": 0,
+          "phase": 0,
+          "net": 28
+        },
+        {
+          "served": 12,
+          "utility": 44,
+          "conflicts": 0,
+          "phase": 2.9999999999999996,
+          "net": 41
+        }
+      ]
+    },
+    {
+      "seed": 46,
+      "capacity": 3,
+      "r": [
+        {
+          "served": 18,
+          "utility": 50,
+          "conflicts": 4,
+          "phase": 17.499999999999996,
+          "net": 24.500000000000004
+        },
+        {
+          "served": 18,
+          "utility": 63,
+          "conflicts": 3,
+          "phase": 13.5,
+          "net": 43.5
+        },
+        {
+          "served": 18,
+          "utility": 50,
+          "conflicts": 4,
+          "phase": 1.4999999999999996,
+          "net": 40.5
+        },
+        {
+          "served": 18,
+          "utility": 61,
+          "conflicts": 4,
+          "phase": 3.4999999999999996,
+          "net": 49.5
+        },
+        {
+          "served": 18,
+          "utility": 54,
+          "conflicts": 0,
+          "phase": 18,
+          "net": 36
+        },
+        {
+          "served": 18,
+          "utility": 63,
+          "conflicts": 0,
+          "phase": 14,
+          "net": 49
+        },
+        {
+          "served": 18,
+          "utility": 53,
+          "conflicts": 0,
+          "phase": 1.4999999999999996,
+          "net": 51.5
+        },
+        {
+          "served": 18,
+          "utility": 62,
+          "conflicts": 0,
+          "phase": 4.499999999999999,
+          "net": 57.5
+        }
+      ]
+    },
+    {
+      "seed": 47,
+      "capacity": 4,
+      "r": [
+        {
+          "served": 24,
+          "utility": 54,
+          "conflicts": 11,
+          "phase": 21.5,
+          "net": 10.5
+        },
+        {
+          "served": 24,
+          "utility": 62,
+          "conflicts": 11,
+          "phase": 17.5,
+          "net": 22.5
+        },
+        {
+          "served": 24,
+          "utility": 52,
+          "conflicts": 9,
+          "phase": 2.4999999999999996,
+          "net": 31.5
+        },
+        {
+          "served": 24,
+          "utility": 60,
+          "conflicts": 8,
+          "phase": 8.499999999999998,
+          "net": 35.5
+        },
+        {
+          "served": 24,
+          "utility": 54,
+          "conflicts": 6,
+          "phase": 20,
+          "net": 22
+        },
+        {
+          "served": 24,
+          "utility": 61,
+          "conflicts": 6,
+          "phase": 18.5,
+          "net": 30.5
+        },
+        {
+          "served": 24,
+          "utility": 55,
+          "conflicts": 6,
+          "phase": 3.499999999999999,
+          "net": 39.5
+        },
+        {
+          "served": 24,
+          "utility": 59,
+          "conflicts": 6,
+          "phase": 12.499999999999998,
+          "net": 34.5
+        }
+      ]
+    },
+    {
+      "seed": 48,
+      "capacity": 2,
+      "r": [
+        {
+          "served": 12,
+          "utility": 24,
+          "conflicts": 2,
+          "phase": 10,
+          "net": 10
+        },
+        {
+          "served": 12,
+          "utility": 42,
+          "conflicts": 2,
+          "phase": 13,
+          "net": 25
+        },
+        {
+          "served": 12,
+          "utility": 29,
+          "conflicts": 1,
+          "phase": 0,
+          "net": 27
+        },
+        {
+          "served": 12,
+          "utility": 42,
+          "conflicts": 1,
+          "phase": 4.499999999999999,
+          "net": 35.5
+        },
+        {
+          "served": 12,
+          "utility": 23,
+          "conflicts": 0,
+          "phase": 11.5,
+          "net": 11.5
+        },
+        {
+          "served": 12,
+          "utility": 42,
+          "conflicts": 0,
+          "phase": 13,
+          "net": 29
+        },
+        {
+          "served": 12,
+          "utility": 30,
+          "conflicts": 0,
+          "phase": 0,
+          "net": 30
+        },
+        {
+          "served": 12,
+          "utility": 42,
+          "conflicts": 0,
+          "phase": 4.499999999999999,
+          "net": 37.5
+        }
+      ]
+    },
+    {
+      "seed": 49,
+      "capacity": 3,
+      "r": [
+        {
+          "served": 18,
+          "utility": 53,
+          "conflicts": 4,
+          "phase": 17.5,
+          "net": 27.5
+        },
+        {
+          "served": 18,
+          "utility": 62,
+          "conflicts": 6,
+          "phase": 19,
+          "net": 31
+        },
+        {
+          "served": 18,
+          "utility": 52,
+          "conflicts": 7,
+          "phase": 0.4999999999999999,
+          "net": 37.5
+        },
+        {
+          "served": 18,
+          "utility": 61,
+          "conflicts": 5,
+          "phase": 6.999999999999999,
+          "net": 44
+        },
+        {
+          "served": 18,
+          "utility": 57,
+          "conflicts": 0,
+          "phase": 21.5,
+          "net": 35.5
+        },
+        {
+          "served": 18,
+          "utility": 61,
+          "conflicts": 0,
+          "phase": 19.000000000000004,
+          "net": 42
+        },
+        {
+          "served": 18,
+          "utility": 53,
+          "conflicts": 0,
+          "phase": 3.999999999999999,
+          "net": 49
+        },
+        {
+          "served": 18,
+          "utility": 61,
+          "conflicts": 0,
+          "phase": 10.499999999999998,
+          "net": 50.5
+        }
+      ]
+    },
+    {
+      "seed": 50,
+      "capacity": 4,
+      "r": [
+        {
+          "served": 24,
+          "utility": 62,
+          "conflicts": 9,
+          "phase": 32,
+          "net": 12
+        },
+        {
+          "served": 24,
+          "utility": 69,
+          "conflicts": 11,
+          "phase": 25.5,
+          "net": 21.5
+        },
+        {
+          "served": 24,
+          "utility": 66,
+          "conflicts": 9,
+          "phase": 6,
+          "net": 42
+        },
+        {
+          "served": 24,
+          "utility": 69,
+          "conflicts": 9,
+          "phase": 16.5,
+          "net": 34.5
+        },
+        {
+          "served": 24,
+          "utility": 61,
+          "conflicts": 6,
+          "phase": 32.5,
+          "net": 16.5
+        },
+        {
+          "served": 24,
+          "utility": 69,
+          "conflicts": 7,
+          "phase": 28.5,
+          "net": 26.5
+        },
+        {
+          "served": 24,
+          "utility": 66,
+          "conflicts": 7,
+          "phase": 8,
+          "net": 44
+        },
+        {
+          "served": 24,
+          "utility": 68,
+          "conflicts": 7,
+          "phase": 15.5,
+          "net": 38.5
+        }
+      ]
+    },
+    {
+      "seed": 51,
+      "capacity": 2,
+      "r": [
+        {
+          "served": 12,
+          "utility": 28,
+          "conflicts": 3,
+          "phase": 11.5,
+          "net": 10.5
+        },
+        {
+          "served": 12,
+          "utility": 48,
+          "conflicts": 2,
+          "phase": 12.5,
+          "net": 31.5
+        },
+        {
+          "served": 12,
+          "utility": 27,
+          "conflicts": 4,
+          "phase": 0,
+          "net": 19
+        },
+        {
+          "served": 12,
+          "utility": 48,
+          "conflicts": 2,
+          "phase": 1.4999999999999996,
+          "net": 42.5
+        },
+        {
+          "served": 12,
+          "utility": 28,
+          "conflicts": 0,
+          "phase": 11.5,
+          "net": 16.5
+        },
+        {
+          "served": 12,
+          "utility": 48,
+          "conflicts": 0,
+          "phase": 14.5,
+          "net": 33.5
+        },
+        {
+          "served": 12,
+          "utility": 32,
+          "conflicts": 0,
+          "phase": 0.4999999999999999,
+          "net": 31.5
+        },
+        {
+          "served": 12,
+          "utility": 46,
+          "conflicts": 0,
+          "phase": 1.9999999999999996,
+          "net": 44
+        }
+      ]
+    },
+    {
+      "seed": 52,
+      "capacity": 3,
+      "r": [
+        {
+          "served": 18,
+          "utility": 41,
+          "conflicts": 7,
+          "phase": 15,
+          "net": 12
+        },
+        {
+          "served": 18,
+          "utility": 56,
+          "conflicts": 8,
+          "phase": 17.5,
+          "net": 22.5
+        },
+        {
+          "served": 18,
+          "utility": 45,
+          "conflicts": 6,
+          "phase": 0.4999999999999999,
+          "net": 32.5
+        },
+        {
+          "served": 18,
+          "utility": 56,
+          "conflicts": 8,
+          "phase": 8.999999999999998,
+          "net": 31
+        },
+        {
+          "served": 18,
+          "utility": 39,
+          "conflicts": 0,
+          "phase": 16,
+          "net": 23
+        },
+        {
+          "served": 18,
+          "utility": 54,
+          "conflicts": 2,
+          "phase": 17.5,
+          "net": 32.5
+        },
+        {
+          "served": 18,
+          "utility": 38,
+          "conflicts": 0,
+          "phase": 2.5,
+          "net": 35.5
+        },
+        {
+          "served": 18,
+          "utility": 54,
+          "conflicts": 3,
+          "phase": 6.999999999999999,
+          "net": 41
+        }
+      ]
+    },
+    {
+      "seed": 53,
+      "capacity": 4,
+      "r": [
+        {
+          "served": 24,
+          "utility": 58,
+          "conflicts": 12,
+          "phase": 27,
+          "net": 7
+        },
+        {
+          "served": 24,
+          "utility": 64,
+          "conflicts": 12,
+          "phase": 29.5,
+          "net": 10.5
+        },
+        {
+          "served": 24,
+          "utility": 57,
+          "conflicts": 11,
+          "phase": 0.9999999999999998,
+          "net": 34
+        },
+        {
+          "served": 24,
+          "utility": 64,
+          "conflicts": 9,
+          "phase": 15.499999999999998,
+          "net": 30.5
+        },
+        {
+          "served": 24,
+          "utility": 60,
+          "conflicts": 6,
+          "phase": 29,
+          "net": 19
+        },
+        {
+          "served": 24,
+          "utility": 64,
+          "conflicts": 6,
+          "phase": 29.5,
+          "net": 22.5
+        },
+        {
+          "served": 24,
+          "utility": 54,
+          "conflicts": 6,
+          "phase": 2.9999999999999996,
+          "net": 39
+        },
+        {
+          "served": 24,
+          "utility": 64,
+          "conflicts": 6,
+          "phase": 18.5,
+          "net": 33.5
+        }
+      ]
+    },
+    {
+      "seed": 54,
+      "capacity": 2,
+      "r": [
+        {
+          "served": 12,
+          "utility": 28,
+          "conflicts": 2,
+          "phase": 10.5,
+          "net": 13.5
+        },
+        {
+          "served": 12,
+          "utility": 44,
+          "conflicts": 2,
+          "phase": 15.5,
+          "net": 24.5
+        },
+        {
+          "served": 12,
+          "utility": 24,
+          "conflicts": 0,
+          "phase": 0,
+          "net": 24
+        },
+        {
+          "served": 12,
+          "utility": 44,
+          "conflicts": 2,
+          "phase": 4.999999999999999,
+          "net": 35
+        },
+        {
+          "served": 12,
+          "utility": 27,
+          "conflicts": 0,
+          "phase": 8.5,
+          "net": 18.5
+        },
+        {
+          "served": 12,
+          "utility": 44,
+          "conflicts": 0,
+          "phase": 14.5,
+          "net": 29.5
+        },
+        {
+          "served": 12,
+          "utility": 24,
+          "conflicts": 0,
+          "phase": 0,
+          "net": 24
+        },
+        {
+          "served": 12,
+          "utility": 43,
+          "conflicts": 0,
+          "phase": 2.9999999999999996,
+          "net": 40
+        }
+      ]
+    },
+    {
+      "seed": 55,
+      "capacity": 3,
+      "r": [
+        {
+          "served": 18,
+          "utility": 41,
+          "conflicts": 5,
+          "phase": 15.5,
+          "net": 15.5
+        },
+        {
+          "served": 18,
+          "utility": 52,
+          "conflicts": 5,
+          "phase": 19.5,
+          "net": 22.5
+        },
+        {
+          "served": 18,
+          "utility": 43,
+          "conflicts": 3,
+          "phase": 0,
+          "net": 37
+        },
+        {
+          "served": 18,
+          "utility": 52,
+          "conflicts": 5,
+          "phase": 4.999999999999999,
+          "net": 37
+        },
+        {
+          "served": 18,
+          "utility": 43,
+          "conflicts": 0,
+          "phase": 19,
+          "net": 24
+        },
+        {
+          "served": 18,
+          "utility": 51,
+          "conflicts": 0,
+          "phase": 19,
+          "net": 32
+        },
+        {
+          "served": 18,
+          "utility": 41,
+          "conflicts": 0,
+          "phase": 0.9999999999999998,
+          "net": 40
+        },
+        {
+          "served": 18,
+          "utility": 51,
+          "conflicts": 0,
+          "phase": 7,
+          "net": 44
+        }
+      ]
+    },
+    {
+      "seed": 56,
+      "capacity": 4,
+      "r": [
+        {
+          "served": 24,
+          "utility": 63,
+          "conflicts": 10,
+          "phase": 26.5,
+          "net": 16.5
+        },
+        {
+          "served": 24,
+          "utility": 70,
+          "conflicts": 11,
+          "phase": 26.5,
+          "net": 21.5
+        },
+        {
+          "served": 24,
+          "utility": 65,
+          "conflicts": 9,
+          "phase": 3,
+          "net": 44
+        },
+        {
+          "served": 24,
+          "utility": 70,
+          "conflicts": 9,
+          "phase": 21,
+          "net": 31
+        },
+        {
+          "served": 24,
+          "utility": 61,
+          "conflicts": 7,
+          "phase": 27.5,
+          "net": 19.5
+        },
+        {
+          "served": 24,
+          "utility": 68,
+          "conflicts": 6,
+          "phase": 28.5,
+          "net": 27.5
+        },
+        {
+          "served": 24,
+          "utility": 61,
+          "conflicts": 6,
+          "phase": 7,
+          "net": 42
+        },
+        {
+          "served": 24,
+          "utility": 69,
+          "conflicts": 7,
+          "phase": 17.999999999999996,
+          "net": 37
+        }
+      ]
+    },
+    {
+      "seed": 57,
+      "capacity": 2,
+      "r": [
+        {
+          "served": 12,
+          "utility": 24,
+          "conflicts": 4,
+          "phase": 12.000000000000002,
+          "net": 3.9999999999999982
+        },
+        {
+          "served": 12,
+          "utility": 45,
+          "conflicts": 2,
+          "phase": 12,
+          "net": 29
+        },
+        {
+          "served": 12,
+          "utility": 25,
+          "conflicts": 3,
+          "phase": 0.4999999999999999,
+          "net": 18.5
+        },
+        {
+          "served": 12,
+          "utility": 45,
+          "conflicts": 4,
+          "phase": 2.4999999999999996,
+          "net": 34.5
+        },
+        {
+          "served": 12,
+          "utility": 24,
+          "conflicts": 0,
+          "phase": 11,
+          "net": 13
+        },
+        {
+          "served": 12,
+          "utility": 44,
+          "conflicts": 0,
+          "phase": 10,
+          "net": 34
+        },
+        {
+          "served": 12,
+          "utility": 26,
+          "conflicts": 0,
+          "phase": 0.9999999999999998,
+          "net": 25
+        },
+        {
+          "served": 12,
+          "utility": 42,
+          "conflicts": 0,
+          "phase": 2.9999999999999996,
+          "net": 39
+        }
+      ]
+    },
+    {
+      "seed": 58,
+      "capacity": 3,
+      "r": [
+        {
+          "served": 18,
+          "utility": 47,
+          "conflicts": 5,
+          "phase": 19.5,
+          "net": 17.5
+        },
+        {
+          "served": 18,
+          "utility": 62,
+          "conflicts": 5,
+          "phase": 18,
+          "net": 34
+        },
+        {
+          "served": 18,
+          "utility": 51,
+          "conflicts": 6,
+          "phase": 1.4999999999999996,
+          "net": 37.5
+        },
+        {
+          "served": 18,
+          "utility": 62,
+          "conflicts": 6,
+          "phase": 8.999999999999998,
+          "net": 41
+        },
+        {
+          "served": 18,
+          "utility": 46,
+          "conflicts": 0,
+          "phase": 21.5,
+          "net": 24.5
+        },
+        {
+          "served": 18,
+          "utility": 60,
+          "conflicts": 0,
+          "phase": 20.5,
+          "net": 39.5
+        },
+        {
+          "served": 18,
+          "utility": 52,
+          "conflicts": 0,
+          "phase": 1.9999999999999996,
+          "net": 50
+        },
+        {
+          "served": 18,
+          "utility": 60,
+          "conflicts": 1,
+          "phase": 6.999999999999999,
+          "net": 51
+        }
+      ]
+    },
+    {
+      "seed": 59,
+      "capacity": 4,
+      "r": [
+        {
+          "served": 24,
+          "utility": 66,
+          "conflicts": 7,
+          "phase": 18,
+          "net": 34
+        },
+        {
+          "served": 24,
+          "utility": 76,
+          "conflicts": 10,
+          "phase": 25,
+          "net": 31
+        },
+        {
+          "served": 24,
+          "utility": 69,
+          "conflicts": 10,
+          "phase": 1.4999999999999996,
+          "net": 47.5
+        },
+        {
+          "served": 24,
+          "utility": 75,
+          "conflicts": 11,
+          "phase": 11.499999999999998,
+          "net": 41.5
+        },
+        {
+          "served": 24,
+          "utility": 65,
+          "conflicts": 6,
+          "phase": 17.5,
+          "net": 35.5
+        },
+        {
+          "served": 24,
+          "utility": 75,
+          "conflicts": 6,
+          "phase": 27.5,
+          "net": 35.5
+        },
+        {
+          "served": 24,
+          "utility": 65,
+          "conflicts": 6,
+          "phase": 3.9999999999999996,
+          "net": 49
+        },
+        {
+          "served": 24,
+          "utility": 74,
+          "conflicts": 6,
+          "phase": 11.5,
+          "net": 50.5
+        }
+      ]
+    }
+  ]
+}
