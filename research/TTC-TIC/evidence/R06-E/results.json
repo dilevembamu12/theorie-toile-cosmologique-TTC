@@ -1,0 +1,35 @@
+{
+  "stats": {
+    "snapshot-debit": {
+      "runs": 6600,
+      "unsafe": 880,
+      "lostAccounting": 0,
+      "accepted": 6160,
+      "blocked": 7040
+    },
+    "snapshot-overwrite": {
+      "runs": 6600,
+      "unsafe": 0,
+      "lostAccounting": 1540,
+      "accepted": 6160,
+      "blocked": 7040
+    },
+    "atomic-recheck": {
+      "runs": 6600,
+      "unsafe": 0,
+      "lostAccounting": 0,
+      "accepted": 5280,
+      "blocked": 7920
+    },
+    "version-CAS": {
+      "runs": 6600,
+      "unsafe": 0,
+      "lostAccounting": 0,
+      "accepted": 4620,
+      "blocked": 8580
+    }
+  },
+  "checks": 13200,
+  "traceChecks": 2058,
+  "finalOnlyFalseAccept": 170
+}
