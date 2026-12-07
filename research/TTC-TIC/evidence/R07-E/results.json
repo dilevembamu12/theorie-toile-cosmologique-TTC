@@ -1,0 +1,8 @@
+{
+  "cases": 16384,
+  "checks": 81920,
+  "retractions": 49152,
+  "stale": 28224,
+  "conflicts": 8192,
+  "unsupported": 0
+}
