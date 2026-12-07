@@ -1,0 +1,13 @@
+{
+  "unwrapCases": 243,
+  "certified": 81,
+  "certifiedErrors": 0,
+  "branchErrors": 144,
+  "ambiguousCandidates": 216,
+  "forecastCases": 702,
+  "nominalAllow": 192,
+  "robustAllow": 83,
+  "nominalUnsafe": 109,
+  "mixed": 311,
+  "checks": 1026
+}
