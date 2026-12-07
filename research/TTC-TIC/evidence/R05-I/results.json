@@ -1,0 +1,4867 @@
+{
+  "summary": {
+    "cases": 378,
+    "evals": 1368,
+    "checks": 756,
+    "feasible": 268,
+    "blocked": 110,
+    "couplingOnly": 216,
+    "frequencyOnly": 216,
+    "strictCheaperThanCoupling": 18,
+    "strictCheaperThanFrequency": 18
+  },
+  "rows": [
+    {
+      "d": 0,
+      "k0": 1,
+      "umax": 0,
+      "vmax": 0,
+      "cu": 1,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 0,
+      "k0": 1,
+      "umax": 0,
+      "vmax": 0,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 0,
+      "k0": 1,
+      "umax": 0,
+      "vmax": 1,
+      "cu": 1,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 0,
+      "k0": 1,
+      "umax": 0,
+      "vmax": 1,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 0,
+      "k0": 1,
+      "umax": 0,
+      "vmax": 2,
+      "cu": 1,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 0,
+      "k0": 1,
+      "umax": 0,
+      "vmax": 2,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 0,
+      "k0": 1,
+      "umax": 1,
+      "vmax": 0,
+      "cu": 1,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 0,
+      "k0": 1,
+      "umax": 1,
+      "vmax": 0,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 0,
+      "k0": 1,
+      "umax": 1,
+      "vmax": 1,
+      "cu": 1,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 0,
+      "k0": 1,
+      "umax": 1,
+      "vmax": 1,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 0,
+      "k0": 1,
+      "umax": 1,
+      "vmax": 2,
+      "cu": 1,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 0,
+      "k0": 1,
+      "umax": 1,
+      "vmax": 2,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 0,
+      "k0": 1,
+      "umax": 2,
+      "vmax": 0,
+      "cu": 1,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 0,
+      "k0": 1,
+      "umax": 2,
+      "vmax": 0,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 0,
+      "k0": 1,
+      "umax": 2,
+      "vmax": 1,
+      "cu": 1,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 0,
+      "k0": 1,
+      "umax": 2,
+      "vmax": 1,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 0,
+      "k0": 1,
+      "umax": 2,
+      "vmax": 2,
+      "cu": 1,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 0,
+      "k0": 1,
+      "umax": 2,
+      "vmax": 2,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 0,
+      "k0": 2,
+      "umax": 0,
+      "vmax": 0,
+      "cu": 1,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 0,
+      "k0": 2,
+      "umax": 0,
+      "vmax": 0,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 0,
+      "k0": 2,
+      "umax": 0,
+      "vmax": 1,
+      "cu": 1,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 0,
+      "k0": 2,
+      "umax": 0,
+      "vmax": 1,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 0,
+      "k0": 2,
+      "umax": 0,
+      "vmax": 2,
+      "cu": 1,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 0,
+      "k0": 2,
+      "umax": 0,
+      "vmax": 2,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 0,
+      "k0": 2,
+      "umax": 1,
+      "vmax": 0,
+      "cu": 1,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 0,
+      "k0": 2,
+      "umax": 1,
+      "vmax": 0,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 0,
+      "k0": 2,
+      "umax": 1,
+      "vmax": 1,
+      "cu": 1,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 0,
+      "k0": 2,
+      "umax": 1,
+      "vmax": 1,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 0,
+      "k0": 2,
+      "umax": 1,
+      "vmax": 2,
+      "cu": 1,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 0,
+      "k0": 2,
+      "umax": 1,
+      "vmax": 2,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 0,
+      "k0": 2,
+      "umax": 2,
+      "vmax": 0,
+      "cu": 1,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 0,
+      "k0": 2,
+      "umax": 2,
+      "vmax": 0,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 0,
+      "k0": 2,
+      "umax": 2,
+      "vmax": 1,
+      "cu": 1,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 0,
+      "k0": 2,
+      "umax": 2,
+      "vmax": 1,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 0,
+      "k0": 2,
+      "umax": 2,
+      "vmax": 2,
+      "cu": 1,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 0,
+      "k0": 2,
+      "umax": 2,
+      "vmax": 2,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 0,
+      "k0": 3,
+      "umax": 0,
+      "vmax": 0,
+      "cu": 1,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 0,
+      "k0": 3,
+      "umax": 0,
+      "vmax": 0,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 0,
+      "k0": 3,
+      "umax": 0,
+      "vmax": 1,
+      "cu": 1,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 0,
+      "k0": 3,
+      "umax": 0,
+      "vmax": 1,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 0,
+      "k0": 3,
+      "umax": 0,
+      "vmax": 2,
+      "cu": 1,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 0,
+      "k0": 3,
+      "umax": 0,
+      "vmax": 2,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 0,
+      "k0": 3,
+      "umax": 1,
+      "vmax": 0,
+      "cu": 1,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 0,
+      "k0": 3,
+      "umax": 1,
+      "vmax": 0,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 0,
+      "k0": 3,
+      "umax": 1,
+      "vmax": 1,
+      "cu": 1,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 0,
+      "k0": 3,
+      "umax": 1,
+      "vmax": 1,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 0,
+      "k0": 3,
+      "umax": 1,
+      "vmax": 2,
+      "cu": 1,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 0,
+      "k0": 3,
+      "umax": 1,
+      "vmax": 2,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 0,
+      "k0": 3,
+      "umax": 2,
+      "vmax": 0,
+      "cu": 1,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 0,
+      "k0": 3,
+      "umax": 2,
+      "vmax": 0,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 0,
+      "k0": 3,
+      "umax": 2,
+      "vmax": 1,
+      "cu": 1,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 0,
+      "k0": 3,
+      "umax": 2,
+      "vmax": 1,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 0,
+      "k0": 3,
+      "umax": 2,
+      "vmax": 2,
+      "cu": 1,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 0,
+      "k0": 3,
+      "umax": 2,
+      "vmax": 2,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 1,
+      "k0": 1,
+      "umax": 0,
+      "vmax": 0,
+      "cu": 1,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 1,
+      "k0": 1,
+      "umax": 0,
+      "vmax": 0,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 1,
+      "k0": 1,
+      "umax": 0,
+      "vmax": 1,
+      "cu": 1,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 1,
+      "k0": 1,
+      "umax": 0,
+      "vmax": 1,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 1,
+      "k0": 1,
+      "umax": 0,
+      "vmax": 2,
+      "cu": 1,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 1,
+      "k0": 1,
+      "umax": 0,
+      "vmax": 2,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 1,
+      "k0": 1,
+      "umax": 1,
+      "vmax": 0,
+      "cu": 1,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 1,
+      "k0": 1,
+      "umax": 1,
+      "vmax": 0,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 1,
+      "k0": 1,
+      "umax": 1,
+      "vmax": 1,
+      "cu": 1,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 1,
+      "k0": 1,
+      "umax": 1,
+      "vmax": 1,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 1,
+      "k0": 1,
+      "umax": 1,
+      "vmax": 2,
+      "cu": 1,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 1,
+      "k0": 1,
+      "umax": 1,
+      "vmax": 2,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 1,
+      "k0": 1,
+      "umax": 2,
+      "vmax": 0,
+      "cu": 1,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 1,
+      "k0": 1,
+      "umax": 2,
+      "vmax": 0,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 1,
+      "k0": 1,
+      "umax": 2,
+      "vmax": 1,
+      "cu": 1,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 1,
+      "k0": 1,
+      "umax": 2,
+      "vmax": 1,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 1,
+      "k0": 1,
+      "umax": 2,
+      "vmax": 2,
+      "cu": 1,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 1,
+      "k0": 1,
+      "umax": 2,
+      "vmax": 2,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 1,
+      "k0": 2,
+      "umax": 0,
+      "vmax": 0,
+      "cu": 1,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 1,
+      "k0": 2,
+      "umax": 0,
+      "vmax": 0,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 1,
+      "k0": 2,
+      "umax": 0,
+      "vmax": 1,
+      "cu": 1,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 1,
+      "k0": 2,
+      "umax": 0,
+      "vmax": 1,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 1,
+      "k0": 2,
+      "umax": 0,
+      "vmax": 2,
+      "cu": 1,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 1,
+      "k0": 2,
+      "umax": 0,
+      "vmax": 2,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 1,
+      "k0": 2,
+      "umax": 1,
+      "vmax": 0,
+      "cu": 1,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 1,
+      "k0": 2,
+      "umax": 1,
+      "vmax": 0,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 1,
+      "k0": 2,
+      "umax": 1,
+      "vmax": 1,
+      "cu": 1,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 1,
+      "k0": 2,
+      "umax": 1,
+      "vmax": 1,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 1,
+      "k0": 2,
+      "umax": 1,
+      "vmax": 2,
+      "cu": 1,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 1,
+      "k0": 2,
+      "umax": 1,
+      "vmax": 2,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 1,
+      "k0": 2,
+      "umax": 2,
+      "vmax": 0,
+      "cu": 1,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 1,
+      "k0": 2,
+      "umax": 2,
+      "vmax": 0,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 1,
+      "k0": 2,
+      "umax": 2,
+      "vmax": 1,
+      "cu": 1,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 1,
+      "k0": 2,
+      "umax": 2,
+      "vmax": 1,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 1,
+      "k0": 2,
+      "umax": 2,
+      "vmax": 2,
+      "cu": 1,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 1,
+      "k0": 2,
+      "umax": 2,
+      "vmax": 2,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 1,
+      "k0": 3,
+      "umax": 0,
+      "vmax": 0,
+      "cu": 1,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 1,
+      "k0": 3,
+      "umax": 0,
+      "vmax": 0,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 1,
+      "k0": 3,
+      "umax": 0,
+      "vmax": 1,
+      "cu": 1,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 1,
+      "k0": 3,
+      "umax": 0,
+      "vmax": 1,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 1,
+      "k0": 3,
+      "umax": 0,
+      "vmax": 2,
+      "cu": 1,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 1,
+      "k0": 3,
+      "umax": 0,
+      "vmax": 2,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 1,
+      "k0": 3,
+      "umax": 1,
+      "vmax": 0,
+      "cu": 1,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 1,
+      "k0": 3,
+      "umax": 1,
+      "vmax": 0,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 1,
+      "k0": 3,
+      "umax": 1,
+      "vmax": 1,
+      "cu": 1,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 1,
+      "k0": 3,
+      "umax": 1,
+      "vmax": 1,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 1,
+      "k0": 3,
+      "umax": 1,
+      "vmax": 2,
+      "cu": 1,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 1,
+      "k0": 3,
+      "umax": 1,
+      "vmax": 2,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 1,
+      "k0": 3,
+      "umax": 2,
+      "vmax": 0,
+      "cu": 1,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 1,
+      "k0": 3,
+      "umax": 2,
+      "vmax": 0,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 1,
+      "k0": 3,
+      "umax": 2,
+      "vmax": 1,
+      "cu": 1,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 1,
+      "k0": 3,
+      "umax": 2,
+      "vmax": 1,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 1,
+      "k0": 3,
+      "umax": 2,
+      "vmax": 2,
+      "cu": 1,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 1,
+      "k0": 3,
+      "umax": 2,
+      "vmax": 2,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 2,
+      "k0": 1,
+      "umax": 0,
+      "vmax": 0,
+      "cu": 1,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 2,
+      "k0": 1,
+      "umax": 0,
+      "vmax": 0,
+      "cu": 3,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 2,
+      "k0": 1,
+      "umax": 0,
+      "vmax": 1,
+      "cu": 1,
+      "best": {
+        "u": 0,
+        "v": 1,
+        "cost": 2
+      },
+      "couplingOnly": 2,
+      "frequencyOnly": null
+    },
+    {
+      "d": 2,
+      "k0": 1,
+      "umax": 0,
+      "vmax": 1,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 1,
+        "cost": 2
+      },
+      "couplingOnly": 2,
+      "frequencyOnly": null
+    },
+    {
+      "d": 2,
+      "k0": 1,
+      "umax": 0,
+      "vmax": 2,
+      "cu": 1,
+      "best": {
+        "u": 0,
+        "v": 1,
+        "cost": 2
+      },
+      "couplingOnly": 2,
+      "frequencyOnly": null
+    },
+    {
+      "d": 2,
+      "k0": 1,
+      "umax": 0,
+      "vmax": 2,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 1,
+        "cost": 2
+      },
+      "couplingOnly": 2,
+      "frequencyOnly": null
+    },
+    {
+      "d": 2,
+      "k0": 1,
+      "umax": 1,
+      "vmax": 0,
+      "cu": 1,
+      "best": {
+        "u": 1,
+        "v": 0,
+        "cost": 1
+      },
+      "couplingOnly": null,
+      "frequencyOnly": 1
+    },
+    {
+      "d": 2,
+      "k0": 1,
+      "umax": 1,
+      "vmax": 0,
+      "cu": 3,
+      "best": {
+        "u": 1,
+        "v": 0,
+        "cost": 3
+      },
+      "couplingOnly": null,
+      "frequencyOnly": 3
+    },
+    {
+      "d": 2,
+      "k0": 1,
+      "umax": 1,
+      "vmax": 1,
+      "cu": 1,
+      "best": {
+        "u": 1,
+        "v": 0,
+        "cost": 1
+      },
+      "couplingOnly": 2,
+      "frequencyOnly": 1
+    },
+    {
+      "d": 2,
+      "k0": 1,
+      "umax": 1,
+      "vmax": 1,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 1,
+        "cost": 2
+      },
+      "couplingOnly": 2,
+      "frequencyOnly": 3
+    },
+    {
+      "d": 2,
+      "k0": 1,
+      "umax": 1,
+      "vmax": 2,
+      "cu": 1,
+      "best": {
+        "u": 1,
+        "v": 0,
+        "cost": 1
+      },
+      "couplingOnly": 2,
+      "frequencyOnly": 1
+    },
+    {
+      "d": 2,
+      "k0": 1,
+      "umax": 1,
+      "vmax": 2,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 1,
+        "cost": 2
+      },
+      "couplingOnly": 2,
+      "frequencyOnly": 3
+    },
+    {
+      "d": 2,
+      "k0": 1,
+      "umax": 2,
+      "vmax": 0,
+      "cu": 1,
+      "best": {
+        "u": 1,
+        "v": 0,
+        "cost": 1
+      },
+      "couplingOnly": null,
+      "frequencyOnly": 1
+    },
+    {
+      "d": 2,
+      "k0": 1,
+      "umax": 2,
+      "vmax": 0,
+      "cu": 3,
+      "best": {
+        "u": 1,
+        "v": 0,
+        "cost": 3
+      },
+      "couplingOnly": null,
+      "frequencyOnly": 3
+    },
+    {
+      "d": 2,
+      "k0": 1,
+      "umax": 2,
+      "vmax": 1,
+      "cu": 1,
+      "best": {
+        "u": 1,
+        "v": 0,
+        "cost": 1
+      },
+      "couplingOnly": 2,
+      "frequencyOnly": 1
+    },
+    {
+      "d": 2,
+      "k0": 1,
+      "umax": 2,
+      "vmax": 1,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 1,
+        "cost": 2
+      },
+      "couplingOnly": 2,
+      "frequencyOnly": 3
+    },
+    {
+      "d": 2,
+      "k0": 1,
+      "umax": 2,
+      "vmax": 2,
+      "cu": 1,
+      "best": {
+        "u": 1,
+        "v": 0,
+        "cost": 1
+      },
+      "couplingOnly": 2,
+      "frequencyOnly": 1
+    },
+    {
+      "d": 2,
+      "k0": 1,
+      "umax": 2,
+      "vmax": 2,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 1,
+        "cost": 2
+      },
+      "couplingOnly": 2,
+      "frequencyOnly": 3
+    },
+    {
+      "d": 2,
+      "k0": 2,
+      "umax": 0,
+      "vmax": 0,
+      "cu": 1,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 2,
+      "k0": 2,
+      "umax": 0,
+      "vmax": 0,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 2,
+      "k0": 2,
+      "umax": 0,
+      "vmax": 1,
+      "cu": 1,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 2,
+      "k0": 2,
+      "umax": 0,
+      "vmax": 1,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 2,
+      "k0": 2,
+      "umax": 0,
+      "vmax": 2,
+      "cu": 1,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 2,
+      "k0": 2,
+      "umax": 0,
+      "vmax": 2,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 2,
+      "k0": 2,
+      "umax": 1,
+      "vmax": 0,
+      "cu": 1,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 2,
+      "k0": 2,
+      "umax": 1,
+      "vmax": 0,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 2,
+      "k0": 2,
+      "umax": 1,
+      "vmax": 1,
+      "cu": 1,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 2,
+      "k0": 2,
+      "umax": 1,
+      "vmax": 1,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 2,
+      "k0": 2,
+      "umax": 1,
+      "vmax": 2,
+      "cu": 1,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 2,
+      "k0": 2,
+      "umax": 1,
+      "vmax": 2,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 2,
+      "k0": 2,
+      "umax": 2,
+      "vmax": 0,
+      "cu": 1,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 2,
+      "k0": 2,
+      "umax": 2,
+      "vmax": 0,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 2,
+      "k0": 2,
+      "umax": 2,
+      "vmax": 1,
+      "cu": 1,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 2,
+      "k0": 2,
+      "umax": 2,
+      "vmax": 1,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 2,
+      "k0": 2,
+      "umax": 2,
+      "vmax": 2,
+      "cu": 1,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 2,
+      "k0": 2,
+      "umax": 2,
+      "vmax": 2,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 2,
+      "k0": 3,
+      "umax": 0,
+      "vmax": 0,
+      "cu": 1,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 2,
+      "k0": 3,
+      "umax": 0,
+      "vmax": 0,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 2,
+      "k0": 3,
+      "umax": 0,
+      "vmax": 1,
+      "cu": 1,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 2,
+      "k0": 3,
+      "umax": 0,
+      "vmax": 1,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 2,
+      "k0": 3,
+      "umax": 0,
+      "vmax": 2,
+      "cu": 1,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 2,
+      "k0": 3,
+      "umax": 0,
+      "vmax": 2,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 2,
+      "k0": 3,
+      "umax": 1,
+      "vmax": 0,
+      "cu": 1,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 2,
+      "k0": 3,
+      "umax": 1,
+      "vmax": 0,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 2,
+      "k0": 3,
+      "umax": 1,
+      "vmax": 1,
+      "cu": 1,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 2,
+      "k0": 3,
+      "umax": 1,
+      "vmax": 1,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 2,
+      "k0": 3,
+      "umax": 1,
+      "vmax": 2,
+      "cu": 1,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 2,
+      "k0": 3,
+      "umax": 1,
+      "vmax": 2,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 2,
+      "k0": 3,
+      "umax": 2,
+      "vmax": 0,
+      "cu": 1,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 2,
+      "k0": 3,
+      "umax": 2,
+      "vmax": 0,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 2,
+      "k0": 3,
+      "umax": 2,
+      "vmax": 1,
+      "cu": 1,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 2,
+      "k0": 3,
+      "umax": 2,
+      "vmax": 1,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 2,
+      "k0": 3,
+      "umax": 2,
+      "vmax": 2,
+      "cu": 1,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 2,
+      "k0": 3,
+      "umax": 2,
+      "vmax": 2,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 3,
+      "k0": 1,
+      "umax": 0,
+      "vmax": 0,
+      "cu": 1,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 3,
+      "k0": 1,
+      "umax": 0,
+      "vmax": 0,
+      "cu": 3,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 3,
+      "k0": 1,
+      "umax": 0,
+      "vmax": 1,
+      "cu": 1,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 3,
+      "k0": 1,
+      "umax": 0,
+      "vmax": 1,
+      "cu": 3,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 3,
+      "k0": 1,
+      "umax": 0,
+      "vmax": 2,
+      "cu": 1,
+      "best": {
+        "u": 0,
+        "v": 2,
+        "cost": 4
+      },
+      "couplingOnly": 4,
+      "frequencyOnly": null
+    },
+    {
+      "d": 3,
+      "k0": 1,
+      "umax": 0,
+      "vmax": 2,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 2,
+        "cost": 4
+      },
+      "couplingOnly": 4,
+      "frequencyOnly": null
+    },
+    {
+      "d": 3,
+      "k0": 1,
+      "umax": 1,
+      "vmax": 0,
+      "cu": 1,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 3,
+      "k0": 1,
+      "umax": 1,
+      "vmax": 0,
+      "cu": 3,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 3,
+      "k0": 1,
+      "umax": 1,
+      "vmax": 1,
+      "cu": 1,
+      "best": {
+        "u": 1,
+        "v": 1,
+        "cost": 3
+      },
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 3,
+      "k0": 1,
+      "umax": 1,
+      "vmax": 1,
+      "cu": 3,
+      "best": {
+        "u": 1,
+        "v": 1,
+        "cost": 5
+      },
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 3,
+      "k0": 1,
+      "umax": 1,
+      "vmax": 2,
+      "cu": 1,
+      "best": {
+        "u": 1,
+        "v": 1,
+        "cost": 3
+      },
+      "couplingOnly": 4,
+      "frequencyOnly": null
+    },
+    {
+      "d": 3,
+      "k0": 1,
+      "umax": 1,
+      "vmax": 2,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 2,
+        "cost": 4
+      },
+      "couplingOnly": 4,
+      "frequencyOnly": null
+    },
+    {
+      "d": 3,
+      "k0": 1,
+      "umax": 2,
+      "vmax": 0,
+      "cu": 1,
+      "best": {
+        "u": 2,
+        "v": 0,
+        "cost": 2
+      },
+      "couplingOnly": null,
+      "frequencyOnly": 2
+    },
+    {
+      "d": 3,
+      "k0": 1,
+      "umax": 2,
+      "vmax": 0,
+      "cu": 3,
+      "best": {
+        "u": 2,
+        "v": 0,
+        "cost": 6
+      },
+      "couplingOnly": null,
+      "frequencyOnly": 6
+    },
+    {
+      "d": 3,
+      "k0": 1,
+      "umax": 2,
+      "vmax": 1,
+      "cu": 1,
+      "best": {
+        "u": 2,
+        "v": 0,
+        "cost": 2
+      },
+      "couplingOnly": null,
+      "frequencyOnly": 2
+    },
+    {
+      "d": 3,
+      "k0": 1,
+      "umax": 2,
+      "vmax": 1,
+      "cu": 3,
+      "best": {
+        "u": 1,
+        "v": 1,
+        "cost": 5
+      },
+      "couplingOnly": null,
+      "frequencyOnly": 6
+    },
+    {
+      "d": 3,
+      "k0": 1,
+      "umax": 2,
+      "vmax": 2,
+      "cu": 1,
+      "best": {
+        "u": 2,
+        "v": 0,
+        "cost": 2
+      },
+      "couplingOnly": 4,
+      "frequencyOnly": 2
+    },
+    {
+      "d": 3,
+      "k0": 1,
+      "umax": 2,
+      "vmax": 2,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 2,
+        "cost": 4
+      },
+      "couplingOnly": 4,
+      "frequencyOnly": 6
+    },
+    {
+      "d": 3,
+      "k0": 2,
+      "umax": 0,
+      "vmax": 0,
+      "cu": 1,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 3,
+      "k0": 2,
+      "umax": 0,
+      "vmax": 0,
+      "cu": 3,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 3,
+      "k0": 2,
+      "umax": 0,
+      "vmax": 1,
+      "cu": 1,
+      "best": {
+        "u": 0,
+        "v": 1,
+        "cost": 2
+      },
+      "couplingOnly": 2,
+      "frequencyOnly": null
+    },
+    {
+      "d": 3,
+      "k0": 2,
+      "umax": 0,
+      "vmax": 1,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 1,
+        "cost": 2
+      },
+      "couplingOnly": 2,
+      "frequencyOnly": null
+    },
+    {
+      "d": 3,
+      "k0": 2,
+      "umax": 0,
+      "vmax": 2,
+      "cu": 1,
+      "best": {
+        "u": 0,
+        "v": 1,
+        "cost": 2
+      },
+      "couplingOnly": 2,
+      "frequencyOnly": null
+    },
+    {
+      "d": 3,
+      "k0": 2,
+      "umax": 0,
+      "vmax": 2,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 1,
+        "cost": 2
+      },
+      "couplingOnly": 2,
+      "frequencyOnly": null
+    },
+    {
+      "d": 3,
+      "k0": 2,
+      "umax": 1,
+      "vmax": 0,
+      "cu": 1,
+      "best": {
+        "u": 1,
+        "v": 0,
+        "cost": 1
+      },
+      "couplingOnly": null,
+      "frequencyOnly": 1
+    },
+    {
+      "d": 3,
+      "k0": 2,
+      "umax": 1,
+      "vmax": 0,
+      "cu": 3,
+      "best": {
+        "u": 1,
+        "v": 0,
+        "cost": 3
+      },
+      "couplingOnly": null,
+      "frequencyOnly": 3
+    },
+    {
+      "d": 3,
+      "k0": 2,
+      "umax": 1,
+      "vmax": 1,
+      "cu": 1,
+      "best": {
+        "u": 1,
+        "v": 0,
+        "cost": 1
+      },
+      "couplingOnly": 2,
+      "frequencyOnly": 1
+    },
+    {
+      "d": 3,
+      "k0": 2,
+      "umax": 1,
+      "vmax": 1,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 1,
+        "cost": 2
+      },
+      "couplingOnly": 2,
+      "frequencyOnly": 3
+    },
+    {
+      "d": 3,
+      "k0": 2,
+      "umax": 1,
+      "vmax": 2,
+      "cu": 1,
+      "best": {
+        "u": 1,
+        "v": 0,
+        "cost": 1
+      },
+      "couplingOnly": 2,
+      "frequencyOnly": 1
+    },
+    {
+      "d": 3,
+      "k0": 2,
+      "umax": 1,
+      "vmax": 2,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 1,
+        "cost": 2
+      },
+      "couplingOnly": 2,
+      "frequencyOnly": 3
+    },
+    {
+      "d": 3,
+      "k0": 2,
+      "umax": 2,
+      "vmax": 0,
+      "cu": 1,
+      "best": {
+        "u": 1,
+        "v": 0,
+        "cost": 1
+      },
+      "couplingOnly": null,
+      "frequencyOnly": 1
+    },
+    {
+      "d": 3,
+      "k0": 2,
+      "umax": 2,
+      "vmax": 0,
+      "cu": 3,
+      "best": {
+        "u": 1,
+        "v": 0,
+        "cost": 3
+      },
+      "couplingOnly": null,
+      "frequencyOnly": 3
+    },
+    {
+      "d": 3,
+      "k0": 2,
+      "umax": 2,
+      "vmax": 1,
+      "cu": 1,
+      "best": {
+        "u": 1,
+        "v": 0,
+        "cost": 1
+      },
+      "couplingOnly": 2,
+      "frequencyOnly": 1
+    },
+    {
+      "d": 3,
+      "k0": 2,
+      "umax": 2,
+      "vmax": 1,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 1,
+        "cost": 2
+      },
+      "couplingOnly": 2,
+      "frequencyOnly": 3
+    },
+    {
+      "d": 3,
+      "k0": 2,
+      "umax": 2,
+      "vmax": 2,
+      "cu": 1,
+      "best": {
+        "u": 1,
+        "v": 0,
+        "cost": 1
+      },
+      "couplingOnly": 2,
+      "frequencyOnly": 1
+    },
+    {
+      "d": 3,
+      "k0": 2,
+      "umax": 2,
+      "vmax": 2,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 1,
+        "cost": 2
+      },
+      "couplingOnly": 2,
+      "frequencyOnly": 3
+    },
+    {
+      "d": 3,
+      "k0": 3,
+      "umax": 0,
+      "vmax": 0,
+      "cu": 1,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 3,
+      "k0": 3,
+      "umax": 0,
+      "vmax": 0,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 3,
+      "k0": 3,
+      "umax": 0,
+      "vmax": 1,
+      "cu": 1,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 3,
+      "k0": 3,
+      "umax": 0,
+      "vmax": 1,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 3,
+      "k0": 3,
+      "umax": 0,
+      "vmax": 2,
+      "cu": 1,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 3,
+      "k0": 3,
+      "umax": 0,
+      "vmax": 2,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 3,
+      "k0": 3,
+      "umax": 1,
+      "vmax": 0,
+      "cu": 1,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 3,
+      "k0": 3,
+      "umax": 1,
+      "vmax": 0,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 3,
+      "k0": 3,
+      "umax": 1,
+      "vmax": 1,
+      "cu": 1,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 3,
+      "k0": 3,
+      "umax": 1,
+      "vmax": 1,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 3,
+      "k0": 3,
+      "umax": 1,
+      "vmax": 2,
+      "cu": 1,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 3,
+      "k0": 3,
+      "umax": 1,
+      "vmax": 2,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 3,
+      "k0": 3,
+      "umax": 2,
+      "vmax": 0,
+      "cu": 1,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 3,
+      "k0": 3,
+      "umax": 2,
+      "vmax": 0,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 3,
+      "k0": 3,
+      "umax": 2,
+      "vmax": 1,
+      "cu": 1,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 3,
+      "k0": 3,
+      "umax": 2,
+      "vmax": 1,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 3,
+      "k0": 3,
+      "umax": 2,
+      "vmax": 2,
+      "cu": 1,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 3,
+      "k0": 3,
+      "umax": 2,
+      "vmax": 2,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 0,
+        "cost": 0
+      },
+      "couplingOnly": 0,
+      "frequencyOnly": 0
+    },
+    {
+      "d": 4,
+      "k0": 1,
+      "umax": 0,
+      "vmax": 0,
+      "cu": 1,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 4,
+      "k0": 1,
+      "umax": 0,
+      "vmax": 0,
+      "cu": 3,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 4,
+      "k0": 1,
+      "umax": 0,
+      "vmax": 1,
+      "cu": 1,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 4,
+      "k0": 1,
+      "umax": 0,
+      "vmax": 1,
+      "cu": 3,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 4,
+      "k0": 1,
+      "umax": 0,
+      "vmax": 2,
+      "cu": 1,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 4,
+      "k0": 1,
+      "umax": 0,
+      "vmax": 2,
+      "cu": 3,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 4,
+      "k0": 1,
+      "umax": 1,
+      "vmax": 0,
+      "cu": 1,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 4,
+      "k0": 1,
+      "umax": 1,
+      "vmax": 0,
+      "cu": 3,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 4,
+      "k0": 1,
+      "umax": 1,
+      "vmax": 1,
+      "cu": 1,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 4,
+      "k0": 1,
+      "umax": 1,
+      "vmax": 1,
+      "cu": 3,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 4,
+      "k0": 1,
+      "umax": 1,
+      "vmax": 2,
+      "cu": 1,
+      "best": {
+        "u": 1,
+        "v": 2,
+        "cost": 5
+      },
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 4,
+      "k0": 1,
+      "umax": 1,
+      "vmax": 2,
+      "cu": 3,
+      "best": {
+        "u": 1,
+        "v": 2,
+        "cost": 7
+      },
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 4,
+      "k0": 1,
+      "umax": 2,
+      "vmax": 0,
+      "cu": 1,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 4,
+      "k0": 1,
+      "umax": 2,
+      "vmax": 0,
+      "cu": 3,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 4,
+      "k0": 1,
+      "umax": 2,
+      "vmax": 1,
+      "cu": 1,
+      "best": {
+        "u": 2,
+        "v": 1,
+        "cost": 4
+      },
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 4,
+      "k0": 1,
+      "umax": 2,
+      "vmax": 1,
+      "cu": 3,
+      "best": {
+        "u": 2,
+        "v": 1,
+        "cost": 8
+      },
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 4,
+      "k0": 1,
+      "umax": 2,
+      "vmax": 2,
+      "cu": 1,
+      "best": {
+        "u": 2,
+        "v": 1,
+        "cost": 4
+      },
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 4,
+      "k0": 1,
+      "umax": 2,
+      "vmax": 2,
+      "cu": 3,
+      "best": {
+        "u": 1,
+        "v": 2,
+        "cost": 7
+      },
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 4,
+      "k0": 2,
+      "umax": 0,
+      "vmax": 0,
+      "cu": 1,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 4,
+      "k0": 2,
+      "umax": 0,
+      "vmax": 0,
+      "cu": 3,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 4,
+      "k0": 2,
+      "umax": 0,
+      "vmax": 1,
+      "cu": 1,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 4,
+      "k0": 2,
+      "umax": 0,
+      "vmax": 1,
+      "cu": 3,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 4,
+      "k0": 2,
+      "umax": 0,
+      "vmax": 2,
+      "cu": 1,
+      "best": {
+        "u": 0,
+        "v": 2,
+        "cost": 4
+      },
+      "couplingOnly": 4,
+      "frequencyOnly": null
+    },
+    {
+      "d": 4,
+      "k0": 2,
+      "umax": 0,
+      "vmax": 2,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 2,
+        "cost": 4
+      },
+      "couplingOnly": 4,
+      "frequencyOnly": null
+    },
+    {
+      "d": 4,
+      "k0": 2,
+      "umax": 1,
+      "vmax": 0,
+      "cu": 1,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 4,
+      "k0": 2,
+      "umax": 1,
+      "vmax": 0,
+      "cu": 3,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 4,
+      "k0": 2,
+      "umax": 1,
+      "vmax": 1,
+      "cu": 1,
+      "best": {
+        "u": 1,
+        "v": 1,
+        "cost": 3
+      },
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 4,
+      "k0": 2,
+      "umax": 1,
+      "vmax": 1,
+      "cu": 3,
+      "best": {
+        "u": 1,
+        "v": 1,
+        "cost": 5
+      },
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 4,
+      "k0": 2,
+      "umax": 1,
+      "vmax": 2,
+      "cu": 1,
+      "best": {
+        "u": 1,
+        "v": 1,
+        "cost": 3
+      },
+      "couplingOnly": 4,
+      "frequencyOnly": null
+    },
+    {
+      "d": 4,
+      "k0": 2,
+      "umax": 1,
+      "vmax": 2,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 2,
+        "cost": 4
+      },
+      "couplingOnly": 4,
+      "frequencyOnly": null
+    },
+    {
+      "d": 4,
+      "k0": 2,
+      "umax": 2,
+      "vmax": 0,
+      "cu": 1,
+      "best": {
+        "u": 2,
+        "v": 0,
+        "cost": 2
+      },
+      "couplingOnly": null,
+      "frequencyOnly": 2
+    },
+    {
+      "d": 4,
+      "k0": 2,
+      "umax": 2,
+      "vmax": 0,
+      "cu": 3,
+      "best": {
+        "u": 2,
+        "v": 0,
+        "cost": 6
+      },
+      "couplingOnly": null,
+      "frequencyOnly": 6
+    },
+    {
+      "d": 4,
+      "k0": 2,
+      "umax": 2,
+      "vmax": 1,
+      "cu": 1,
+      "best": {
+        "u": 2,
+        "v": 0,
+        "cost": 2
+      },
+      "couplingOnly": null,
+      "frequencyOnly": 2
+    },
+    {
+      "d": 4,
+      "k0": 2,
+      "umax": 2,
+      "vmax": 1,
+      "cu": 3,
+      "best": {
+        "u": 1,
+        "v": 1,
+        "cost": 5
+      },
+      "couplingOnly": null,
+      "frequencyOnly": 6
+    },
+    {
+      "d": 4,
+      "k0": 2,
+      "umax": 2,
+      "vmax": 2,
+      "cu": 1,
+      "best": {
+        "u": 2,
+        "v": 0,
+        "cost": 2
+      },
+      "couplingOnly": 4,
+      "frequencyOnly": 2
+    },
+    {
+      "d": 4,
+      "k0": 2,
+      "umax": 2,
+      "vmax": 2,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 2,
+        "cost": 4
+      },
+      "couplingOnly": 4,
+      "frequencyOnly": 6
+    },
+    {
+      "d": 4,
+      "k0": 3,
+      "umax": 0,
+      "vmax": 0,
+      "cu": 1,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 4,
+      "k0": 3,
+      "umax": 0,
+      "vmax": 0,
+      "cu": 3,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 4,
+      "k0": 3,
+      "umax": 0,
+      "vmax": 1,
+      "cu": 1,
+      "best": {
+        "u": 0,
+        "v": 1,
+        "cost": 2
+      },
+      "couplingOnly": 2,
+      "frequencyOnly": null
+    },
+    {
+      "d": 4,
+      "k0": 3,
+      "umax": 0,
+      "vmax": 1,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 1,
+        "cost": 2
+      },
+      "couplingOnly": 2,
+      "frequencyOnly": null
+    },
+    {
+      "d": 4,
+      "k0": 3,
+      "umax": 0,
+      "vmax": 2,
+      "cu": 1,
+      "best": {
+        "u": 0,
+        "v": 1,
+        "cost": 2
+      },
+      "couplingOnly": 2,
+      "frequencyOnly": null
+    },
+    {
+      "d": 4,
+      "k0": 3,
+      "umax": 0,
+      "vmax": 2,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 1,
+        "cost": 2
+      },
+      "couplingOnly": 2,
+      "frequencyOnly": null
+    },
+    {
+      "d": 4,
+      "k0": 3,
+      "umax": 1,
+      "vmax": 0,
+      "cu": 1,
+      "best": {
+        "u": 1,
+        "v": 0,
+        "cost": 1
+      },
+      "couplingOnly": null,
+      "frequencyOnly": 1
+    },
+    {
+      "d": 4,
+      "k0": 3,
+      "umax": 1,
+      "vmax": 0,
+      "cu": 3,
+      "best": {
+        "u": 1,
+        "v": 0,
+        "cost": 3
+      },
+      "couplingOnly": null,
+      "frequencyOnly": 3
+    },
+    {
+      "d": 4,
+      "k0": 3,
+      "umax": 1,
+      "vmax": 1,
+      "cu": 1,
+      "best": {
+        "u": 1,
+        "v": 0,
+        "cost": 1
+      },
+      "couplingOnly": 2,
+      "frequencyOnly": 1
+    },
+    {
+      "d": 4,
+      "k0": 3,
+      "umax": 1,
+      "vmax": 1,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 1,
+        "cost": 2
+      },
+      "couplingOnly": 2,
+      "frequencyOnly": 3
+    },
+    {
+      "d": 4,
+      "k0": 3,
+      "umax": 1,
+      "vmax": 2,
+      "cu": 1,
+      "best": {
+        "u": 1,
+        "v": 0,
+        "cost": 1
+      },
+      "couplingOnly": 2,
+      "frequencyOnly": 1
+    },
+    {
+      "d": 4,
+      "k0": 3,
+      "umax": 1,
+      "vmax": 2,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 1,
+        "cost": 2
+      },
+      "couplingOnly": 2,
+      "frequencyOnly": 3
+    },
+    {
+      "d": 4,
+      "k0": 3,
+      "umax": 2,
+      "vmax": 0,
+      "cu": 1,
+      "best": {
+        "u": 1,
+        "v": 0,
+        "cost": 1
+      },
+      "couplingOnly": null,
+      "frequencyOnly": 1
+    },
+    {
+      "d": 4,
+      "k0": 3,
+      "umax": 2,
+      "vmax": 0,
+      "cu": 3,
+      "best": {
+        "u": 1,
+        "v": 0,
+        "cost": 3
+      },
+      "couplingOnly": null,
+      "frequencyOnly": 3
+    },
+    {
+      "d": 4,
+      "k0": 3,
+      "umax": 2,
+      "vmax": 1,
+      "cu": 1,
+      "best": {
+        "u": 1,
+        "v": 0,
+        "cost": 1
+      },
+      "couplingOnly": 2,
+      "frequencyOnly": 1
+    },
+    {
+      "d": 4,
+      "k0": 3,
+      "umax": 2,
+      "vmax": 1,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 1,
+        "cost": 2
+      },
+      "couplingOnly": 2,
+      "frequencyOnly": 3
+    },
+    {
+      "d": 4,
+      "k0": 3,
+      "umax": 2,
+      "vmax": 2,
+      "cu": 1,
+      "best": {
+        "u": 1,
+        "v": 0,
+        "cost": 1
+      },
+      "couplingOnly": 2,
+      "frequencyOnly": 1
+    },
+    {
+      "d": 4,
+      "k0": 3,
+      "umax": 2,
+      "vmax": 2,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 1,
+        "cost": 2
+      },
+      "couplingOnly": 2,
+      "frequencyOnly": 3
+    },
+    {
+      "d": 5,
+      "k0": 1,
+      "umax": 0,
+      "vmax": 0,
+      "cu": 1,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 5,
+      "k0": 1,
+      "umax": 0,
+      "vmax": 0,
+      "cu": 3,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 5,
+      "k0": 1,
+      "umax": 0,
+      "vmax": 1,
+      "cu": 1,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 5,
+      "k0": 1,
+      "umax": 0,
+      "vmax": 1,
+      "cu": 3,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 5,
+      "k0": 1,
+      "umax": 0,
+      "vmax": 2,
+      "cu": 1,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 5,
+      "k0": 1,
+      "umax": 0,
+      "vmax": 2,
+      "cu": 3,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 5,
+      "k0": 1,
+      "umax": 1,
+      "vmax": 0,
+      "cu": 1,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 5,
+      "k0": 1,
+      "umax": 1,
+      "vmax": 0,
+      "cu": 3,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 5,
+      "k0": 1,
+      "umax": 1,
+      "vmax": 1,
+      "cu": 1,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 5,
+      "k0": 1,
+      "umax": 1,
+      "vmax": 1,
+      "cu": 3,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 5,
+      "k0": 1,
+      "umax": 1,
+      "vmax": 2,
+      "cu": 1,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 5,
+      "k0": 1,
+      "umax": 1,
+      "vmax": 2,
+      "cu": 3,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 5,
+      "k0": 1,
+      "umax": 2,
+      "vmax": 0,
+      "cu": 1,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 5,
+      "k0": 1,
+      "umax": 2,
+      "vmax": 0,
+      "cu": 3,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 5,
+      "k0": 1,
+      "umax": 2,
+      "vmax": 1,
+      "cu": 1,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 5,
+      "k0": 1,
+      "umax": 2,
+      "vmax": 1,
+      "cu": 3,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 5,
+      "k0": 1,
+      "umax": 2,
+      "vmax": 2,
+      "cu": 1,
+      "best": {
+        "u": 2,
+        "v": 2,
+        "cost": 6
+      },
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 5,
+      "k0": 1,
+      "umax": 2,
+      "vmax": 2,
+      "cu": 3,
+      "best": {
+        "u": 2,
+        "v": 2,
+        "cost": 10
+      },
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 5,
+      "k0": 2,
+      "umax": 0,
+      "vmax": 0,
+      "cu": 1,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 5,
+      "k0": 2,
+      "umax": 0,
+      "vmax": 0,
+      "cu": 3,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 5,
+      "k0": 2,
+      "umax": 0,
+      "vmax": 1,
+      "cu": 1,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 5,
+      "k0": 2,
+      "umax": 0,
+      "vmax": 1,
+      "cu": 3,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 5,
+      "k0": 2,
+      "umax": 0,
+      "vmax": 2,
+      "cu": 1,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 5,
+      "k0": 2,
+      "umax": 0,
+      "vmax": 2,
+      "cu": 3,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 5,
+      "k0": 2,
+      "umax": 1,
+      "vmax": 0,
+      "cu": 1,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 5,
+      "k0": 2,
+      "umax": 1,
+      "vmax": 0,
+      "cu": 3,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 5,
+      "k0": 2,
+      "umax": 1,
+      "vmax": 1,
+      "cu": 1,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 5,
+      "k0": 2,
+      "umax": 1,
+      "vmax": 1,
+      "cu": 3,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 5,
+      "k0": 2,
+      "umax": 1,
+      "vmax": 2,
+      "cu": 1,
+      "best": {
+        "u": 1,
+        "v": 2,
+        "cost": 5
+      },
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 5,
+      "k0": 2,
+      "umax": 1,
+      "vmax": 2,
+      "cu": 3,
+      "best": {
+        "u": 1,
+        "v": 2,
+        "cost": 7
+      },
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 5,
+      "k0": 2,
+      "umax": 2,
+      "vmax": 0,
+      "cu": 1,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 5,
+      "k0": 2,
+      "umax": 2,
+      "vmax": 0,
+      "cu": 3,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 5,
+      "k0": 2,
+      "umax": 2,
+      "vmax": 1,
+      "cu": 1,
+      "best": {
+        "u": 2,
+        "v": 1,
+        "cost": 4
+      },
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 5,
+      "k0": 2,
+      "umax": 2,
+      "vmax": 1,
+      "cu": 3,
+      "best": {
+        "u": 2,
+        "v": 1,
+        "cost": 8
+      },
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 5,
+      "k0": 2,
+      "umax": 2,
+      "vmax": 2,
+      "cu": 1,
+      "best": {
+        "u": 2,
+        "v": 1,
+        "cost": 4
+      },
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 5,
+      "k0": 2,
+      "umax": 2,
+      "vmax": 2,
+      "cu": 3,
+      "best": {
+        "u": 1,
+        "v": 2,
+        "cost": 7
+      },
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 5,
+      "k0": 3,
+      "umax": 0,
+      "vmax": 0,
+      "cu": 1,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 5,
+      "k0": 3,
+      "umax": 0,
+      "vmax": 0,
+      "cu": 3,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 5,
+      "k0": 3,
+      "umax": 0,
+      "vmax": 1,
+      "cu": 1,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 5,
+      "k0": 3,
+      "umax": 0,
+      "vmax": 1,
+      "cu": 3,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 5,
+      "k0": 3,
+      "umax": 0,
+      "vmax": 2,
+      "cu": 1,
+      "best": {
+        "u": 0,
+        "v": 2,
+        "cost": 4
+      },
+      "couplingOnly": 4,
+      "frequencyOnly": null
+    },
+    {
+      "d": 5,
+      "k0": 3,
+      "umax": 0,
+      "vmax": 2,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 2,
+        "cost": 4
+      },
+      "couplingOnly": 4,
+      "frequencyOnly": null
+    },
+    {
+      "d": 5,
+      "k0": 3,
+      "umax": 1,
+      "vmax": 0,
+      "cu": 1,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 5,
+      "k0": 3,
+      "umax": 1,
+      "vmax": 0,
+      "cu": 3,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 5,
+      "k0": 3,
+      "umax": 1,
+      "vmax": 1,
+      "cu": 1,
+      "best": {
+        "u": 1,
+        "v": 1,
+        "cost": 3
+      },
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 5,
+      "k0": 3,
+      "umax": 1,
+      "vmax": 1,
+      "cu": 3,
+      "best": {
+        "u": 1,
+        "v": 1,
+        "cost": 5
+      },
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 5,
+      "k0": 3,
+      "umax": 1,
+      "vmax": 2,
+      "cu": 1,
+      "best": {
+        "u": 1,
+        "v": 1,
+        "cost": 3
+      },
+      "couplingOnly": 4,
+      "frequencyOnly": null
+    },
+    {
+      "d": 5,
+      "k0": 3,
+      "umax": 1,
+      "vmax": 2,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 2,
+        "cost": 4
+      },
+      "couplingOnly": 4,
+      "frequencyOnly": null
+    },
+    {
+      "d": 5,
+      "k0": 3,
+      "umax": 2,
+      "vmax": 0,
+      "cu": 1,
+      "best": {
+        "u": 2,
+        "v": 0,
+        "cost": 2
+      },
+      "couplingOnly": null,
+      "frequencyOnly": 2
+    },
+    {
+      "d": 5,
+      "k0": 3,
+      "umax": 2,
+      "vmax": 0,
+      "cu": 3,
+      "best": {
+        "u": 2,
+        "v": 0,
+        "cost": 6
+      },
+      "couplingOnly": null,
+      "frequencyOnly": 6
+    },
+    {
+      "d": 5,
+      "k0": 3,
+      "umax": 2,
+      "vmax": 1,
+      "cu": 1,
+      "best": {
+        "u": 2,
+        "v": 0,
+        "cost": 2
+      },
+      "couplingOnly": null,
+      "frequencyOnly": 2
+    },
+    {
+      "d": 5,
+      "k0": 3,
+      "umax": 2,
+      "vmax": 1,
+      "cu": 3,
+      "best": {
+        "u": 1,
+        "v": 1,
+        "cost": 5
+      },
+      "couplingOnly": null,
+      "frequencyOnly": 6
+    },
+    {
+      "d": 5,
+      "k0": 3,
+      "umax": 2,
+      "vmax": 2,
+      "cu": 1,
+      "best": {
+        "u": 2,
+        "v": 0,
+        "cost": 2
+      },
+      "couplingOnly": 4,
+      "frequencyOnly": 2
+    },
+    {
+      "d": 5,
+      "k0": 3,
+      "umax": 2,
+      "vmax": 2,
+      "cu": 3,
+      "best": {
+        "u": 0,
+        "v": 2,
+        "cost": 4
+      },
+      "couplingOnly": 4,
+      "frequencyOnly": 6
+    },
+    {
+      "d": 6,
+      "k0": 1,
+      "umax": 0,
+      "vmax": 0,
+      "cu": 1,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 6,
+      "k0": 1,
+      "umax": 0,
+      "vmax": 0,
+      "cu": 3,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 6,
+      "k0": 1,
+      "umax": 0,
+      "vmax": 1,
+      "cu": 1,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 6,
+      "k0": 1,
+      "umax": 0,
+      "vmax": 1,
+      "cu": 3,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 6,
+      "k0": 1,
+      "umax": 0,
+      "vmax": 2,
+      "cu": 1,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 6,
+      "k0": 1,
+      "umax": 0,
+      "vmax": 2,
+      "cu": 3,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 6,
+      "k0": 1,
+      "umax": 1,
+      "vmax": 0,
+      "cu": 1,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 6,
+      "k0": 1,
+      "umax": 1,
+      "vmax": 0,
+      "cu": 3,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 6,
+      "k0": 1,
+      "umax": 1,
+      "vmax": 1,
+      "cu": 1,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 6,
+      "k0": 1,
+      "umax": 1,
+      "vmax": 1,
+      "cu": 3,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 6,
+      "k0": 1,
+      "umax": 1,
+      "vmax": 2,
+      "cu": 1,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 6,
+      "k0": 1,
+      "umax": 1,
+      "vmax": 2,
+      "cu": 3,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 6,
+      "k0": 1,
+      "umax": 2,
+      "vmax": 0,
+      "cu": 1,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 6,
+      "k0": 1,
+      "umax": 2,
+      "vmax": 0,
+      "cu": 3,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 6,
+      "k0": 1,
+      "umax": 2,
+      "vmax": 1,
+      "cu": 1,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 6,
+      "k0": 1,
+      "umax": 2,
+      "vmax": 1,
+      "cu": 3,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 6,
+      "k0": 1,
+      "umax": 2,
+      "vmax": 2,
+      "cu": 1,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 6,
+      "k0": 1,
+      "umax": 2,
+      "vmax": 2,
+      "cu": 3,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 6,
+      "k0": 2,
+      "umax": 0,
+      "vmax": 0,
+      "cu": 1,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 6,
+      "k0": 2,
+      "umax": 0,
+      "vmax": 0,
+      "cu": 3,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 6,
+      "k0": 2,
+      "umax": 0,
+      "vmax": 1,
+      "cu": 1,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 6,
+      "k0": 2,
+      "umax": 0,
+      "vmax": 1,
+      "cu": 3,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 6,
+      "k0": 2,
+      "umax": 0,
+      "vmax": 2,
+      "cu": 1,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 6,
+      "k0": 2,
+      "umax": 0,
+      "vmax": 2,
+      "cu": 3,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 6,
+      "k0": 2,
+      "umax": 1,
+      "vmax": 0,
+      "cu": 1,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 6,
+      "k0": 2,
+      "umax": 1,
+      "vmax": 0,
+      "cu": 3,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 6,
+      "k0": 2,
+      "umax": 1,
+      "vmax": 1,
+      "cu": 1,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 6,
+      "k0": 2,
+      "umax": 1,
+      "vmax": 1,
+      "cu": 3,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 6,
+      "k0": 2,
+      "umax": 1,
+      "vmax": 2,
+      "cu": 1,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 6,
+      "k0": 2,
+      "umax": 1,
+      "vmax": 2,
+      "cu": 3,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 6,
+      "k0": 2,
+      "umax": 2,
+      "vmax": 0,
+      "cu": 1,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 6,
+      "k0": 2,
+      "umax": 2,
+      "vmax": 0,
+      "cu": 3,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 6,
+      "k0": 2,
+      "umax": 2,
+      "vmax": 1,
+      "cu": 1,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 6,
+      "k0": 2,
+      "umax": 2,
+      "vmax": 1,
+      "cu": 3,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 6,
+      "k0": 2,
+      "umax": 2,
+      "vmax": 2,
+      "cu": 1,
+      "best": {
+        "u": 2,
+        "v": 2,
+        "cost": 6
+      },
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 6,
+      "k0": 2,
+      "umax": 2,
+      "vmax": 2,
+      "cu": 3,
+      "best": {
+        "u": 2,
+        "v": 2,
+        "cost": 10
+      },
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 6,
+      "k0": 3,
+      "umax": 0,
+      "vmax": 0,
+      "cu": 1,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 6,
+      "k0": 3,
+      "umax": 0,
+      "vmax": 0,
+      "cu": 3,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 6,
+      "k0": 3,
+      "umax": 0,
+      "vmax": 1,
+      "cu": 1,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 6,
+      "k0": 3,
+      "umax": 0,
+      "vmax": 1,
+      "cu": 3,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 6,
+      "k0": 3,
+      "umax": 0,
+      "vmax": 2,
+      "cu": 1,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 6,
+      "k0": 3,
+      "umax": 0,
+      "vmax": 2,
+      "cu": 3,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 6,
+      "k0": 3,
+      "umax": 1,
+      "vmax": 0,
+      "cu": 1,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 6,
+      "k0": 3,
+      "umax": 1,
+      "vmax": 0,
+      "cu": 3,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 6,
+      "k0": 3,
+      "umax": 1,
+      "vmax": 1,
+      "cu": 1,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 6,
+      "k0": 3,
+      "umax": 1,
+      "vmax": 1,
+      "cu": 3,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 6,
+      "k0": 3,
+      "umax": 1,
+      "vmax": 2,
+      "cu": 1,
+      "best": {
+        "u": 1,
+        "v": 2,
+        "cost": 5
+      },
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 6,
+      "k0": 3,
+      "umax": 1,
+      "vmax": 2,
+      "cu": 3,
+      "best": {
+        "u": 1,
+        "v": 2,
+        "cost": 7
+      },
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 6,
+      "k0": 3,
+      "umax": 2,
+      "vmax": 0,
+      "cu": 1,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 6,
+      "k0": 3,
+      "umax": 2,
+      "vmax": 0,
+      "cu": 3,
+      "best": null,
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 6,
+      "k0": 3,
+      "umax": 2,
+      "vmax": 1,
+      "cu": 1,
+      "best": {
+        "u": 2,
+        "v": 1,
+        "cost": 4
+      },
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 6,
+      "k0": 3,
+      "umax": 2,
+      "vmax": 1,
+      "cu": 3,
+      "best": {
+        "u": 2,
+        "v": 1,
+        "cost": 8
+      },
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 6,
+      "k0": 3,
+      "umax": 2,
+      "vmax": 2,
+      "cu": 1,
+      "best": {
+        "u": 2,
+        "v": 1,
+        "cost": 4
+      },
+      "couplingOnly": null,
+      "frequencyOnly": null
+    },
+    {
+      "d": 6,
+      "k0": 3,
+      "umax": 2,
+      "vmax": 2,
+      "cu": 3,
+      "best": {
+        "u": 1,
+        "v": 2,
+        "cost": 7
+      },
+      "couplingOnly": null,
+      "frequencyOnly": null
+    }
+  ]
+}
