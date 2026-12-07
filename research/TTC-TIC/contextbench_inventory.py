@@ -9,10 +9,11 @@ DATASET = "Contextbench/ContextBench"
 REVISION = "c2855792b006af41c67202d33883fb9d46362853"
 FIELDS = ("instance_id", "original_inst_id", "repo", "language", "base_commit", "source")
 EXPECTED = {"default": 1136, "contextbench_verified": 500}
+PARQUET = {"default": "data/full.parquet", "contextbench_verified": "data/contextbench_verified.parquet"}
 
 def validate(rows, expected):
     if len(rows) != expected:
-        raise ValueError("Unexpected row count")
+        raise ValueError(f"Unexpected row count: expected {expected}, got {len(rows)}")
     seen = set()
     for row in rows:
         if set(row) != set(FIELDS):
@@ -61,16 +62,15 @@ def main():
     files = api.list_repo_files(DATASET, repo_type="dataset", revision=REVISION)
     rows, hashes, inputs = {}, {}, {}
     for config, expected in EXPECTED.items():
-        candidates = [p for p in files if p.endswith(".parquet") and
-            (p.startswith("data/") or p.startswith("default/") if config=="default"
-             else p.startswith("contextbench_verified/"))]
-        if not candidates:
-            raise ValueError("No pinned parquet files for "+config+"; inspect repository layout")
+        candidates = [PARQUET[config]]
+        if candidates[0] not in files:
+            raise ValueError("Missing pinned file: "+candidates[0])
         records = []
         for filename in sorted(candidates):
             local = Path(hf_hub_download(DATASET, filename, repo_type="dataset", revision=REVISION))
             inputs[filename] = hashlib.sha256(local.read_bytes()).hexdigest()
             records.extend(pq.read_table(local, columns=list(FIELDS)).to_pylist())
+        print(f"{config}: {len(records)} rows from {candidates}", flush=True)
         rows[config] = validate(records, expected)
         hashes[config+".json"] = write_json(args.out/(config+".json"), rows[config])
     summary = reconcile(rows["default"], rows["contextbench_verified"])
