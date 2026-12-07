@@ -1,0 +1,148 @@
+{
+  "dataset": "Contextbench/ContextBench",
+  "config": "default",
+  "split": "train",
+  "nextCursor": "eyJ2IjoyLCJzIjoiMjAiLCJtIjoieTk0TXZQeVA5WHdsTERZSE1OVXpFTmlCTTZWbGJPTzAyVzN2cjlnRGlISSJ9",
+  "rows": [
+    {
+      "rowIdx": 0,
+      "id": "SWE-Bench-Verified__python__maintenance__bugfix__8adb3e00",
+      "repo": "astropy/astropy",
+      "commit": "d16bfe05a744909de4b27f5875fe0d4ed41ce607",
+      "language": "python"
+    },
+    {
+      "rowIdx": 1,
+      "id": "SWE-Bench-Verified__python__maintenance__bugfix__6ed8d38b",
+      "repo": "astropy/astropy",
+      "commit": "6ed769d58d89380ebaa1ef52b300691eefda8928",
+      "language": "python"
+    },
+    {
+      "rowIdx": 2,
+      "id": "SWE-Bench-Verified__python__maintenance__bugfix__deb49033",
+      "repo": "astropy/astropy",
+      "commit": "6500928dc0e57be8f06d1162eacc3ba5e2eff692",
+      "language": "python"
+    },
+    {
+      "rowIdx": 3,
+      "id": "SWE-Bench-Verified__python__maintenance__bugfix__958ed1fd",
+      "repo": "astropy/astropy",
+      "commit": "19cc80471739bcb67b7e8099246b391c355023ee",
+      "language": "python"
+    },
+    {
+      "rowIdx": 4,
+      "id": "SWE-Bench-Verified__python__maintenance__bugfix__71f348da",
+      "repo": "astropy/astropy",
+      "commit": "0df94ff7097961e92fd7812036a24b145bc13ca8",
+      "language": "python"
+    },
+    {
+      "rowIdx": 5,
+      "id": "SWE-Bench-Verified__python__maintenance__bugfix__bfcf7192",
+      "repo": "astropy/astropy",
+      "commit": "5250b2442501e6c671c6b380536f1edb352602d1",
+      "language": "python"
+    },
+    {
+      "rowIdx": 6,
+      "id": "SWE-Bench-Verified__python__maintenance__bugfix__1d90db61",
+      "repo": "astropy/astropy",
+      "commit": "1a4462d72eb03f30dc83a879b1dd57aac8b2c18b",
+      "language": "python"
+    },
+    {
+      "rowIdx": 7,
+      "id": "SWE-Bench-Verified__python__maintenance__bugfix__3b78a79f",
+      "repo": "astropy/astropy",
+      "commit": "cdb66059a2feb44ee49021874605ba90801f9986",
+      "language": "python"
+    },
+    {
+      "rowIdx": 8,
+      "id": "SWE-Bench-Verified__python__maintenance__bugfix__88e3486b",
+      "repo": "astropy/astropy",
+      "commit": "7269fa3e33e8d02485a647da91a5a2a60a06af61",
+      "language": "python"
+    },
+    {
+      "rowIdx": 9,
+      "id": "SWE-Bench-Verified__python__maintenance__bugfix__e5a3bf2a",
+      "repo": "astropy/astropy",
+      "commit": "c0a24c1dc957a3b565294213f435fefb2ec99714",
+      "language": "python"
+    },
+    {
+      "rowIdx": 10,
+      "id": "SWE-Bench-Verified__python__maintenance__bugfix__3185b834",
+      "repo": "astropy/astropy",
+      "commit": "80c3854a5f4f4a6ab86c03d9db7854767fcd83c1",
+      "language": "python"
+    },
+    {
+      "rowIdx": 11,
+      "id": "SWE-Bench-Verified__python__maintenance__bugfix__1ce4c38e",
+      "repo": "astropy/astropy",
+      "commit": "b16c7d12ccbc7b2d20364b89fb44285bcbfede54",
+      "language": "python"
+    },
+    {
+      "rowIdx": 12,
+      "id": "SWE-Bench-Verified__python__maintenance__bugfix__27a40875",
+      "repo": "astropy/astropy",
+      "commit": "26d147868f8a891a6009a25cd6a8576d2e1bd747",
+      "language": "python"
+    },
+    {
+      "rowIdx": 13,
+      "id": "SWE-Bench-Verified__python__maintenance__bugfix__881a2517",
+      "repo": "astropy/astropy",
+      "commit": "732d89c2940156bdc0e200bb36dc38b5e424bcba",
+      "language": "python"
+    },
+    {
+      "rowIdx": 14,
+      "id": "SWE-Bench-Verified__python__maintenance__bugfix__65c16426",
+      "repo": "astropy/astropy",
+      "commit": "a7141cd90019b62688d507ae056298507678c058",
+      "language": "python"
+    },
+    {
+      "rowIdx": 15,
+      "id": "SWE-Bench-Verified__python__maintenance__bugfix__bd3d7a3d",
+      "repo": "django/django",
+      "commit": "b9cf764be62e77b4777b3a75ec256f6209a57671",
+      "language": "python"
+    },
+    {
+      "rowIdx": 16,
+      "id": "SWE-Bench-Verified__python__maintenance__bugfix__91fb680f",
+      "repo": "django/django",
+      "commit": "14d026cccb144c6877294ba4cd4e03ebf0842498",
+      "language": "python"
+    },
+    {
+      "rowIdx": 17,
+      "id": "SWE-Bench-Verified__python__maintenance__bugfix__93721db4",
+      "repo": "django/django",
+      "commit": "838e432e3e5519c5383d12018e6c78f8ec7833c1",
+      "language": "python"
+    },
+    {
+      "rowIdx": 18,
+      "id": "SWE-Bench-Verified__python__maintenance__bugfix__b2cb9f4b",
+      "repo": "django/django",
+      "commit": "36300ef336e3f130a0dadc1143163ff3d23dc843",
+      "language": "python"
+    },
+    {
+      "rowIdx": 19,
+      "id": "SWE-Bench-Verified__python__maintenance__bugfix__08563070",
+      "repo": "django/django",
+      "commit": "8180ffba21bf10f4be905cb0d4890dc2bcff2788",
+      "language": "python"
+    }
+  ]
+}
