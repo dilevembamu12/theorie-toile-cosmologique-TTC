@@ -1,0 +1,18 @@
+{
+  "joint": {
+    "cases": 61440,
+    "checks": 122880,
+    "strictLower": 15462,
+    "strictUpper": 15462,
+    "allMarginalPossibleButNoJoint": 11856,
+    "naiveAccept": 36975,
+    "criticalNotRobust": 26239,
+    "criticalViolationCertain": 6095
+  },
+  "ranking": {
+    "pairs": 351,
+    "rankReversals": 162,
+    "robustPairs": 27
+  },
+  "totalChecks": 123231
+}
