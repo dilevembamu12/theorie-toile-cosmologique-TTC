@@ -1,0 +1,21 @@
+{
+  "viability": {
+    "models": 2401,
+    "shrinks": 1312,
+    "empty": 896,
+    "oneStepTrap": 640
+  },
+  "consensus": {
+    "trajectories": 405,
+    "consensusChecks": 8748,
+    "unsafe": 72,
+    "finalSafeAfterUnsafe": 0,
+    "finalConsensus": 261
+  },
+  "path": {
+    "cases": 125,
+    "convergentUnsafe": 12,
+    "convergentRecovered": 12
+  },
+  "checks": 11274
+}
