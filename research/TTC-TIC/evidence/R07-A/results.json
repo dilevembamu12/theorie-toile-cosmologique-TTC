@@ -1,0 +1,137 @@
+{
+  "checks": 12,
+  "rows": [
+    {
+      "cyclic": false,
+      "q": 5,
+      "n": 20,
+      "sums": {
+        "blind": 10,
+        "signal": 10,
+        "oracle": 20,
+        "fullClassical": 10
+      }
+    },
+    {
+      "cyclic": false,
+      "q": 6,
+      "n": 20,
+      "sums": {
+        "blind": 10,
+        "signal": 10,
+        "oracle": 20,
+        "fullClassical": 10
+      }
+    },
+    {
+      "cyclic": false,
+      "q": 7,
+      "n": 20,
+      "sums": {
+        "blind": 10,
+        "signal": 10,
+        "oracle": 20,
+        "fullClassical": 10
+      }
+    },
+    {
+      "cyclic": false,
+      "q": 8,
+      "n": 20,
+      "sums": {
+        "blind": 10,
+        "signal": 10,
+        "oracle": 20,
+        "fullClassical": 10
+      }
+    },
+    {
+      "cyclic": false,
+      "q": 9,
+      "n": 20,
+      "sums": {
+        "blind": 10,
+        "signal": 10,
+        "oracle": 20,
+        "fullClassical": 10
+      }
+    },
+    {
+      "cyclic": false,
+      "q": 10,
+      "n": 20,
+      "sums": {
+        "blind": 10,
+        "signal": 10,
+        "oracle": 20,
+        "fullClassical": 10
+      }
+    },
+    {
+      "cyclic": true,
+      "q": 5,
+      "n": 20,
+      "sums": {
+        "blind": 10,
+        "signal": 10,
+        "oracle": 20,
+        "fullClassical": 10
+      }
+    },
+    {
+      "cyclic": true,
+      "q": 6,
+      "n": 20,
+      "sums": {
+        "blind": 10,
+        "signal": 12,
+        "oracle": 20,
+        "fullClassical": 12
+      }
+    },
+    {
+      "cyclic": true,
+      "q": 7,
+      "n": 20,
+      "sums": {
+        "blind": 10,
+        "signal": 14,
+        "oracle": 20,
+        "fullClassical": 14
+      }
+    },
+    {
+      "cyclic": true,
+      "q": 8,
+      "n": 20,
+      "sums": {
+        "blind": 10,
+        "signal": 16,
+        "oracle": 20,
+        "fullClassical": 16
+      }
+    },
+    {
+      "cyclic": true,
+      "q": 9,
+      "n": 20,
+      "sums": {
+        "blind": 10,
+        "signal": 18,
+        "oracle": 20,
+        "fullClassical": 18
+      }
+    },
+    {
+      "cyclic": true,
+      "q": 10,
+      "n": 20,
+      "sums": {
+        "blind": 10,
+        "signal": 20,
+        "oracle": 20,
+        "fullClassical": 20
+      }
+    }
+  ]
+}
