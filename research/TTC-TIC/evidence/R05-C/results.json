@@ -1,0 +1,17 @@
+{
+  "triples": 1728,
+  "undefinedMean": 24,
+  "definedMean": 1704,
+  "naiveWorse": 1548,
+  "naiveEqual": 156,
+  "naiveBetter": 0,
+  "gridNonunique": 132,
+  "counts": {
+    "metric_pair": 144,
+    "triangle": 1728,
+    "chord_optimum": 1704,
+    "mean_rotation": 20448,
+    "zero_resultant": 24
+  },
+  "total": 24048
+}
