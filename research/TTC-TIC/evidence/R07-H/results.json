@@ -1,0 +1,19 @@
+{
+  "information": {
+    "cases": 4096,
+    "checks": 8192,
+    "synergy": 432,
+    "jointGain": 528,
+    "perfectJoint": 1880
+  },
+  "coordination": {
+    "stockCases": 2197,
+    "localBoth": 819,
+    "violations": 364,
+    "serialViolations": 0,
+    "quotaViolations": 0,
+    "quotaLoss": 847,
+    "stockChecks": 2197
+  },
+  "totalChecks": 10389
+}
