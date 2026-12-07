@@ -1,0 +1,10 @@
+{
+  "bellman": 14406,
+  "finite": 4862,
+  "adaptiveBetter": 0,
+  "allocation": 20928,
+  "naiveDifferent": 13800,
+  "cuts": 1024,
+  "orders": 315,
+  "total": 36358
+}
