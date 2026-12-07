@@ -1,0 +1,14 @@
+{
+  "memory": {
+    "cases": 1280,
+    "checks": 1280,
+    "shiftLoss": 980,
+    "jointBetter": 448,
+    "irreversible": 840
+  },
+  "temporal": {
+    "replay": 768,
+    "latestWrong": 300
+  },
+  "total": 2048
+}
