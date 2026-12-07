@@ -1,0 +1,13 @@
+{
+  "transport": 256,
+  "monotone": 1296,
+  "refinement": 1040,
+  "coverage": {
+    "cases": 65280,
+    "naiveImproves": 28758,
+    "naivePerfect": 6050,
+    "guardedImproves": 0,
+    "checks": 65280
+  },
+  "total": 67872
+}
