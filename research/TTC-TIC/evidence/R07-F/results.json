@@ -1,0 +1,11 @@
+{
+  "cases": 12288,
+  "checks": 24576,
+  "robust": 6320,
+  "open": 6320,
+  "full": 6608,
+  "adaptiveGain": 0,
+  "infoGap": 288,
+  "greedyLoss": 320,
+  "oneStep": 4672
+}
