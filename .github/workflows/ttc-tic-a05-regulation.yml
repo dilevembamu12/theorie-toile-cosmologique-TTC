@@ -1,0 +1,26 @@
+name: TTC-TIC A05 regulation
+on:
+  workflow_dispatch:
+  push:
+    branches: [research/ttc-tic]
+    paths:
+      - 'research/TTC-TIC/contextbench_regulation.py'
+      - 'research/TTC-TIC/test_contextbench_regulation.py'
+      - '.github/workflows/ttc-tic-a05-regulation.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          for name in tension phase coherence coupling regulation; do
+            python -m unittest discover -s research/TTC-TIC -p "test_contextbench_${name}.py" -v || exit 1
+          done
