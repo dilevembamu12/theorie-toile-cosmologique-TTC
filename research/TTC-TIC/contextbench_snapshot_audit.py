@@ -18,7 +18,7 @@ def audit(repo,rows,root):
     for row in rows:
         sha=row["base_commit"]
         try:
-            candidates = [remote] if repo != "fasterxml/jackson" else ["https://github.com/FasterXML/"+n+".git" for n in ("jackson-databind","jackson-core","jackson-annotations","jackson")]
+            candidates = [remote] if repo != "fasterxml/jackson" else ["https://github.com/FasterXML/"+n+".git" for n in ("jackson-databind","jackson-core","jackson-annotations","jackson-dataformat-xml","jackson-dataformats-text","jackson-dataformats-binary","jackson-datatype-jsr310","jackson-modules-java8","jackson")]
             failures=[]
             for candidate in candidates:
                 try:
