@@ -1,0 +1,13 @@
+{
+  "status": "closed_diagnostic_with_reservations",
+  "run": 48191062190,
+  "artifact": 16230652993,
+  "sha256": "62f05b7ed809bb4f1ba45ec97b3844b61238c251fec5a84240e93305b7ae5eb2",
+  "scenarios": 72,
+  "marker_exact": 72,
+  "gold_exceeds_file_cap": 5,
+  "gold_exceeds_byte_cap": 14,
+  "bm25_raw_top1_gold": 43,
+  "confirmatory_authorized": false,
+  "next": "R09.A.06.C"
+}
