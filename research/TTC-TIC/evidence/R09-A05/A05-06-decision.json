@@ -1,0 +1,44 @@
+{
+  "schema": "ttc-tic-r09-a05-audit-v1",
+  "status": "documentary_phase_closed_with_open_reservations",
+  "parent": "f08ed438feb1fff2c188d8e21005979aacc86a47",
+  "confirmed_hypotheses": 0,
+  "original_theorem_established": false,
+  "production_integration": false,
+  "real_data_authorization": false,
+  "confirmatory_authorization": false,
+  "verified_workflow_status_runs": [
+    48159997168,
+    48160868917,
+    48165117693,
+    48165679008,
+    48167306201,
+    48184078704,
+    48185464022
+  ],
+  "raw_artifact_reverification_this_audit": false,
+  "quantitative_claims_status": "prior_report_only_pending_independent_recomputation",
+  "next_candidate": "R09.A.06.A — evidence custody and authorization prerequisites",
+  "hypotheses": {
+    "H01": "exploratory_only",
+    "H02": "formal_test_not_run",
+    "H03": "formal_test_not_run",
+    "H04": "exploratory_proxies_only"
+  },
+  "reservations": [
+    "G01",
+    "G02",
+    "G03_partial",
+    "G04_partial",
+    "G05",
+    "G06",
+    "G07",
+    "G08",
+    "G09",
+    "G10",
+    "G11",
+    "G12"
+  ],
+  "ttc_r_resume_required": false,
+  "kontex_modified": false
+}
