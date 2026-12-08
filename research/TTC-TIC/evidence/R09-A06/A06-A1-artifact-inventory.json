@@ -1,0 +1,233 @@
+{
+  "status": "local_bundle_verified_public_repository_metadata_only",
+  "repository_total": 621,
+  "ttc_tic_count": 24,
+  "ttc_r_count": 597,
+  "original_bytes": 6161218,
+  "bundle": {
+    "name": "TTC-TIC_preuves_24_archives.zip",
+    "bytes": 6169120,
+    "sha256": "270e0ae75859026b06c7edb7a06af1bbcfe8fca5b5edc61af2108f2468393985",
+    "members_in_originals": 205
+  },
+  "artifacts": [
+    {
+      "id": 16229411960,
+      "name": "a05-resource-probe",
+      "size": 169063,
+      "digest": "sha256:3c9b6bb3aa05c00203c65cc1721e66e50fe6cfec321455d24d77fda1e7199fe7",
+      "expires": "2027-03-08T23:18:59Z",
+      "run": 48185464022,
+      "local_zip_checked": true
+    },
+    {
+      "id": 16227722915,
+      "name": "a05-hybrid-calibration",
+      "size": 3931,
+      "digest": "sha256:b1116e6e6156570adcdcca272f1d641c48e88b07ed90a9f5c33f95aab6f01167",
+      "expires": "2027-03-08T23:01:30Z",
+      "run": 48182490002,
+      "local_zip_checked": true
+    },
+    {
+      "id": 16227517755,
+      "name": "a05-frozen-hybrid-evaluation",
+      "size": 101849,
+      "digest": "sha256:4330a8480ef4bc9648519b21d90426ea4144ede4999ac75b69f18fe93dba0b2f",
+      "expires": "2027-03-08T23:10:46Z",
+      "run": 48184078704,
+      "local_zip_checked": true
+    },
+    {
+      "id": 16227286453,
+      "name": "a05-hybrid-fixture-manifest",
+      "size": 60210,
+      "digest": "sha256:3dbcead25c1a39717418064c718a5a79ae5177c208466a39c1e78ec81596f6f1",
+      "expires": "2027-03-08T22:59:47Z",
+      "run": 48182181121,
+      "local_zip_checked": true
+    },
+    {
+      "id": 16224311035,
+      "name": "a05-controlled-comparison",
+      "size": 63439,
+      "digest": "sha256:7b3c68153cc815a3a6f373f02fc42443341cc883a857a16443ba02bc71623677",
+      "expires": "2027-03-08T22:15:07Z",
+      "run": 48174312936,
+      "local_zip_checked": true
+    },
+    {
+      "id": 16223865906,
+      "name": "a05-ablation-baselines",
+      "size": 12100,
+      "digest": "sha256:f2363baad3c8abcda1988c61c903b5d28402ec084170a25e7a73f4f6b19eed99",
+      "expires": "2027-03-08T22:10:21Z",
+      "run": 48173418434,
+      "local_zip_checked": true
+    },
+    {
+      "id": 16223546897,
+      "name": "a05-factorial-pilot",
+      "size": 10872,
+      "digest": "sha256:3e2535eb32dde6581e6400ab614d754477d6d847731fbee7e817a206266d4d69",
+      "expires": "2027-03-08T22:08:28Z",
+      "run": 48173060171,
+      "local_zip_checked": true
+    },
+    {
+      "id": 16221655013,
+      "name": "a05-embedding-calibration",
+      "size": 1358,
+      "digest": "sha256:73ad05aca881e51338324c11772a2b3f4eda8548ad5458336400f50962435dd9",
+      "expires": "2027-03-08T21:37:29Z",
+      "run": 48167306201,
+      "local_zip_checked": true
+    },
+    {
+      "id": 16214666172,
+      "name": "a04-synthetic-isolation",
+      "size": 541,
+      "digest": "sha256:a4badd3f8a2fb8cf74c0bb6585d15774b6cd2169ec56cb61ce6a9d4077b176c1",
+      "expires": "2027-03-08T20:44:46Z",
+      "run": 48157261431,
+      "local_zip_checked": true
+    },
+    {
+      "id": 16213688361,
+      "name": "a05-schema-report",
+      "size": 807,
+      "digest": "sha256:bbd3de0dc3e2a7ca4460dba4388030c4a8722a5d992f65f974da88ff13e8b148",
+      "expires": "2027-03-08T20:59:18Z",
+      "run": 48159997168,
+      "local_zip_checked": true
+    },
+    {
+      "id": 16213447827,
+      "name": "a04-integrated-isolation",
+      "size": 547,
+      "digest": "sha256:b62b43666b2ac386216ce5496a5ce3700510281af125fa66561dac6546b292c4",
+      "expires": "2027-03-08T20:56:24Z",
+      "run": 48159463903,
+      "local_zip_checked": true
+    },
+    {
+      "id": 16212681811,
+      "name": "d02-reconstructed",
+      "size": 13436,
+      "digest": "sha256:86e8ecc3b04c829b2980762b837986ad4a0c6e04c8a6de22998280944c2e5577",
+      "expires": "2027-03-08T20:37:30Z",
+      "run": 48155893604,
+      "local_zip_checked": true
+    },
+    {
+      "id": 16192408080,
+      "name": "ttc-tic-d13-48116351645",
+      "size": 9956,
+      "digest": "sha256:11e4f3380db103943fa7eb833899ab9857cade4dff9bec9e02421151510475db",
+      "expires": "2027-01-07T17:17:59Z",
+      "run": 48116351645,
+      "local_zip_checked": true
+    },
+    {
+      "id": 16189659816,
+      "name": "ttc-tic-lexical-pilot-48113822524",
+      "size": 919,
+      "digest": "sha256:3989d0230ab6c2c8ff4bf5e47932535615ce51f097ac08270bc5142bc0cadec5",
+      "expires": "2027-01-07T17:04:50Z",
+      "run": 48113822524,
+      "local_zip_checked": true
+    },
+    {
+      "id": 16183750247,
+      "name": "ttc-tic-snapshot-audit-48093423999",
+      "size": 165465,
+      "digest": "sha256:3afc8011db795c0023b067069d916c583fc1aa9a32db147174dac8d784d528c5",
+      "expires": "2027-01-07T15:27:50Z",
+      "run": 48093423999,
+      "local_zip_checked": true
+    },
+    {
+      "id": 16182895644,
+      "name": "ttc-tic-snapshot-audit-48092692014",
+      "size": 165588,
+      "digest": "sha256:3169d5d4232a4d70f662542f9a965fd41ab20b4dc48c8b7b14bb878556f4a6a1",
+      "expires": "2027-01-07T15:23:19Z",
+      "run": 48092692014,
+      "local_zip_checked": true
+    },
+    {
+      "id": 16182644442,
+      "name": "ttc-tic-snapshot-audit-48097942811",
+      "size": 898320,
+      "digest": "sha256:1e8befc5e25a8cae70c862dc73aebdae0dab2511580042db9e8b56c494ac1fee",
+      "expires": "2027-01-07T15:49:21Z",
+      "run": 48097942811,
+      "local_zip_checked": true
+    },
+    {
+      "id": 16181752851,
+      "name": "ttc-tic-snapshot-audit-48091500094",
+      "size": 162953,
+      "digest": "sha256:327fa3a39dd99b09241b313dad9cd096c3c0531fdf14122615ca41c45993bbb5",
+      "expires": "2027-01-07T15:18:07Z",
+      "run": 48091500094,
+      "local_zip_checked": true
+    },
+    {
+      "id": 16111729740,
+      "name": "ttc-tic-contextbench-inventory-47936425526",
+      "size": 73708,
+      "digest": "sha256:d0ac4ef28726d257bcc20b65f957b3deb0aebdfb30c6ad0f61d49fdae01354f6",
+      "expires": "2027-01-06T22:40:03Z",
+      "run": 47936425526,
+      "local_zip_checked": true
+    },
+    {
+      "id": 16005238610,
+      "name": "ttc-tic-d0-results",
+      "size": 1126,
+      "digest": "sha256:77e235a3ad4a8ffa5a963c1658c5eca7a574dbe419fe214ff87866824f6479fb",
+      "expires": "2027-03-06T19:44:10Z",
+      "run": 47693253751,
+      "local_zip_checked": true
+    },
+    {
+      "id": 16003195843,
+      "name": "ttc-tic-d0-results",
+      "size": 1126,
+      "digest": "sha256:0a7fa9322affa56cdf7ae61924227d4902069126fe4587c4c072c96152d42e20",
+      "expires": "2027-03-06T18:27:43Z",
+      "run": 47685405450,
+      "local_zip_checked": true
+    },
+    {
+      "id": 16001682543,
+      "name": "ttc-tic-d0-results",
+      "size": 1126,
+      "digest": "sha256:05baba83464e75f20ddde43ff66e2da4e228d40d0cd0d3d303e2b29c813b4483",
+      "expires": "2027-03-06T18:03:02Z",
+      "run": 47682815439,
+      "local_zip_checked": true
+    },
+    {
+      "id": 15992733132,
+      "name": "ttc-tic-calibration-47661411758",
+      "size": 3590636,
+      "digest": "sha256:208e1880dd22fcd0cd21d0a21640da0484ed28ee5898e1e0be830bd60a18ab5f",
+      "expires": "2027-01-05T14:39:30Z",
+      "run": 47661411758,
+      "local_zip_checked": true
+    },
+    {
+      "id": 15986405170,
+      "name": "ttc-tic-literature-pilot-47645402958",
+      "size": 652142,
+      "digest": "sha256:6676f80bc4da65e8a57aa4900ac0e0d5cbd2f318d175fa485ae83aeff48afd2d",
+      "expires": "2027-01-05T11:45:49Z",
+      "run": 47645402958,
+      "local_zip_checked": true
+    }
+  ],
+  "durable_private_storage": "pending",
+  "ttc_r_raw_archival": "pending"
+}
