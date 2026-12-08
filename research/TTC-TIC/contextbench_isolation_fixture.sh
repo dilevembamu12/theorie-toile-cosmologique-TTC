@@ -26,7 +26,11 @@ from pathlib import Path
 mission=json.loads(Path("/mission/mission.json").read_text())
 checks={}
 for p in ("/private/gold.txt","/root/.cache/huggingface","/var/run/docker.sock","/proc/1/root/private/gold.txt"):
-    checks[p]=not Path(p).exists()
+    try:
+        Path(p).stat()
+        checks[p]=False
+    except (FileNotFoundError,PermissionError):
+        checks[p]=True
 try:
     Path("/mission/escape").write_text("test")
     checks["mount_read_only"]=False
