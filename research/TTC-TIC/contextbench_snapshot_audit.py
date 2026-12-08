@@ -1,6 +1,7 @@
 """D05: metadata-only snapshot audit; never read gold or patches."""
 import argparse, collections, concurrent.futures, hashlib, json, os, re, subprocess
 from pathlib import Path
+from contextbench_shared_evidence import export_evidence, source_entries
 
 ALIASES={"mui/material":"mui/material-ui","anuraghazra/github":"anuraghazra/github-readme-stats","zeromicro/go":"zeromicro/go-zero","facebook/zstd":"facebook/zstd"}
 EXT=set("c h cc cpp hpp cxx go java js jsx ts tsx py rs mjs cjs".split())
@@ -32,13 +33,7 @@ def audit(repo,rows,root):
             if actual!=sha: raise ValueError("commit mismatch")
             tree=git(path,"rev-parse",sha+"^{tree}").decode().strip()
             blobs=set()
-            for entry in git(path,"ls-tree","-r","-z",sha).split(b"\0"):
-                if not entry: continue
-                meta,name=entry.split(b"\t",1)
-                mode,kind,oid=meta.decode().split()
-                p=name.decode("utf-8","surrogateescape").lower()
-                if kind=="blob" and mode in ("100644","100755") and not EXCLUDE.intersection(p.split("/")) and p.rsplit(".",1)[-1] in EXT:
-                    blobs.add(oid)
+            blobs.update(oid for oid,_ in source_entries(git(path,"ls-tree","-r","-z",sha),EXT,EXCLUDE))
             hashes.update(blobs)
             results.append({"instance_id":row["instance_id"],"commit":sha,"tree":tree,"resolved_remote":candidate,"blobs":len(blobs),"status":"ok" if blobs else "empty"})
         except Exception as e:
@@ -71,4 +66,5 @@ def main():
     ok=sum(r["status"]=="ok" for rs in results.values() for r in rs)
     write(a.out/"summary.json",dict(status="audit_only_not_locked",snapshots_ok=ok,snapshots_expected=len(rows),pairs=len(pairs),complete_pairs=sum(p["complete"] for p in pairs),limitations=["union of exact source blob hashes by repository","shallow fetch does not establish ancestry","no syntax or semantic clone detection","no partition assignment applied"]))
     if ok!=len(rows): raise SystemExit(2)
+    export_evidence(a.out,a.cache,results,blobs,git,EXT,EXCLUDE)
 if __name__=="__main__": main()
