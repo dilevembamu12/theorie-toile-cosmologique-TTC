@@ -1,0 +1,23 @@
+name: TTC-TIC A05 advanced baselines
+on:
+  workflow_dispatch:
+  push:
+    branches: [research/ttc-tic]
+    paths:
+      - 'research/TTC-TIC/contextbench_advanced_baselines.py'
+      - 'research/TTC-TIC/test_contextbench_advanced_baselines.py'
+      - '.github/workflows/ttc-tic-a05-advanced.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s research/TTC-TIC -p test_contextbench_baselines.py -v
+      - run: python -m unittest discover -s research/TTC-TIC -p test_contextbench_advanced_baselines.py -v
