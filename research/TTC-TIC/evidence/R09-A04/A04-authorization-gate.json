@@ -1,0 +1,23 @@
+{
+  "status": "prototype_only_real_experiments_denied",
+  "synthetic_fixture": true,
+  "development_real": false,
+  "validation_real": false,
+  "pilot_real": false,
+  "confirmatory": false,
+  "H01": "untested",
+  "required_before_real": [
+    "trusted mission-text schema and source provenance",
+    "private reference store and separate authenticated evaluator identity",
+    "runner isolation with real model and controlled network",
+    "trusted append-only receipts and authorized campaign roster",
+    "official ContextBench metric compatibility",
+    "leakage and cross-campaign oracle controls",
+    "end-to-end real-data admission and negative tests"
+  ],
+  "additional_before_confirmatory": [
+    "resolve D15 contamination reservations",
+    "durable archival of raw evidence and optimizer",
+    "preregister confirmatory protocol and obtain explicit gate decision"
+  ]
+}
