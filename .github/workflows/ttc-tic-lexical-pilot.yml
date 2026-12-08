@@ -1,0 +1,29 @@
+name: TTC-TIC lexical pilot
+on:
+  workflow_dispatch:
+  push:
+    branches: [research/ttc-tic]
+    paths:
+      - 'research/TTC-TIC/contextbench_lexical_pilot.py'
+      - 'research/TTC-TIC/test_contextbench_lexical_pilot.py'
+      - '.github/workflows/ttc-tic-lexical-pilot.yml'
+permissions:
+  contents: read
+jobs:
+  controls:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s research/TTC-TIC -p test_contextbench_lexical_pilot.py -v
+      - run: python research/TTC-TIC/contextbench_lexical_pilot.py --out lexical-pilot/calibration.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ttc-tic-lexical-pilot-${{ github.run_id }}
+          path: lexical-pilot/
+          retention-days: 30
