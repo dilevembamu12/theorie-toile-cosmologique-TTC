@@ -1,0 +1,86 @@
+{
+  "schema": "tic-reg-01-frozen-v1",
+  "status": "frozen_before_evaluation",
+  "calibration_commit": "aaa277af20b97661126c09ba082523206cdadd7a",
+  "run_id": 48182490002,
+  "artifact_id": 16227722915,
+  "artifact_sha256": "b1116e6e6156570adcdcca272f1d641c48e88b07ed90a9f5c33f95aab6f01167",
+  "report_sha256": "58dd5c22b5b758421fc22594af1fc5d40c38b19cad8498bb7bb6beb9dd960267",
+  "selected_sha256": "b4d6c03c78e31044c7bf2b8b5b4ac9103006d447dd52fb69fdf704310f1423da",
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "scenario_count": 216,
+  "grid_size_per_group": 48,
+  "scenario_ids_sha256": "2b28b47fc12c912de82c62bc5c96a00dd5485b1b93578cc985439001644f7b41",
+  "selections": {
+    "adaptive/fill": {
+      "metrics": {
+        "bytes": 311.49074074074076,
+        "evaluations": 22.38425925925926,
+        "f1": 0.5575360082304527,
+        "fallbacks": 0,
+        "files": 2.949074074074074,
+        "nonrelease": 0,
+        "precision": 0.5462962962962963,
+        "recall": 0.6466049382716049
+      },
+      "params": [
+        0,
+        0,
+        0.25
+      ]
+    },
+    "adaptive/lexical_stop": {
+      "metrics": {
+        "bytes": 128.4537037037037,
+        "evaluations": 10.467592592592593,
+        "f1": 0.46651234567901234,
+        "fallbacks": 0,
+        "files": 1.2361111111111112,
+        "nonrelease": 0,
+        "precision": 0.6743827160493827,
+        "recall": 0.4070216049382716
+      },
+      "params": [
+        0.5,
+        0,
+        1
+      ]
+    },
+    "fixed/fill": {
+      "metrics": {
+        "bytes": 311.49074074074076,
+        "evaluations": 22.38425925925926,
+        "f1": 0.5575360082304527,
+        "fallbacks": 0,
+        "files": 2.949074074074074,
+        "nonrelease": 0,
+        "precision": 0.5462962962962963,
+        "recall": 0.6466049382716049
+      },
+      "params": [
+        0,
+        0,
+        0.25
+      ]
+    },
+    "fixed/lexical_stop": {
+      "metrics": {
+        "bytes": 128.4537037037037,
+        "evaluations": 10.467592592592593,
+        "f1": 0.46651234567901234,
+        "fallbacks": 0,
+        "files": 1.2361111111111112,
+        "nonrelease": 0,
+        "precision": 0.6743827160493827,
+        "recall": 0.4070216049382716
+      },
+      "params": [
+        0.5,
+        0,
+        1
+      ]
+    }
+  },
+  "evaluation_scored": false
+}
