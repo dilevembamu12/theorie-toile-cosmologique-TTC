@@ -1,0 +1,53 @@
+{
+  "status": "synthetic_prototype_consolidated_with_reserves",
+  "parent": "8eacabc03dab8994e71274aa2ba364efb8ab0f86",
+  "verified_successful_runs": [
+    48167306282,
+    48168085895,
+    48168491749,
+    48169446288,
+    48171126277,
+    48173060171,
+    48173418434,
+    48174312936,
+    48180299681,
+    48182181121,
+    48182490002,
+    48184078704
+  ],
+  "locally_rehashed_archives": [
+    {
+      "id": 16223546897,
+      "sha256": "3e2535eb32dde6581e6400ab614d754477d6d847731fbee7e817a206266d4d69",
+      "configured_arm_executions": 1152
+    },
+    {
+      "id": 16223865906,
+      "sha256": "f2363baad3c8abcda1988c61c903b5d28402ec084170a25e7a73f4f6b19eed99",
+      "configured_arm_executions": 1152
+    },
+    {
+      "id": 16224311035,
+      "sha256": "7b3c68153cc815a3a6f373f02fc42443341cc883a857a16443ba02bc71623677",
+      "configured_arm_executions": 10368
+    },
+    {
+      "id": 16227722915,
+      "sha256": "b1116e6e6156570adcdcca272f1d641c48e88b07ed90a9f5c33f95aab6f01167",
+      "configured_arm_executions": 41472
+    },
+    {
+      "id": 16227517755,
+      "sha256": "4330a8480ef4bc9648519b21d90426ea4144ede4999ac75b69f18fe93dba0b2f",
+      "configured_arm_executions": 10368
+    }
+  ],
+  "production_authorized": false,
+  "real_experiments_authorized": false,
+  "H01": "untested_confirmatory",
+  "H02": "untested_confirmatory",
+  "H03": "untested_confirmatory",
+  "H04": "untested_confirmatory",
+  "next": "R09.A.05.05",
+  "raw_archive_durable_retention": "open"
+}
