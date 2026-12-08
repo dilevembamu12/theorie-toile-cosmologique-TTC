@@ -64,7 +64,7 @@ def run(out):
     t=time.perf_counter();rankings["dense"]=dense(q,vectors,DOCS);timings["dense"]=time.perf_counter()-t
     t=time.perf_counter();edges,errors=import_graph(DOCS);rankings["graph"]=graph_rank(QUERY,DOCS,edges);timings["graph"]=time.perf_counter()-t
     t=time.perf_counter();rankings["hybrid"]=fuse([rankings[m] for m in ("bm25","dense","graph")],DOCS);timings["hybrid"]=time.perf_counter()-t
-    results={m:pack(r,DOCS,3,128) for m,r in rankings.items()}
+    results={m:pack(r,DOCS,tokenizer,3,128) for m,r in rankings.items()}
     report={"status":"synthetic_calibration_only","model":MODEL,"revision":REVISION,"file_sha256":hashes,
             "torch":torch.__version__,"transformers":transformers.__version__,"python":platform.python_version(),"machine":platform.machine(),
             "dimension":len(q),"cpu_threads":1,"input_token_counts":counts,"encoder_limit":256,"truncated_inputs":sum(c>256 for c in counts),
