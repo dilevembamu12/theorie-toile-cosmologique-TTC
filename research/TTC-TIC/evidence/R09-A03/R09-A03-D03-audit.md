@@ -1,0 +1,9 @@
+# R09.A.03.D.03 — Audit intermédiaire, non verrouillé
+
+Source default.json SHA256 35419d840515fa73d9ea9665f29a3c286924edc12bad2738b800269144629a3a. Candidat D02 SHA256 89505812402d36c7c074d8a4e880a9ac21dcc7f0a3f42f42524738e969956a8a. Contrôles locaux: 1136 correspondances mission/dépôt, 0 SHA de base dupliqué, 0 original_inst_id dupliqué, 0 dépôt réparti entre partitions. 66 dépôts, 61 familles provisoires.
+
+API GitHub: 66 noms interrogés, 62 métadonnées directes (fork=false), 3 HTTP404, 1 redirection. Existence historique confirmée sur un SHA témoin pour chacun des alias candidats: mui/material -> mui/material-ui (0ba283880545390fc6408e408dcde93ed5de178c); anuraghazra/github -> anuraghazra/github-readme-stats (c5d4bcbc1ac5e1811681e4acd825cd39145fb2d9); zeromicro/go -> zeromicro/go-zero (63cfe60f1a7583865757780ebfe2a5309a542134). facebook/zstd redirige vers repository ID 29759715, résolution canonique non obtenue. Les alias originaux restent préservés. 68 missions concernées, dont 19 confirmatoires. Les témoins ne prouvent pas l'identité de tous les commits.
+
+Règles provisoires: MUI 84 missions (identité historique partiellement étayée); VS Code/code-server 16 (lien fonctionnel, pas fork déclaré); Tokio/tracing/bytes 12 (écosystème, généalogie non démontrée); bat/fd 7 (mainteneur commun insuffisant, réévaluation nécessaire). Ne pas modifier les partitions sans nouvelle validation. Aucun audit complet de l'ascendance Git ou des contenus des 2145 paires effectué. CP03, CP07, CP09 et CP15 restent ouverts; manifeste D02 non archivé par ce commit. H01 non testée. TTC-R24..37 non requis à ce stade; TTC-R et KONTeX non modifiés.
+
+Suite: résoudre les alias sur tous les SHA concernés, audit des arbres/blobs et similarité de code par snapshots, réévaluer familles, reproduire optimisation et archiver manifestes.
