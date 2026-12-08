@@ -1,0 +1,32 @@
+name: TTC-TIC D13 bounded real pilot
+on:
+  workflow_dispatch:
+  push:
+    branches: [research/ttc-tic]
+    paths:
+      - 'research/TTC-TIC/contextbench_real_pilot.py'
+      - '.github/workflows/ttc-tic-d13-real-pilot.yml'
+permissions:
+  contents: read
+jobs:
+  pilot:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s research/TTC-TIC -p test_contextbench_lexical_pilot.py -v
+      - run: python -m py_compile research/TTC-TIC/contextbench_real_pilot.py
+      - run: python -m pip install huggingface_hub==0.34.4 pyarrow==21.0.0
+      - run: python research/TTC-TIC/contextbench_inventory.py --out contextbench-inventory
+      - run: python -u research/TTC-TIC/contextbench_real_pilot.py --input contextbench-inventory/default.json --out d13
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ttc-tic-d13-${{ github.run_id }}
+          path: d13/
+          retention-days: 30
