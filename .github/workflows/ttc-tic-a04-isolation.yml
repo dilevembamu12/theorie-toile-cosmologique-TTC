@@ -1,0 +1,23 @@
+name: TTC-TIC A04 synthetic isolation
+on:
+  workflow_dispatch:
+  push:
+    branches: [research/ttc-tic]
+    paths:
+      - 'research/TTC-TIC/contextbench_isolation_fixture.sh'
+      - '.github/workflows/ttc-tic-a04-isolation.yml'
+permissions:
+  contents: read
+jobs:
+  isolation:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: bash research/TTC-TIC/contextbench_isolation_fixture.sh isolation/report.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: a04-synthetic-isolation
+          path: isolation/report.json
