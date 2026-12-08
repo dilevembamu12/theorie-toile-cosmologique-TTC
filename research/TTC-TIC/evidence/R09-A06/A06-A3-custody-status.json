@@ -1,0 +1,20 @@
+{
+  "schema": "ttc-tic-evidence-custody-v1",
+  "status": "private_remote_copy_verified",
+  "archive_count": 24,
+  "bytes": 6169120,
+  "sha256": "270e0ae75859026b06c7edb7a06af1bbcfe8fca5b5edc61af2108f2468393985",
+  "local_zip_crc": "pass",
+  "remote_provider": "Google Drive",
+  "remote_size_match": true,
+  "remote_sha256_match": true,
+  "remote_shared": false,
+  "remote_permission_types": [
+    "owner_user"
+  ],
+  "raw_public_repo_upload": false,
+  "remote_locator": "withheld_from_public_repository",
+  "retention_lock": false,
+  "ttc_r_archives_separate_scope": 597,
+  "real_data_gate": false
+}
