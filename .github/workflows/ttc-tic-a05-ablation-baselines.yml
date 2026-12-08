@@ -1,0 +1,30 @@
+name: TTC-TIC A05 ablation baseline comparison
+on:
+  workflow_dispatch:
+  push:
+    branches: [research/ttc-tic]
+    paths:
+      - 'research/TTC-TIC/contextbench_ablation_baselines.py'
+      - 'research/TTC-TIC/test_contextbench_ablation_baselines.py'
+      - '.github/workflows/ttc-tic-a05-ablation-baselines.yml'
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s research/TTC-TIC -p test_contextbench_ablation_baselines.py -v
+      - run: python -m pip install torch==2.8.0 --index-url https://download.pytorch.org/whl/cpu
+      - run: python -m pip install transformers==4.56.2 huggingface_hub==0.34.4
+      - run: python research/TTC-TIC/contextbench_ablation_baselines.py --out comparison/report.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: a05-ablation-baselines
+          path: comparison/report.json
