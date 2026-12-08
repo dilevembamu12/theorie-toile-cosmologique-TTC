@@ -18,7 +18,16 @@ def audit(repo,rows,root):
     for row in rows:
         sha=row["base_commit"]
         try:
-            git(path,"fetch","--quiet","--depth=1","--filter=blob:none","--no-tags",remote,sha)
+            candidates = [remote] if repo != "fasterxml/jackson" else ["https://github.com/FasterXML/"+n+".git" for n in ("jackson-databind","jackson-core","jackson-annotations","jackson")]
+            failures=[]
+            for candidate in candidates:
+                try:
+                    git(path,"fetch","--quiet","--depth=1","--filter=blob:none","--no-tags",candidate,sha)
+                    break
+                except subprocess.CalledProcessError as e:
+                    failures.append(candidate+": "+e.stderr.decode("utf-8","replace")[-500:])
+            else:
+                raise RuntimeError("; ".join(failures))
             actual=git(path,"rev-parse",sha+"^{commit}").decode().strip()
             if actual!=sha: raise ValueError("commit mismatch")
             tree=git(path,"rev-parse",sha+"^{tree}").decode().strip()
@@ -31,7 +40,7 @@ def audit(repo,rows,root):
                 if kind=="blob" and mode in ("100644","100755") and not EXCLUDE.intersection(p.split("/")) and p.rsplit(".",1)[-1] in EXT:
                     blobs.add(oid)
             hashes.update(blobs)
-            results.append({"instance_id":row["instance_id"],"commit":sha,"tree":tree,"blobs":len(blobs),"status":"ok" if blobs else "empty"})
+            results.append({"instance_id":row["instance_id"],"commit":sha,"tree":tree,"resolved_remote":candidate,"blobs":len(blobs),"status":"ok" if blobs else "empty"})
         except Exception as e:
             results.append({"instance_id":row["instance_id"],"commit":sha,"status":"error","error":str(e)[:500]})
     return repo,results,hashes
