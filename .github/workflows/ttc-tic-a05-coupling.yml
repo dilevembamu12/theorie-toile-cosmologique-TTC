@@ -1,0 +1,25 @@
+name: TTC-TIC A05 coupling prototype
+on:
+  workflow_dispatch:
+  push:
+    branches: [research/ttc-tic]
+    paths:
+      - 'research/TTC-TIC/contextbench_coupling.py'
+      - 'research/TTC-TIC/test_contextbench_coupling.py'
+      - '.github/workflows/ttc-tic-a05-coupling.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s research/TTC-TIC -p test_contextbench_coupling.py -v
+      - run: python -m unittest discover -s research/TTC-TIC -p test_contextbench_tension.py -v
+      - run: python -m unittest discover -s research/TTC-TIC -p test_contextbench_phase.py -v
+      - run: python -m unittest discover -s research/TTC-TIC -p test_contextbench_coherence.py -v
