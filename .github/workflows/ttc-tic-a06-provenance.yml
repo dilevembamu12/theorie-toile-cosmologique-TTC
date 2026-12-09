@@ -1,0 +1,24 @@
+name: TTC-TIC A06 D mission provenance
+on:
+  workflow_dispatch:
+  push:
+    branches: [research/ttc-tic]
+    paths:
+      - 'research/TTC-TIC/contextbench_mission_provenance.py'
+      - 'research/TTC-TIC/test_contextbench_mission_provenance.py'
+      - '.github/workflows/ttc-tic-a06-provenance.yml'
+permissions:
+  contents: read
+jobs:
+  provenance:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s research/TTC-TIC -p test_contextbench_mission_provenance.py -v
+      - run: python -O -m unittest discover -s research/TTC-TIC -p test_contextbench_mission_provenance.py -v
+      - run: python -m unittest discover -s research/TTC-TIC -p test_contextbench_admission.py -v
