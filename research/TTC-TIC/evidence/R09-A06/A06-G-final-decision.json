@@ -1,0 +1,76 @@
+{
+  "schema": "ttc-tic-research-freeze-v1",
+  "version": "1.0-research",
+  "status": "bounded_campaign_closed_with_reservations",
+  "date": "2026-12-09",
+  "source_snapshot": "ab15680b1d6e6233630628197bf20fde690d3721",
+  "steps": {
+    "A": "custody_reported_remote_copy_verified_previously",
+    "B": "diagnostic_closed_with_reservations",
+    "C": "synthetic_prototype_ci_pass",
+    "D": "synthetic_prototype_ci_pass",
+    "E": "synthetic_prototype_ci_pass",
+    "F": "prospective_framework_frozen_not_final_preregistration",
+    "G": "decision_closed"
+  },
+  "workflow_runs": [
+    48191062190,
+    48191902397,
+    48192174388,
+    48192588990
+  ],
+  "authorization": {
+    "real_development": false,
+    "real_validation": false,
+    "real_pilot": false,
+    "confirmatory": false,
+    "production_ttc_adaptive": false,
+    "kontex_architecture_and_implementation": true
+  },
+  "hypotheses_confirmed": 0,
+  "original_theorem_established": false,
+  "ttc_r": {
+    "status": "suspended_at_R23",
+    "R24_R37_required_for_autonomous_context_framework": false
+  },
+  "kontex_modified": false,
+  "transfer": {
+    "classical_core": [
+      "typed diagnostics Known/Unknown/NA",
+      "hard admissibility before soft scoring",
+      "version and contract binding",
+      "tenant/project/mission namespace",
+      "budget and deterministic decision trace",
+      "transactional receipt and sealed evaluation patterns"
+    ],
+    "experimental_only": [
+      "TIC-DYN-01",
+      "TIC-DYN-02",
+      "TIC-DYN-03",
+      "TIC-DYN-04",
+      "TIC-REG-01 adaptive",
+      "phase on observed cycles",
+      "tripartite coupling"
+    ],
+    "production_preconditions": [
+      "trusted authorization derived server-side",
+      "actual tenant isolation in databases/vector stores/caches",
+      "verified snapshot provenance and content binding",
+      "key custody and service identity",
+      "bounded resource use",
+      "adversarial integration tests",
+      "durable audit log and rollback defense"
+    ]
+  },
+  "deferred": [
+    "independent fixture redesign and annotation",
+    "official scorer compatibility and real mission provenance",
+    "multilingual contamination and semantic clone audit",
+    "independent pilot and power calculation",
+    "confirmatory H01-H04",
+    "complete historical arithmetic reconciliation and optimizer custody",
+    "TTC-R 597 archive preservation separate scope",
+    "scientific originality and physical derivation"
+  ],
+  "next": "KONTeX V3 KRS-R01 repository audit; no automatic new TTC-TIC research phase"
+}
