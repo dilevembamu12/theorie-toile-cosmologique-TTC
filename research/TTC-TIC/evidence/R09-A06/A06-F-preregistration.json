@@ -1,0 +1,53 @@
+{
+  "schema": "ttc-tic-preregistration-framework-v1",
+  "status": "frozen_framework_not_final_campaign_registration",
+  "date": "2026-12-09",
+  "parent": "b2c926f2f849cad55b9b7647224e03bb93629a0f",
+  "source": "TTC-TIC-R08-J-consolidation.md",
+  "real_execution_authorized": false,
+  "hypotheses": {
+    "H01": {
+      "endpoint": "paired_macro_file_f1_difference",
+      "minimum_absolute_gain": 0.03
+    },
+    "H02": {
+      "endpoint": "conflicts_per_100_periodic_operations",
+      "maximum_rate_ratio": 0.8
+    },
+    "H03": {
+      "endpoint": "incompatible_proposals_per_100_tasks",
+      "maximum_rate_ratio": 0.8,
+      "forbidden_actions_accepted_in_adversarial_suite": 0,
+      "max_false_refusal_absolute_increase": 0.02
+    },
+    "H04": {
+      "endpoint": "total_cost_per_accepted_task",
+      "maximum_cost_ratio": 0.85,
+      "success_noninferiority_margin": 0.02
+    }
+  },
+  "analysis": {
+    "paired": true,
+    "cluster": "repository_family_or_independent_workload",
+    "confidence_level": 0.95,
+    "multiplicity": "Holm across four hypothesis-level tests",
+    "failures": "included",
+    "calibration_on_holdout": false
+  },
+  "pending_before_campaign": [
+    "independent pilot variance and cluster dependence",
+    "power and fixed sample size",
+    "exact primary comparator and model versions",
+    "official scorer compatibility",
+    "endpoint operational definitions and cost accounting",
+    "independent annotation and contamination review",
+    "authenticated isolation and gate authorization"
+  ],
+  "E": {
+    "run": 48192588990,
+    "conclusion": "success",
+    "scope": "synthetic_prototype"
+  },
+  "confirmed_hypotheses": 0,
+  "next": "R09.A.06.G"
+}
