@@ -37,3 +37,6 @@ Les deux articles du blog Dileve sur l'enroulement résonant et l'invariant cin�
 
 ## Suite
 R02 : archéologie TET et inventaire des méthodes de transduction, puis R03 : établir une configuration localisée stable et distinguer enroulement topologique et confinement de cohérence. Définir observables et mécanisme d'interaction avant toute prétention de relocalisation.
+
+## Rectificatif de référence (2026-12-19)
+Ce document initial se fondait sur master. Les corrections dimensionnelles, de vide et de topologie sont déjà traitées dans research/ttc-v2. Pour toute réutilisation, appliquer [REFERENCE-TTC-V2.md](REFERENCE-TTC-V2.md), notamment le potentiel U_R et la causalité canonique. Le benchmark linéaire reste un témoin local. Les chiffres d'exécution précédemment consignés doivent être reproduits avant certification ; aucune preuve d'exécution CI n'est jointe.
