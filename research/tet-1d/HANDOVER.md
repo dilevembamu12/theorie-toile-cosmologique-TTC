@@ -1,0 +1,27 @@
+# Reprise de recherche TTC–TET–1D
+
+Date : 2026-12-19
+Branche : research/ttc-tet-1d
+Base choisie : master
+État : cadrage initial ; aucun calcul ou test physique exécuté.
+
+## Décisions
+- Préserver l'intuition du porteur : matière nouée → dénouement → état filamenteux → renouement ailleurs.
+- Séparer version faible (propagation finie) et version forte (relocalisation indépendante de distance).
+- Maintenir la distinction entre TTC existante et nouveaux postulats.
+- Ne pas fusionner dans master sans revue.
+- Les analogies ne constituent pas des preuves.
+
+## Prochaine action : TTC-TET-1D.R01
+Auditer TTC-White-Paper.md et les travaux de phase/enroulement disponibles. Identifier les équations existantes, leurs hypothèses et les éventuelles incompatibilités avec H01–H07. Définir mathématiquement le filament (paramètre intrinsèque, métrique, champs, énergie, conditions aux limites, jonctions). Construire ensuite un modèle témoin local reproductible, avant toute extension non locale.
+
+## Critères de sortie R01
+- Table de correspondance avec postulats TTC existants.
+- Définitions dimensionnellement cohérentes.
+- Liste des nouveaux postulats et observables.
+- Protocole de simulation et tests de conservation.
+- Aucun résultat présenté comme établi sans preuve.
+
+## Journal
+R00 — branche créée et discussion synthétisée ; R01 — à faire.
+Reprendre à R01 sans dupliquer R00. Actualiser ce fichier à chaque étape et conserver les résultats négatifs.
