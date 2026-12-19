@@ -35,3 +35,6 @@ Notes historiques reçues et auditées dans [R01B-AUDIT-TRANSIT-HISTORIQUE.md](R
 
 ## R01C
 Benchmark local exécuté : 35 cas de non-signalisation conformes. Comparaison métrique analytique. Voir R01C-ACCESSIBILITE.md et r01c_benchmark.py. R02 prochaine étape, aucune validation empirique ni CI.
+
+## R02
+Inventaire historique initial et benchmark Fourier global exécuté (N=8,32,128). Voir R02-ARCHEOLOGIE-TET.md. R03 : phase slip et localisation dans réduction cartésienne TTC v2 ; aucune preuve de matière ou transit instantané. Pas de CI.
