@@ -47,3 +47,6 @@ Voir [R03A-STABILITE-DYNAMIQUE.md](R03A-STABILITE-DYNAMIQUE.md) et [r03a_benchma
 
 ## R03B — 2026-12-19
 Voir [R03B-COUPLAGE-ROBUSTESSE.md](R03B-COUPLAGE-ROBUSTESSE.md) et [r03b_benchmark.py](r03b_benchmark.py). Trois champs couplés, seuil spectral conditionnel |λ|≈.628803, commande compacte, convergence et bilan, tests de bruit et distinction globale des états issus de n=±1. Aucun accès local ni transfert de matière démontré. R04 : encodage réversible et lecture locale, transfert causal d'une excitation, puis reconstruction locale. Pas de CI ni validation physique. Master/v2 inchangées.
+
+## R03A
+Seuil spectral analytique et benchmark NumPy exécuté : L>π√10 pour winding 1, paramètres normalisés découplés. Voir R03A-STABILITE.md. R03B : dynamique locale et bilan de travail, non exécutés. Pas de CI ni validation physique.
