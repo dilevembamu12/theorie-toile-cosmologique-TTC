@@ -3,7 +3,7 @@
 Date : 2026-12-19
 Branche : research/ttc-tet-1d
 Base choisie : master
-État : cadrage initial ; aucun calcul ou test physique exécuté.
+État : R01 documenté ; benchmark local analytique exécuté avec succès. Aucun test physique.
 
 ## Décisions
 - Préserver l'intuition du porteur : matière nouée → dénouement → état filamenteux → renouement ailleurs.
@@ -12,7 +12,7 @@ Base choisie : master
 - Ne pas fusionner dans master sans revue.
 - Les analogies ne constituent pas des preuves.
 
-## Prochaine action : TTC-TET-1D.R01
+## Action réalisée : TTC-TET-1D.R01
 Auditer TTC-White-Paper.md et les travaux de phase/enroulement disponibles. Identifier les équations existantes, leurs hypothèses et les éventuelles incompatibilités avec H01–H07. Définir mathématiquement le filament (paramètre intrinsèque, métrique, champs, énergie, conditions aux limites, jonctions). Construire ensuite un modèle témoin local reproductible, avant toute extension non locale.
 
 ## Critères de sortie R01
@@ -23,5 +23,6 @@ Auditer TTC-White-Paper.md et les travaux de phase/enroulement disponibles. Iden
 - Aucun résultat présenté comme établi sans preuve.
 
 ## Journal
-R00 — branche créée et discussion synthétisée ; R01 — à faire.
-Reprendre à R01 sans dupliquer R00. Actualiser ce fichier à chaque étape et conserver les résultats négatifs.
+R00 — branche créée et discussion synthétisée.
+R01 — formalisation et audit partiel du cadre MCW-1, benchmark local exécuté. Voir R01-FORMALISATION.md et phase_benchmark.py. Audit détaillé des articles de phase/enroulement encore ouvert.
+R02 — prochaine action : archéologie scientifique TET, avec sources vérifiées, inventaire des techniques de transduction et matrice de transplantation. Ne pas dupliquer R00/R01. Actualiser ce fichier à chaque étape et conserver les résultats négatifs.
