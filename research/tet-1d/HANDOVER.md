@@ -29,3 +29,6 @@ R02 — prochaine action : archéologie scientifique TET, avec sources vérifié
 
 ## Référence scientifique obligatoire
 Avant toute étape, consulter research/ttc-v2 et appliquer [REFERENCE-TTC-V2.md](REFERENCE-TTC-V2.md). R01 a été réconciliée initialement avec TTC-R02/R07/R13/R23 ; utiliser U_R et les champs cartésiens. La prochaine étape R02 doit respecter ce contrat.
+
+## R01B — 2026-12-19
+Notes historiques reçues et auditées dans [R01B-AUDIT-TRANSIT-HISTORIQUE.md](R01B-AUDIT-TRANSIT-HISTORIQUE.md). S1 = transit fini ; S2 = relocalisation globale hypothétique. Les preuves CPT, déterminant chiral et chiffres de débit/latence ne sont pas validés. Référence v2 vérifiée pour le secteur canonique. Prochaine sous-étape proposée R01C : benchmark de non-signalisation M1 et comparaison métrique M2, puis R02 archéologie TET. Aucun nouveau benchmark exécuté pendant R01B. Ne pas fusionner ni réécrire master ou v2.
