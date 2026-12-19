@@ -32,3 +32,6 @@ Avant toute étape, consulter research/ttc-v2 et appliquer [REFERENCE-TTC-V2.md]
 
 ## R01B — 2026-12-19
 Notes historiques reçues et auditées dans [R01B-AUDIT-TRANSIT-HISTORIQUE.md](R01B-AUDIT-TRANSIT-HISTORIQUE.md). S1 = transit fini ; S2 = relocalisation globale hypothétique. Les preuves CPT, déterminant chiral et chiffres de débit/latence ne sont pas validés. Référence v2 vérifiée pour le secteur canonique. Prochaine sous-étape proposée R01C : benchmark de non-signalisation M1 et comparaison métrique M2, puis R02 archéologie TET. Aucun nouveau benchmark exécuté pendant R01B. Ne pas fusionner ni réécrire master ou v2.
+
+## R01C
+Benchmark local exécuté : 35 cas de non-signalisation conformes. Comparaison métrique analytique. Voir R01C-ACCESSIBILITE.md et r01c_benchmark.py. R02 prochaine étape, aucune validation empirique ni CI.
