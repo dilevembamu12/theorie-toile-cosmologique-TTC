@@ -26,3 +26,6 @@ Auditer TTC-White-Paper.md et les travaux de phase/enroulement disponibles. Iden
 R00 — branche créée et discussion synthétisée.
 R01 — formalisation et audit partiel du cadre MCW-1, benchmark local exécuté. Voir R01-FORMALISATION.md et phase_benchmark.py. Audit détaillé des articles de phase/enroulement encore ouvert.
 R02 — prochaine action : archéologie scientifique TET, avec sources vérifiées, inventaire des techniques de transduction et matrice de transplantation. Ne pas dupliquer R00/R01. Actualiser ce fichier à chaque étape et conserver les résultats négatifs.
+
+## Référence scientifique obligatoire
+Avant toute étape, consulter research/ttc-v2 et appliquer [REFERENCE-TTC-V2.md](REFERENCE-TTC-V2.md). R01 a été réconciliée initialement avec TTC-R02/R07/R13/R23 ; utiliser U_R et les champs cartésiens. La prochaine étape R02 doit respecter ce contrat.
