@@ -44,3 +44,6 @@ Chemin topologique prescrit et benchmark NumPy exécuté sur trois résolutions.
 
 ## R03A — 2026-12-19
 Voir [R03A-STABILITE-DYNAMIQUE.md](R03A-STABILITE-DYNAMIQUE.md) et [r03a_benchmark.py](r03a_benchmark.py). Seuil spectral analytique Lcrit=π√10 pour n=1 dans secteur découplé ; phase slip dynamique sous potentiel externe localisé, convergence 128–1024 et bilan énergétique, inversion globale numérique réussie. Pas de reconstruction locale, ni validation physique ou CI. Prochaine action R03B : couplage non nul, robustesse et information résiduelle, puis R04. Master/v2 inchangées.
+
+## R03B — 2026-12-19
+Voir [R03B-COUPLAGE-ROBUSTESSE.md](R03B-COUPLAGE-ROBUSTESSE.md) et [r03b_benchmark.py](r03b_benchmark.py). Trois champs couplés, seuil spectral conditionnel |λ|≈.628803, commande compacte, convergence et bilan, tests de bruit et distinction globale des états issus de n=±1. Aucun accès local ni transfert de matière démontré. R04 : encodage réversible et lecture locale, transfert causal d'une excitation, puis reconstruction locale. Pas de CI ni validation physique. Master/v2 inchangées.
