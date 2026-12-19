@@ -41,3 +41,6 @@ Inventaire historique initial et benchmark Fourier global exécuté (N=8,32,128)
 
 ## R03
 Chemin topologique prescrit et benchmark NumPy exécuté sur trois résolutions. Voir R03-ENROULEMENT.md. R03A : stabilité spectrale puis contrôle dynamique local et bilan de travail. R03 non clôturée physiquement ; aucune preuve de matière.
+
+## R03A — 2026-12-19
+Voir [R03A-STABILITE-DYNAMIQUE.md](R03A-STABILITE-DYNAMIQUE.md) et [r03a_benchmark.py](r03a_benchmark.py). Seuil spectral analytique Lcrit=π√10 pour n=1 dans secteur découplé ; phase slip dynamique sous potentiel externe localisé, convergence 128–1024 et bilan énergétique, inversion globale numérique réussie. Pas de reconstruction locale, ni validation physique ou CI. Prochaine action R03B : couplage non nul, robustesse et information résiduelle, puis R04. Master/v2 inchangées.
