@@ -38,3 +38,6 @@ Benchmark local exécuté : 35 cas de non-signalisation conformes. Comparaison m
 
 ## R02
 Inventaire historique initial et benchmark Fourier global exécuté (N=8,32,128). Voir R02-ARCHEOLOGIE-TET.md. R03 : phase slip et localisation dans réduction cartésienne TTC v2 ; aucune preuve de matière ou transit instantané. Pas de CI.
+
+## R03
+Chemin topologique prescrit et benchmark NumPy exécuté sur trois résolutions. Voir R03-ENROULEMENT.md. R03A : stabilité spectrale puis contrôle dynamique local et bilan de travail. R03 non clôturée physiquement ; aucune preuve de matière.
