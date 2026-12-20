@@ -71,3 +71,6 @@ Exécution conteneur confirmée : 32 capteurs distribués non quantifiés CCI sa
 
 ## R05
 Benchmark exact onde locale et FFT globale exécuté en conteneur. Voir R05-EXISTENCE-DISTRIBUEE.md. R05A : focalisation locale, énergie et durée. Pas de CI.
+
+## R05A
+Six simulations conteneur : absorption locale passive 17.93%, 9.71%, 5.32% pour L=40,80,160 à h=.1. Voir R05A-RECEPTEUR.md. R05B récepteur conservatif et restitution. Pas de CI.
