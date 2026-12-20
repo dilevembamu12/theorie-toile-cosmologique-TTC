@@ -74,3 +74,6 @@ Benchmark exact onde locale et FFT globale exécuté en conteneur. Voir R05-EXIS
 
 ## R05A
 Six simulations conteneur : absorption locale passive 17.93%, 9.71%, 5.32% pour L=40,80,160 à h=.1. Voir R05A-RECEPTEUR.md. R05B récepteur conservatif et restitution. Pas de CI.
+
+## R05B
+12 simulations et inversions globales exécutées : paquet ~15.5% énergie maximale oscillateur L80/160 h=.1 ; fond uniforme <1%. Voir R05B-RESONANCE.md. R05C couplage commutable, travail, banque de résonateurs et restitution locale. Pas de CI.
