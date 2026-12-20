@@ -65,3 +65,6 @@ Exécution conteneur attestée : 33 modes sur 256, RMS retour 1.11105e-4, windin
 
 ## R04B
 Benchmark conteneur 12 identités : 3 modes restaurent 12 windings mais 1 identité classée ; 33 modes 12/12 et RMS max 1.443e-4. Voir R04B-IDENTITES.md. R04C capteurs, aliasing, quantification et bruit. Pas de CI.
+
+## R04C
+Exécution conteneur confirmée : 32 capteurs distribués non quantifiés CCI satisfait, 64 capteurs 12 bits sans bruit CCI satisfait. Voir R04C-CAPTEURS.md. R05 : existence distribuée et accessibilité causale. Pas de CI.
