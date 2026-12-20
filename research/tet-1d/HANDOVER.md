@@ -95,3 +95,6 @@ Deux simulations exécutées : verrouillage 20 unités, énergie stockée ~15.3%
 
 ## R05H
 72 reconstructions et replays exécutés localement. F moyenne 94.45–95.80%, erreur max .303, résidu destination 3.17e-15. Normalisation oracle, pas de certification stricte. Voir R05H-CERTIFICATION.md. R06 adressage causal. Pas de CI.
+
+## R06A
+CAC DFT abstrait, 16000 réalisations exécutées, 240000 décisions corrélées. Voir R06A-ADRESSAGE.md. R06B récepteurs locaux et canal causal. Pas de CI.
