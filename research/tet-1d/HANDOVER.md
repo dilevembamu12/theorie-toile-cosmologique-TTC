@@ -86,3 +86,6 @@ Deux simulations exécutées : verrouillage 20 unités, énergie stockée ~15.3%
 
 ## R05E
 384 reconstructions linéaires exécutées, meilleur F moyen 97.9563% avec 5 sites T50. Décodeur synthétique séparé. Voir R05E-CONTROLE-INVERSE.md. R05F intégration capture réelle, bruit, commandes bornées, travail brut et convergence. Pas de CI.
+
+## R05F
+48 reconstructions exécutées en conteneur. Capture réelle et décodage exact sans bruit, écrêtage ±.5 dégrade F à 66.18% h=.4 et 12.30% h=.2. Bilan destination vérifié. R05G optimisation bornée réelle et convergence. Voir R05F-INTEGRATION.md.
