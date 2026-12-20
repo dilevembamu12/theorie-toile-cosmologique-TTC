@@ -92,3 +92,6 @@ Deux simulations exécutées : verrouillage 20 unités, énergie stockée ~15.3%
 
 ## R05G
 24 optimisations et 24 comparaisons exécutées. F ORC 96.57/98.87/96.72% h=.4/.2/.1. Destination isolée, convergence non démontrée. Voir R05G-OPTIMISATION.md. R05H capture réelle, bruit, travail et convergence. Pas de CI.
+
+## R05H
+72 reconstructions et replays exécutés localement. F moyenne 94.45–95.80%, erreur max .303, résidu destination 3.17e-15. Normalisation oracle, pas de certification stricte. Voir R05H-CERTIFICATION.md. R06 adressage causal. Pas de CI.
