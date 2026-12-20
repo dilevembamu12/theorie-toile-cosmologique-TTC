@@ -77,3 +77,6 @@ Six simulations conteneur : absorption locale passive 17.93%, 9.71%, 5.32% pour 
 
 ## R05B
 12 simulations et inversions globales exécutées : paquet ~15.5% énergie maximale oscillateur L80/160 h=.1 ; fond uniforme <1%. Voir R05B-RESONANCE.md. R05C couplage commutable, travail, banque de résonateurs et restitution locale. Pas de CI.
+
+## R05C
+Deux simulations exécutées : verrouillage 20 unités, énergie stockée ~15.3% à h=.1, travail net .6556% E0, résidu <1e-5 à h=.1. Voir R05C-VERROU.md. R05D restitution canal vide et banque multimode. Pas de CI.
