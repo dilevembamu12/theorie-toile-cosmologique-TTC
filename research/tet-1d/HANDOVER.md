@@ -83,3 +83,6 @@ Deux simulations exécutées : verrouillage 20 unités, énergie stockée ~15.3%
 
 ## R05D
 16 captures et 16 restitutions exécutées en conteneur. Rang 4 dès M2, restitution directe faible. Voir R05D-RESTITUTION.md. R05E optimisation couplages et décodeur. Pas de CI.
+
+## R05E
+384 reconstructions linéaires exécutées, meilleur F moyen 97.9563% avec 5 sites T50. Décodeur synthétique séparé. Voir R05E-CONTROLE-INVERSE.md. R05F intégration capture réelle, bruit, commandes bornées, travail brut et convergence. Pas de CI.
