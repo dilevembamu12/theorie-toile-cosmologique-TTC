@@ -53,3 +53,6 @@ Seuil spectral analytique et benchmark NumPy exécuté : L>π√10 pour winding 
 
 ## R03B
 Simulation locale exécutée : A=2 transition polygonale unique 1→0 jusqu'à t=20, convergence N=128–1024, bilan énergétique. Voir R03B-DYNAMIQUE.md. R03C inversion temporelle, robustesse, charge et information. Pas de CI ni preuve physique.
+
+## R03C
+Test NumPy exécuté : winding 1→0→1, erreur RMS 3.54e-14 avec inversion complète, échec sans vitesses. Voir R03C-REVERSIBILITE.md. R04 : observabilité partielle et encodage. Pas de CI ni validation physique.
