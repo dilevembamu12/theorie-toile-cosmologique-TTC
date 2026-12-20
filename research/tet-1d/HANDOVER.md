@@ -80,3 +80,6 @@ Six simulations conteneur : absorption locale passive 17.93%, 9.71%, 5.32% pour 
 
 ## R05C
 Deux simulations exécutées : verrouillage 20 unités, énergie stockée ~15.3% à h=.1, travail net .6556% E0, résidu <1e-5 à h=.1. Voir R05C-VERROU.md. R05D restitution canal vide et banque multimode. Pas de CI.
+
+## R05D
+16 captures et 16 restitutions exécutées en conteneur. Rang 4 dès M2, restitution directe faible. Voir R05D-RESTITUTION.md. R05E optimisation couplages et décodeur. Pas de CI.
