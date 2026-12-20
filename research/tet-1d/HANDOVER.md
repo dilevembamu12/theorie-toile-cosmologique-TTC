@@ -68,3 +68,6 @@ Benchmark conteneur 12 identités : 3 modes restaurent 12 windings mais 1 identi
 
 ## R04C
 Exécution conteneur confirmée : 32 capteurs distribués non quantifiés CCI satisfait, 64 capteurs 12 bits sans bruit CCI satisfait. Voir R04C-CAPTEURS.md. R05 : existence distribuée et accessibilité causale. Pas de CI.
+
+## R05
+Benchmark exact onde locale et FFT globale exécuté en conteneur. Voir R05-EXISTENCE-DISTRIBUEE.md. R05A : focalisation locale, énergie et durée. Pas de CI.
