@@ -62,3 +62,6 @@ Observabilité instantanée non injective sans restriction ; benchmark SVD Fouri
 
 ## R04A
 Exécution conteneur attestée : 33 modes sur 256, RMS retour 1.11105e-4, winding 1. Reproduction partielle R03A/B/C et R04. Voir R04A-COMPRESSION.md. R04B : famille d'états inconnus, capteurs, quantification. Pas de CI.
+
+## R04B
+Benchmark conteneur 12 identités : 3 modes restaurent 12 windings mais 1 identité classée ; 33 modes 12/12 et RMS max 1.443e-4. Voir R04B-IDENTITES.md. R04C capteurs, aliasing, quantification et bruit. Pas de CI.
