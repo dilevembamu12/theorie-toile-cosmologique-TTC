@@ -56,3 +56,6 @@ Simulation locale exécutée : A=2 transition polygonale unique 1→0 jusqu'à t
 
 ## R03C
 Test NumPy exécuté : winding 1→0→1, erreur RMS 3.54e-14 avec inversion complète, échec sans vitesses. Voir R03C-REVERSIBILITE.md. R04 : observabilité partielle et encodage. Pas de CI ni validation physique.
+
+## R04
+Observabilité instantanée non injective sans restriction ; benchmark SVD Fourier K=8 exécuté en conteneur. Voir R04-OBSERVABILITE.md. R04A : compression des états dynamiques réels et reproduction indépendante R03–R03C. Pas de CI.
