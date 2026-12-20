@@ -89,3 +89,6 @@ Deux simulations exécutées : verrouillage 20 unités, énergie stockée ~15.3%
 
 ## R05F
 48 reconstructions exécutées en conteneur. Capture réelle et décodage exact sans bruit, écrêtage ±.5 dégrade F à 66.18% h=.4 et 12.30% h=.2. Bilan destination vérifié. R05G optimisation bornée réelle et convergence. Voir R05F-INTEGRATION.md.
+
+## R05G
+24 optimisations et 24 comparaisons exécutées. F ORC 96.57/98.87/96.72% h=.4/.2/.1. Destination isolée, convergence non démontrée. Voir R05G-OPTIMISATION.md. R05H capture réelle, bruit, travail et convergence. Pas de CI.
