@@ -59,3 +59,6 @@ Test NumPy exécuté : winding 1→0→1, erreur RMS 3.54e-14 avec inversion com
 
 ## R04
 Observabilité instantanée non injective sans restriction ; benchmark SVD Fourier K=8 exécuté en conteneur. Voir R04-OBSERVABILITE.md. R04A : compression des états dynamiques réels et reproduction indépendante R03–R03C. Pas de CI.
+
+## R04A
+Exécution conteneur attestée : 33 modes sur 256, RMS retour 1.11105e-4, winding 1. Reproduction partielle R03A/B/C et R04. Voir R04A-COMPRESSION.md. R04B : famille d'états inconnus, capteurs, quantification. Pas de CI.
